@@ -6,7 +6,7 @@ A Catholic app in Swahili for Tanzania, starting with the Archdiocese of Dar es 
 
 ## Status
 
-Planning and foundations. The calendar engine, the Swahili prayer and saint content, and the database schema are built and tested. The mobile, web and admin apps are not started yet. Most texts are placeholders until the official TEC wording is in (see [content/README.md](content/README.md)).
+First app version. The calendar engine, the Swahili prayer and saint content, and the database schema are built and tested, and the first Misale app runs on Android, iPhone and the web ([apps/mobile](apps/mobile), how to try it is in its README). The admin app is not started yet. Readings and the Bible wait for the TEC licence. Most texts are placeholders until the official TEC wording is in (see [content/README.md](content/README.md)).
 
 ## Repository layout
 
@@ -19,7 +19,7 @@ Planning and foundations. The calendar engine, the Swahili prayer and saint cont
 | [`docs/`](docs) | Technical plan, database design, calendar and content notes |
 | [`mockups/`](mockups) | Clickable UI mockup sources (phone and desktop) |
 | [`design/`](design) | Sample engine output used by the mockup |
-| [`apps/`](apps) | Placeholder for the Expo mobile app, the web app and the Directus admin |
+| [`apps/mobile/`](apps/mobile) | The Misale app for Android, iPhone and the web (Expo): Today, prayers, Rosary, novenas, calendar with Jimbo switch, saints, settings |
 
 ## Planned stack
 
@@ -31,7 +31,8 @@ Needs Node 20+ and Python 3.
 
 ```bash
 npm install
-npm test                       # calendar engine + content consistency (62 tests)
+npm start                      # run the app (Expo Go on a phone, or press w for the browser)
+npm test                       # calendar engine, content consistency and app logic
 npm run typecheck
 bash db/tests/run_sqlite.sh    # phone/web SQLite schema and pack install
 ```
