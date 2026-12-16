@@ -1,0 +1,187 @@
+{
+  "lang": "sw",
+  "about": "Seasonal novenas. All texts are our own wording (verification: placeholder) written for Misale, so there is no third-party copyright; they still need review by a priest named by the Jimbo, or replacement by the TEC/diocesan texts. startRule uses the calendar engine's date rules; endsBefore is the celebration the novena prepares for. Each day: say the day's intention and reflection, then the daily prayer, then Baba Yetu, Salamu Maria and Atukuzwe Baba.",
+  "novenas": [
+    {
+      "id": "novena-ya-noeli",
+      "title": "Novena ya Noeli",
+      "description": "Siku tisa za kujiandaa kumpokea Mwokozi, tarehe 16 hadi 24 Desemba.",
+      "lengthDays": 9,
+      "startRule": "12-16",
+      "endsBefore": "christmas",
+      "season": "advent",
+      "dailyPrayer": "Ee Bwana Yesu, uliyekuja duniani katika unyenyekevu wa pango la Bethlehemu, uje tena katika mioyo yetu na katika familia zetu. Utuandae kwa toba na upendo, ili Noeli hii tukupokee kwa furaha na amani. Amina.",
+      "closingPrayers": ["baba-yetu", "salamu-maria", "atukuzwe-baba"],
+      "days": [
+        { "day": 1, "title": "Kungoja kwa matumaini", "intention": "Tuombe tuwe na moyo wa kukesha na kumngoja Bwana kwa matumaini." },
+        { "day": 2, "title": "Ahadi za manabii", "intention": "Tumshukuru Mungu kwa ahadi alizotimiza; tuombe tusikilize Neno lake kila siku." },
+        { "day": 3, "title": "Ndiyo ya Maria", "intention": "Pamoja na Maria tuseme 'Nitendewe ulivyonena' katika mapenzi ya Mungu." },
+        { "day": 4, "title": "Yosefu mwenye haki", "intention": "Tuombee wababa na walezi wote wawe waaminifu na walinzi wa familia zao." },
+        { "day": 5, "title": "Safari ya kwenda Bethlehemu", "intention": "Tuwaombee wasafiri, wakimbizi na wote wasio na makao." },
+        { "day": 6, "title": "Hakuna nafasi nyumba ya wageni", "intention": "Tufungue mioyo na nyumba zetu kwa maskini na wahitaji." },
+        { "day": 7, "title": "Wachungaji wanaokesha", "intention": "Tuwaombee wanaofanya kazi usiku na wote wanaoishi kwa taabu." },
+        { "day": 8, "title": "Amani duniani", "intention": "Tuombe amani katika familia zetu, Tanzania na ulimwengu wote." },
+        { "day": 9, "title": "Neno alifanyika mwili", "intention": "Tujiandae kwa sakramenti ya Kitubio ili tumpokee Yesu kwa moyo safi." }
+      ],
+      "verification": "placeholder"
+    },
+    {
+      "id": "novena-ya-roho-mtakatifu",
+      "title": "Novena ya Roho Mtakatifu",
+      "description": "Novena ya kwanza ya Kanisa: kutoka siku baada ya Kupaa Bwana hadi mkesha wa Pentekoste.",
+      "lengthDays": 9,
+      "startRule": "pentecost-9",
+      "endsBefore": "pentecost",
+      "season": "easter",
+      "dailyPrayer": "Njoo, Roho Mtakatifu, ujaze mioyo ya waamini wako na uwashe ndani yetu moto wa mapendo yako. Utujalie mapaji yako saba, utufanye mashahidi hodari wa Kristo katika familia zetu, kazini na katika Jimbo letu. Amina.",
+      "closingPrayers": ["njoo-roho-mtakatifu", "atukuzwe-baba"],
+      "days": [
+        { "day": 1, "title": "Kusubiri pamoja na Maria", "intention": "Kama Mitume chumbani juu, tudumu katika sala pamoja na Maria." },
+        { "day": 2, "title": "Paji la Hekima", "intention": "Tuombe hekima ya kuyaona yote kwa macho ya Mungu." },
+        { "day": 3, "title": "Paji la Akili", "intention": "Tuombe kuelewa zaidi ukweli wa imani yetu." },
+        { "day": 4, "title": "Paji la Shauri", "intention": "Tuombe mwongozo katika maamuzi ya maisha yetu." },
+        { "day": 5, "title": "Paji la Nguvu", "intention": "Tuombe ujasiri wa kushuhudia imani hata katika magumu." },
+        { "day": 6, "title": "Paji la Elimu", "intention": "Tuombe kutumia vitu vya dunia kwa haki na kwa utukufu wa Mungu." },
+        { "day": 7, "title": "Paji la Ibada", "intention": "Tuombe moyo wa watoto wa Mungu katika sala." },
+        { "day": 8, "title": "Paji la Uchaji wa Mungu", "intention": "Tuombe heshima kuu kwa Mungu na kuchukia dhambi." },
+        { "day": 9, "title": "Matunda ya Roho", "intention": "Tuombe upendo, furaha, amani, uvumilivu na upole vionekane maishani mwetu." }
+      ],
+      "verification": "placeholder"
+    },
+    {
+      "id": "novena-ya-huruma-ya-mungu",
+      "title": "Novena ya Huruma ya Mungu",
+      "description": "Kuanzia Ijumaa Kuu hadi Jumamosi kabla ya Dominika ya Huruma ya Mungu.",
+      "lengthDays": 9,
+      "startRule": "easter-2",
+      "endsBefore": "easter-2",
+      "season": "easter",
+      "dailyPrayer": "Ee Yesu mwenye huruma, nakutumainia. Kwa ajili ya mateso yako makuu, utuhurumie sisi na ulimwengu wote. Amina.",
+      "closingPrayers": ["baba-yetu", "salamu-maria", "nasadiki"],
+      "days": [
+        { "day": 1, "title": "Wanadamu wote", "intention": "Tuwaombee watu wote, hasa wakosefu." },
+        { "day": 2, "title": "Mapadre na watawa", "intention": "Tuwaombee mapadre, watawa na wote waliowekwa wakfu." },
+        { "day": 3, "title": "Waamini wote", "intention": "Tuwaombee Wakristo wote waaminifu wadumu katika neema." },
+        { "day": 4, "title": "Wasiomjua Kristo", "intention": "Tuwaombee wasiomjua Mungu bado wapate nuru ya imani." },
+        { "day": 5, "title": "Ndugu waliojitenga", "intention": "Tuombee umoja wa Wakristo wote." },
+        { "day": 6, "title": "Wapole na watoto", "intention": "Tuwaombee watoto na wote wenye moyo mpole na mnyenyekevu." },
+        { "day": 7, "title": "Wanaoeneza huruma", "intention": "Tuwaombee wote wanaotenda matendo ya huruma." },
+        { "day": 8, "title": "Roho za toharani", "intention": "Tuwaombee marehemu wetu walio toharani." },
+        { "day": 9, "title": "Walio vuguvugu", "intention": "Tuwaombee wote waliopoa katika imani warudi kwa Mungu." }
+      ],
+      "note": "Daily intentions follow the well-known themes of this novena; the wording is ours. The Chaplet (Rozari ya Huruma ya Mungu) and the Diary texts of St Faustina are under copyright of the Marian Fathers / their translators: do not add them without a licence or the TEC text.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "novena-ya-mt-yosefu",
+      "title": "Novena ya Mtakatifu Yosefu",
+      "description": "Tarehe 10 hadi 18 Machi, kujiandaa kwa Sherehe ya Mt. Yosefu.",
+      "lengthDays": 9,
+      "startRule": "03-10",
+      "endsBefore": "st-joseph",
+      "season": "lent",
+      "dailyPrayer": "Ee Mtakatifu Yosefu, mlinzi wa Familia Takatifu, utulinde sisi na familia zetu. Utupatie neema ya kufanya kazi kwa uaminifu, kuishi kwa usafi na kufa katika amani ya Bwana. Amina.",
+      "closingPrayers": ["baba-yetu", "salamu-maria", "atukuzwe-baba"],
+      "days": [
+        { "day": 1, "title": "Mtu wa haki", "intention": "Tuombe tuishi kwa haki na ukweli." },
+        { "day": 2, "title": "Mtu wa ndoto za Mungu", "intention": "Tuombe tusikilize sauti ya Mungu kama Yosefu." },
+        { "day": 3, "title": "Mume wa Maria", "intention": "Tuwaombee wanandoa wote wadumu katika upendo na uaminifu." },
+        { "day": 4, "title": "Mlezi wa Yesu", "intention": "Tuwaombee wazazi na walezi wote." },
+        { "day": 5, "title": "Mfanyakazi", "intention": "Tuwaombee wafanyakazi na wasio na ajira." },
+        { "day": 6, "title": "Mkimbizi Misri", "intention": "Tuwaombee wakimbizi na wote walio mbali na nyumbani." },
+        { "day": 7, "title": "Mtu wa ukimya", "intention": "Tuombe moyo wa sala na utulivu." },
+        { "day": 8, "title": "Mlinzi wa Kanisa", "intention": "Tuliombee Kanisa, Baba Mtakatifu na Maaskofu wetu." },
+        { "day": 9, "title": "Msimamizi wa kifo chema", "intention": "Tuwaombee wagonjwa na wanaokaribia kufa." }
+      ],
+      "verification": "placeholder"
+    },
+    {
+      "id": "novena-ya-mashahidi-wa-uganda",
+      "title": "Novena ya Mashahidi wa Uganda",
+      "description": "Tarehe 25 Mei hadi 2 Juni, kujiandaa kwa kumbukumbu ya Mt. Karoli Lwanga na wenzake (3 Juni).",
+      "lengthDays": 9,
+      "startRule": "05-25",
+      "endsBefore": "st-charles-lwanga",
+      "dailyPrayer": "Ee Mungu, uliyewapa Mt. Karoli Lwanga na wenzake neema ya kukushuhudia kwa damu yao, utujalie sisi Waafrika tuwe imara katika imani, safi katika maisha na hodari katika kutangaza Injili. Kwa maombezi yao, ulibariki Kanisa la Tanzania na Afrika Mashariki. Amina.",
+      "closingPrayers": ["baba-yetu", "salamu-maria", "atukuzwe-baba"],
+      "days": [
+        { "day": 1, "title": "Imani ya vijana", "intention": "Tuwaombee vijana wa Tanzania wadumu katika imani." },
+        { "day": 2, "title": "Usafi wa moyo", "intention": "Tuombe nguvu ya kuishi kwa usafi." },
+        { "day": 3, "title": "Ujasiri", "intention": "Tuombe ujasiri wa kusimama upande wa ukweli." },
+        { "day": 4, "title": "Wakatekista", "intention": "Tuwaombee makatekista na walimu wa dini." },
+        { "day": 5, "title": "Umoja", "intention": "Tuombe umoja kati ya Wakristo, kama Wakatoliki na Waanglikana waliokufa pamoja." },
+        { "day": 6, "title": "Wanaoteswa kwa ajili ya imani", "intention": "Tuwaombee Wakristo wanaoteswa duniani leo." },
+        { "day": 7, "title": "Viongozi", "intention": "Tuwaombee viongozi wa nchi watawale kwa haki." },
+        { "day": 8, "title": "Familia", "intention": "Tuombee familia zetu ziwe shule ya imani." },
+        { "day": 9, "title": "Kanisa la Afrika", "intention": "Tuombee miito ya upadre na utawa katika majimbo yetu." }
+      ],
+      "verification": "placeholder"
+    },
+    {
+      "id": "novena-ya-moyo-mtakatifu",
+      "title": "Novena ya Moyo Mtakatifu wa Yesu",
+      "description": "Siku tisa kabla ya Sherehe ya Moyo Mtakatifu wa Yesu.",
+      "lengthDays": 9,
+      "startRule": "pentecost+10",
+      "endsBefore": "sacred-heart",
+      "dailyPrayer": "Ee Moyo Mtakatifu wa Yesu, chemchemi ya upendo na huruma, ninakutumainia. Ufanye moyo wangu ufanane na Moyo wako; unipe upole, unyenyekevu na upendo kwa wote. Amina.",
+      "closingPrayers": ["baba-yetu", "salamu-maria", "atukuzwe-baba"],
+      "days": [
+        { "day": 1, "title": "Moyo unaopenda", "intention": "Tumshukuru Yesu kwa upendo wake usio na mwisho." },
+        { "day": 2, "title": "Moyo mpole", "intention": "Tuombe upole katika maneno na matendo." },
+        { "day": 3, "title": "Moyo mnyenyekevu", "intention": "Tuombe unyenyekevu na kuacha kiburi." },
+        { "day": 4, "title": "Moyo uliochomwa", "intention": "Tuombe toba ya kweli kwa dhambi zetu." },
+        { "day": 5, "title": "Moyo wa Ekaristi", "intention": "Tuombe upendo mkuu kwa Ekaristi Takatifu." },
+        { "day": 6, "title": "Moyo wa amani", "intention": "Tuombee amani katika familia na jamii." },
+        { "day": 7, "title": "Moyo kwa wakosefu", "intention": "Tuwaombee wakosefu warudi kwa Mungu." },
+        { "day": 8, "title": "Moyo kwa wagonjwa", "intention": "Tuwaombee wagonjwa na wanaoteseka." },
+        { "day": 9, "title": "Kujitoa kwa Moyo Mtakatifu", "intention": "Tujitoe sisi na familia zetu kwa Moyo Mtakatifu wa Yesu." }
+      ],
+      "verification": "placeholder"
+    },
+    {
+      "id": "novena-ya-bikira-maria-mkingiwa",
+      "title": "Novena ya Bikira Maria Mkingiwa Dhambi ya Asili",
+      "description": "Tarehe 29 Novemba hadi 7 Desemba.",
+      "lengthDays": 9,
+      "startRule": "11-29",
+      "endsBefore": "immaculate-conception",
+      "dailyPrayer": "Ee Bikira Maria, uliyekingiwa dhambi ya asili tangu mwanzo wa maisha yako, utuombee sisi tunaokukimbilia. Utusaidie kuishi kwa usafi wa moyo na kumfuata Mwanao Yesu kwa uaminifu. Amina.",
+      "closingPrayers": ["salamu-maria", "kumbuka-ee-bikira-maria", "atukuzwe-baba"],
+      "days": [
+        { "day": 1, "title": "Mteule wa Mungu", "intention": "Tumshukuru Mungu kwa kumchagua Maria." },
+        { "day": 2, "title": "Umejaa neema", "intention": "Tuombe kudumu katika neema ya Mungu." },
+        { "day": 3, "title": "Usafi wa moyo", "intention": "Tuombe moyo safi katika mawazo na matendo." },
+        { "day": 4, "title": "Imani ya Maria", "intention": "Tuombe imani thabiti katika majaribu." },
+        { "day": 5, "title": "Mama wa Kanisa", "intention": "Tuliombee Kanisa na Jimbo letu." },
+        { "day": 6, "title": "Mama wa familia", "intention": "Tuombee familia zetu na watoto." },
+        { "day": 7, "title": "Kimbilio la wakosefu", "intention": "Tuwaombee walio mbali na Mungu." },
+        { "day": 8, "title": "Afya ya wagonjwa", "intention": "Tuwaombee wagonjwa na wahudumu wa afya." },
+        { "day": 9, "title": "Nyota ya asubuhi", "intention": "Tuombe Maria atuongoze katika Majilio hadi Noeli." }
+      ],
+      "verification": "placeholder"
+    },
+    {
+      "id": "novena-ya-marehemu",
+      "title": "Novena kwa ajili ya Marehemu",
+      "description": "Tarehe 24 Oktoba hadi 1 Novemba, kujiandaa kwa Kumbukumbu ya Marehemu Wote (2 Novemba).",
+      "lengthDays": 9,
+      "startRule": "10-24",
+      "endsBefore": "all-souls",
+      "dailyPrayer": "Ee Bwana, kwa ajili ya mateso na ufufuko wa Mwanao, uwahurumie marehemu wetu wote. Uwatakase na kuwapokea katika mwanga wako wa milele, mahali pa pumziko na amani. Amina.",
+      "closingPrayers": ["baba-yetu", "salamu-maria", "pumziko-la-milele"],
+      "days": [
+        { "day": 1, "title": "Wazazi wetu", "intention": "Tuwaombee wazazi na walezi wetu waliotangulia." },
+        { "day": 2, "title": "Ndugu na jamaa", "intention": "Tuwaombee ndugu na jamaa zetu marehemu." },
+        { "day": 3, "title": "Marafiki na majirani", "intention": "Tuwaombee marafiki na majirani waliofariki." },
+        { "day": 4, "title": "Mapadre na watawa", "intention": "Tuwaombee mapadre, watawa na makatekista marehemu." },
+        { "day": 5, "title": "Waliokufa ghafla", "intention": "Tuwaombee waliokufa ghafla bila maandalizi." },
+        { "day": 6, "title": "Wasiokumbukwa", "intention": "Tuwaombee marehemu wasio na mtu wa kuwaombea." },
+        { "day": 7, "title": "Waathirika wa vita na majanga", "intention": "Tuwaombee waliokufa kwa vita, ajali na majanga." },
+        { "day": 8, "title": "Watoto", "intention": "Tuwaombee watoto waliofariki na wazazi wao wapate faraja." },
+        { "day": 9, "title": "Watakatifu Wote", "intention": "Tuombe siku moja tuungane na watakatifu wote mbinguni." }
+      ],
+      "verification": "placeholder"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "lang": "sw",
+  "about": "Rozari Takatifu. Mystery titles are our working wording (verification: traditional_verify) and must be checked against the TEC prayer book. Scripture refs are OSIS.",
+  "sets": [
+    {
+      "code": "joyful",
+      "title": "Matendo ya Furaha",
+      "weekdays": [1, 6],
+      "sundaysIn": ["advent", "christmas"],
+      "mysteries": [
+        { "position": 1, "title": "Malaika Gabrieli anampasha Bikira Maria habari", "ref": "Luke.1.26-38", "fruit": "Unyenyekevu" },
+        { "position": 2, "title": "Bikira Maria anamtembelea Elizabeti", "ref": "Luke.1.39-56", "fruit": "Upendo kwa jirani" },
+        { "position": 3, "title": "Yesu anazaliwa Bethlehemu", "ref": "Luke.2.1-20", "fruit": "Moyo wa umaskini" },
+        { "position": 4, "title": "Yesu anatolewa Hekaluni", "ref": "Luke.2.22-38", "fruit": "Utii" },
+        { "position": 5, "title": "Yesu anaonekana Hekaluni", "ref": "Luke.2.41-52", "fruit": "Kumtafuta Yesu daima" }
+      ]
+    },
+    {
+      "code": "luminous",
+      "title": "Matendo ya Mwanga",
+      "weekdays": [4],
+      "mysteries": [
+        { "position": 1, "title": "Yesu anabatizwa katika mto Yordani", "ref": "Matt.3.13-17", "fruit": "Kuishi ahadi za Ubatizo" },
+        { "position": 2, "title": "Yesu anajifunua katika arusi ya Kana", "ref": "John.2.1-12", "fruit": "Kumwendea Yesu kupitia Maria" },
+        { "position": 3, "title": "Yesu anatangaza Ufalme wa Mungu na kuwaita watu watubu", "ref": "Mark.1.14-15", "fruit": "Kuongoka" },
+        { "position": 4, "title": "Yesu anageuka sura mlimani", "ref": "Matt.17.1-8", "fruit": "Kutamani utakatifu" },
+        { "position": 5, "title": "Yesu anaweka Ekaristi Takatifu", "ref": "Matt.26.26-29", "fruit": "Kuabudu Ekaristi" }
+      ]
+    },
+    {
+      "code": "sorrowful",
+      "title": "Matendo ya Uchungu",
+      "weekdays": [2, 5],
+      "sundaysIn": ["lent"],
+      "mysteries": [
+        { "position": 1, "title": "Yesu anasali na kutoka jasho la damu bustanini", "ref": "Luke.22.39-46", "fruit": "Kutubu dhambi" },
+        { "position": 2, "title": "Yesu anapigwa mijeledi", "ref": "John.19.1", "fruit": "Kujikatalia" },
+        { "position": 3, "title": "Yesu anavikwa taji la miiba", "ref": "Matt.27.27-31", "fruit": "Unyenyekevu wa moyo" },
+        { "position": 4, "title": "Yesu anachukua msalaba wake", "ref": "John.19.16-17", "fruit": "Uvumilivu katika taabu" },
+        { "position": 5, "title": "Yesu anasulibiwa na kufa msalabani", "ref": "Luke.23.33-46", "fruit": "Kumpenda Mungu na kuwasamehe wengine" }
+      ]
+    },
+    {
+      "code": "glorious",
+      "title": "Matendo ya Utukufu",
+      "weekdays": [0, 3],
+      "mysteries": [
+        { "position": 1, "title": "Yesu anafufuka katika wafu", "ref": "Mark.16.1-7", "fruit": "Imani" },
+        { "position": 2, "title": "Yesu anapaa mbinguni", "ref": "Acts.1.6-11", "fruit": "Tumaini" },
+        { "position": 3, "title": "Roho Mtakatifu anawashukia Mitume", "ref": "Acts.2.1-13", "fruit": "Mapendo na hekima" },
+        { "position": 4, "title": "Bikira Maria anapalizwa mbinguni", "ref": "Rev.12.1", "fruit": "Kufa vizuri" },
+        { "position": 5, "title": "Bikira Maria anavikwa taji kuwa Malkia wa mbingu na dunia", "ref": "Rev.12.1", "fruit": "Kumtumainia Maria" }
+      ]
+    }
+  ],
+  "selection": "Default set by weekday (0 = Sunday). On Sundays of Advent and Christmas time the app may suggest the Joyful mysteries, and on Sundays of Lent the Sorrowful (sundaysIn). The user can always pick another set.",
+  "steps": [
+    { "position": 1, "prayer": "ishara-ya-msalaba" },
+    { "position": 2, "prayer": "nasadiki", "bead": "crucifix" },
+    { "position": 3, "prayer": "baba-yetu", "bead": "large" },
+    { "position": 4, "prayer": "salamu-maria", "bead": "small", "repeat": 3, "intention": "Kwa ajili ya ongezeko la imani, tumaini na mapendo" },
+    { "position": 5, "prayer": "atukuzwe-baba" },
+    { "position": 6, "decadeBlock": true, "repeatDecades": 5, "items": [
+      { "announceMystery": true },
+      { "prayer": "baba-yetu", "bead": "large" },
+      { "prayer": "salamu-maria", "bead": "small", "repeat": 10 },
+      { "prayer": "atukuzwe-baba" },
+      { "prayer": "sala-ya-fatima" }
+    ] },
+    { "position": 7, "prayer": "salamu-malkia" },
+    { "position": 8, "prayer": "litania-ya-bikira-maria", "optional": true },
+    { "position": 9, "prayer": "sala-ya-mwisho-wa-rozari" },
+    { "position": 10, "prayer": "ishara-ya-msalaba" }
+  ]
+}

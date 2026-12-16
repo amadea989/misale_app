@@ -1,0 +1,20 @@
+{
+  "scope": "tz",
+  "name": { "sw": "Kalenda ya Taifa: Tanzania (TEC)", "en": "National calendar: Tanzania (TEC)" },
+  "source": "NOT YET VERIFIED. Must be checked against the TEC liturgical directory (Kalenda ya Liturujia / Ordo) before release.",
+  "settings": {
+    "epiphanyOnSunday": true,
+    "ascensionOnSunday": true,
+    "corpusChristiOnSunday": true
+  },
+  "settingsConfirmed": false,
+  "settingsNote": "Guesses based on common practice in East African bishops' conferences (Epiphany, Ascension and Corpus Christi moved to Sunday where they are not public holidays). TEC to confirm each one.",
+  "entries": [],
+  "overrides": [
+    {
+      "id": "st-charles-lwanga",
+      "confirmed": false,
+      "note": "Uganda Martyrs (3 June) are widely celebrated in East Africa. Ask TEC whether Tanzania keeps this as a memorial (General Calendar) or raises it to a feast."
+    }
+  ]
+}

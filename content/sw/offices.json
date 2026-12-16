@@ -1,0 +1,57 @@
+{
+  "lang": "sw",
+  "about": "Daily prayer routines (short form for lay people). Each office is an ordered list of prayer ids from prayers.json. Items may be limited to seasons (onlyIn) or skipped in seasons (notIn). This is NOT the Liturgy of the Hours (Sala ya Kanisa: Masifu ya Asubuhi / Jioni); the official TEC breviary texts need a separate licence and can be added later as another office.",
+  "offices": [
+    {
+      "id": "sala-ya-asubuhi",
+      "title": "Sala ya Asubuhi",
+      "defaultTime": "06:00",
+      "items": [
+        { "prayer": "ishara-ya-msalaba" },
+        { "prayer": "sala-ya-kujitolea-asubuhi" },
+        { "prayer": "njoo-roho-mtakatifu", "onlyIn": ["easter"], "note": "Especially in the days before Pentecost" },
+        { "prayer": "baba-yetu" },
+        { "prayer": "salamu-maria" },
+        { "prayer": "atukuzwe-baba" },
+        { "prayer": "nasadiki" },
+        { "prayer": "sala-ya-imani" },
+        { "prayer": "sala-ya-tumaini" },
+        { "prayer": "sala-ya-mapendo" },
+        { "prayer": "malaika-mlinzi" },
+        { "slot": "saint-of-the-day", "note": "App inserts the prayer of today's saint, if any" },
+        { "prayer": "ishara-ya-msalaba" }
+      ],
+      "verification": "placeholder",
+      "note": "Order is our proposal; ask TEC/Jimbo if a standard order (e.g. from 'Tumsifu Mungu' or a diocesan prayer book) should be followed."
+    },
+    {
+      "id": "malaika-wa-bwana",
+      "title": "Malaika wa Bwana",
+      "defaultTimes": ["06:00", "12:00", "18:00"],
+      "items": [
+        { "prayer": "malaika-wa-bwana", "notIn": ["easter"] },
+        { "prayer": "malkia-wa-mbingu", "onlyIn": ["easter"] }
+      ]
+    },
+    {
+      "id": "sala-ya-jioni",
+      "title": "Sala ya Jioni",
+      "defaultTime": "21:00",
+      "items": [
+        { "prayer": "ishara-ya-msalaba" },
+        { "prayer": "kuchunguza-dhamiri" },
+        { "prayer": "sala-ya-kutubu" },
+        { "prayer": "baba-yetu" },
+        { "prayer": "salamu-maria" },
+        { "prayer": "atukuzwe-baba" },
+        { "prayer": "salamu-malkia", "notIn": ["easter"] },
+        { "prayer": "malkia-wa-mbingu", "onlyIn": ["easter"] },
+        { "prayer": "malaika-mlinzi" },
+        { "prayer": "pumziko-la-milele" },
+        { "prayer": "sala-ya-usiku" },
+        { "prayer": "ishara-ya-msalaba" }
+      ],
+      "verification": "placeholder"
+    }
+  ]
+}

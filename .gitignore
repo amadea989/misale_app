@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.expo/
+coverage/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+*.sqlite
+*.db

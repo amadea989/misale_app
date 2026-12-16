@@ -1,0 +1,22 @@
+{
+  "description": "Liturgical colour palette for the Misale app theme. 'primary' is the accent for headers, buttons and the day badge; 'onPrimary' is text on it (contrast >= 4.5:1, WCAG AA). 'surface' is a light tint for cards/background. White days use gold as the accent because pure white cannot carry text. 'swatch' is the true vestment colour for a small chip or stripe.",
+  "light": {
+    "green":  { "name": { "sw": "Kijani",    "en": "Green" },  "swatch": "#2E7D32", "primary": "#2E7D32", "onPrimary": "#FFFFFF", "surface": "#EEF6EE", "onSurface": "#1B1B1B" },
+    "violet": { "name": { "sw": "Zambarau",  "en": "Violet" }, "swatch": "#5B2C83", "primary": "#5B2C83", "onPrimary": "#FFFFFF", "surface": "#F4EEF9", "onSurface": "#1B1B1B" },
+    "white":  { "name": { "sw": "Nyeupe",    "en": "White" },  "swatch": "#FFFDF5", "primary": "#8A6500", "onPrimary": "#FFFFFF", "surface": "#FFFBEF", "onSurface": "#1B1B1B" },
+    "red":    { "name": { "sw": "Nyekundu",  "en": "Red" },    "swatch": "#B71C1C", "primary": "#B71C1C", "onPrimary": "#FFFFFF", "surface": "#FBEDED", "onSurface": "#1B1B1B" },
+    "rose":   { "name": { "sw": "Waridi",    "en": "Rose" },   "swatch": "#E8A0B8", "primary": "#AD3F66", "onPrimary": "#FFFFFF", "surface": "#FBF0F4", "onSurface": "#1B1B1B" },
+    "black":  { "name": { "sw": "Nyeusi",    "en": "Black" },  "swatch": "#1A1A1A", "primary": "#262626", "onPrimary": "#FFFFFF", "surface": "#F2F2F2", "onSurface": "#1B1B1B" },
+    "gold":   { "name": { "sw": "Dhahabu",   "en": "Gold" },   "swatch": "#C9A227", "primary": "#7A5A00", "onPrimary": "#FFFFFF", "surface": "#FBF6E6", "onSurface": "#1B1B1B" }
+  },
+  "dark": {
+    "green":  { "primary": "#81C784", "onPrimary": "#0B1F0C", "surface": "#16201A", "onSurface": "#ECECEC" },
+    "violet": { "primary": "#C9A8E8", "onPrimary": "#1E0F2C", "surface": "#1D1724", "onSurface": "#ECECEC" },
+    "white":  { "primary": "#E8C766", "onPrimary": "#231A00", "surface": "#1F1C14", "onSurface": "#ECECEC" },
+    "red":    { "primary": "#EF9A9A", "onPrimary": "#2B0A0A", "surface": "#231617", "onSurface": "#ECECEC" },
+    "rose":   { "primary": "#F2A7C3", "onPrimary": "#2B0E18", "surface": "#24181D", "onSurface": "#ECECEC" },
+    "black":  { "primary": "#BDBDBD", "onPrimary": "#121212", "surface": "#1A1A1A", "onSurface": "#ECECEC" },
+    "gold":   { "primary": "#E0B84F", "onPrimary": "#231A00", "surface": "#1F1C14", "onSurface": "#ECECEC" }
+  },
+  "contrast": "Light primaries on white: green 5.1, violet 9.9, white(gold) 5.3, red 6.6, rose 5.7, black 15.1, gold 6.4. Dark primaries on #121212: all >= 8.7."
+}
