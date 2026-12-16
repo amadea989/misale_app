@@ -1,0 +1,26 @@
+{
+  "scope": "dar-es-salaam",
+  "name": { "sw": "Jimbo Kuu Katoliki la Dar es Salaam", "en": "Metropolitan Archdiocese of Dar es Salaam" },
+  "source": "NOT YET VERIFIED. Every entry needs confirmation from the Archdiocese's liturgy office.",
+  "cathedral": { "name": { "sw": "Kanisa Kuu la Mt. Yosefu, Dar es Salaam", "en": "St Joseph's Cathedral, Dar es Salaam" }, "title": "st-joseph", "confirmed": false },
+  "entries": [
+    {
+      "id": "dedication-of-dar-es-salaam-cathedral",
+      "date": null,
+      "rank": "feast",
+      "color": "white",
+      "name": { "sw": "Kumbukumbu ya Kutabarukiwa kwa Kanisa Kuu la Mt. Yosefu", "en": "Anniversary of the Dedication of St Joseph's Cathedral" },
+      "confirmed": false,
+      "note": "Feast in the whole archdiocese, solemnity in the cathedral itself. Date unknown: ask the archdiocese."
+    },
+    {
+      "id": "patron-of-dar-es-salaam",
+      "date": null,
+      "rank": "feast",
+      "color": "white",
+      "name": { "sw": "Msimamizi Mkuu wa Jimbo Kuu (kuthibitishwa)", "en": "Principal patron of the archdiocese (to be confirmed)" },
+      "confirmed": false,
+      "note": "If the archdiocese has a principal patron, it is a feast here. Unknown."
+    }
+  ]
+}

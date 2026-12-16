@@ -1,0 +1,239 @@
+{
+  "lang": "sw",
+  "about": "Common Catholic prayers in Swahili. verification: 'traditional_verify' = the traditional wording as commonly prayed in Tanzania, written from memory, MUST be checked word for word against the TEC prayer book before release; 'placeholder' = our own wording or our own translation from the Latin, to be replaced by the official TEC text. Line roles follow the database: leader | all | response | rubric.",
+  "prayers": [
+    {
+      "id": "ishara-ya-msalaba",
+      "category": "daily",
+      "title": "Ishara ya Msalaba",
+      "body": "Kwa jina la Baba, na la Mwana, na la Roho Mtakatifu. Amina.",
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "baba-yetu",
+      "category": "daily",
+      "title": "Baba Yetu",
+      "body": "Baba yetu uliye mbinguni,\njina lako litukuzwe,\nufalme wako ufike,\nutakalo lifanyike duniani kama mbinguni.\nUtupe leo mkate wetu wa kila siku,\nutusamehe makosa yetu,\nkama tunavyowasamehe waliotukosea.\nUsitutie katika kishawishi,\nlakini utuopoe maovuni. Amina.",
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "salamu-maria",
+      "category": "marian",
+      "title": "Salamu Maria",
+      "body": "Salamu Maria, umejaa neema, Bwana yu nawe.\nUmebarikiwa kuliko wanawake wote,\nna Yesu, mzao wa tumbo lako, amebarikiwa.\nMaria mtakatifu, Mama wa Mungu,\nutuombee sisi wakosefu,\nsasa na saa ya kufa kwetu. Amina.",
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "atukuzwe-baba",
+      "category": "daily",
+      "title": "Atukuzwe Baba",
+      "body": "Atukuzwe Baba, na Mwana, na Roho Mtakatifu.\nKama mwanzo, na sasa, na siku zote, na milele. Amina.",
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "nasadiki",
+      "category": "daily",
+      "title": "Nasadiki (Kanuni ya Imani ya Mitume)",
+      "body": "Nasadiki kwa Mungu, Baba mwenyezi, muumba wa mbingu na dunia.\nNa kwa Yesu Kristo, Mwanae wa pekee, Bwana wetu;\naliyetungwa kwa uwezo wa Roho Mtakatifu, akazaliwa na Bikira Maria;\nakateswa kwa mamlaka ya Ponsio Pilato, akasulibiwa, akafa, akazikwa;\nakashuka kuzimu; siku ya tatu akafufuka katika wafu;\nakapaa mbinguni, amekaa kuume kwa Mungu Baba mwenyezi;\ntoka huko atakuja kuwahukumu wazima na wafu.\nNasadiki kwa Roho Mtakatifu;\nKanisa takatifu Katoliki, ushirika wa watakatifu;\nmaondoleo ya dhambi;\nufufuko wa miili;\nna uzima wa milele. Amina.",
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "sala-ya-fatima",
+      "category": "rosary_part",
+      "title": "Sala ya Fatima",
+      "body": "Ee Yesu wangu, utusamehe dhambi zetu, utukinge na moto wa milele; uzipeleke mbinguni roho zote, hasa zile zinazohitaji zaidi huruma yako.",
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "salamu-malkia",
+      "category": "marian",
+      "title": "Salamu Malkia (Salve Regina)",
+      "body": "Salamu Malkia, Mama mwenye huruma, uzima, utamu na matumaini yetu, salamu.\nTunakulilia sisi wana wa Eva tuliohamishwa;\ntunakuugulia tukiomboleza na kulia katika bonde hili la machozi.\nBasi, Mwombezi wetu, utuelekezee macho yako ya huruma;\nna baada ya ugeni huu, utuonyeshe Yesu, mzao mbarikiwa wa tumbo lako.\nEe mpole, ee mwema, ee Bikira Maria mtamu.",
+      "lines": [
+        { "role": "leader", "text": "Utuombee, Mzazi Mtakatifu wa Mungu." },
+        { "role": "response", "text": "Tujaliwe ahadi za Kristo." }
+      ],
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "sala-ya-kutubu",
+      "category": "daily",
+      "title": "Sala ya Kutubu",
+      "body": "Ee Mungu wangu, ninatubu kwa moyo wote kwa sababu nimekukosea Wewe, uliye mwema kabisa na unayestahili kupendwa kuliko vitu vyote. Ninachukia dhambi zangu zote. Ninakusudia kwa nguvu ya neema yako nisitende dhambi tena na kuepuka nafasi za dhambi. Amina.",
+      "verification": "placeholder",
+      "note": "Our wording. Replace with the TEC 'Sala ya Kutubu'."
+    },
+    {
+      "id": "sala-ya-imani",
+      "category": "daily",
+      "title": "Sala ya Imani",
+      "body": "Ee Mungu wangu, nasadiki kwa moyo thabiti yote uliyoyafunua na unayotufundisha kwa njia ya Kanisa lako takatifu, kwa sababu Wewe ndiwe ukweli wenyewe, usiyeweza kudanganya wala kudanganywa. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "sala-ya-tumaini",
+      "category": "daily",
+      "title": "Sala ya Tumaini",
+      "body": "Ee Mungu wangu, ninatumaini kwa moyo wote, kwa ajili ya mastahili ya Yesu Kristo, kupata kwako msamaha wa dhambi zangu, neema yako hapa duniani na uzima wa milele mbinguni, kwa sababu umeahidi na wewe ni mwaminifu. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "sala-ya-mapendo",
+      "category": "daily",
+      "title": "Sala ya Mapendo",
+      "body": "Ee Mungu wangu, ninakupenda kuliko vitu vyote kwa moyo wangu wote, kwa sababu wewe ni mwema kabisa na unastahili kupendwa. Na kwa ajili yako ninampenda jirani yangu kama nafsi yangu. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "sala-ya-kujitolea-asubuhi",
+      "category": "daily",
+      "title": "Sala ya Kujitolea Asubuhi",
+      "body": "Ee Yesu, kwa mikono ya Bikira Maria, ninakutolea leo sala zangu, kazi zangu, furaha na mateso yangu yote ya siku hii, kwa nia zote za Moyo wako Mtakatifu, kwa ajili ya Kanisa, kwa nia za Baba Mtakatifu, za Askofu wetu na za familia yangu. Unilinde leo nisitende dhambi. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "malaika-mlinzi",
+      "category": "daily",
+      "title": "Sala kwa Malaika Mlinzi",
+      "body": "Malaika wa Mungu, mlinzi wangu mpendwa, ambaye kwa wema wa Mungu nimekabidhiwa kwako, leo (usiku huu) uniangazie, unilinde, uniongoze na unitawale. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "pumziko-la-milele",
+      "category": "daily",
+      "title": "Kwa ajili ya Marehemu",
+      "lines": [
+        { "role": "leader", "text": "Ee Bwana, uwape pumziko la milele." },
+        { "role": "response", "text": "Na mwanga wa milele uwaangazie." },
+        { "role": "leader", "text": "Wapumzike kwa amani." },
+        { "role": "response", "text": "Amina." }
+      ],
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "sala-kabla-ya-chakula",
+      "category": "daily",
+      "title": "Sala Kabla ya Chakula",
+      "body": "Ee Bwana, utubariki sisi na chakula hiki tunachopokea kwa ukarimu wako, kwa njia ya Kristo Bwana wetu. Uwakumbuke pia wasio na chakula leo. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "sala-baada-ya-chakula",
+      "category": "daily",
+      "title": "Sala Baada ya Chakula",
+      "body": "Tunakushukuru, ee Mungu mwenyezi, kwa mema yako yote, unayeishi na kutawala milele na milele. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "njoo-roho-mtakatifu",
+      "category": "daily",
+      "title": "Njoo, Roho Mtakatifu",
+      "body": "Njoo, Roho Mtakatifu, ujaze mioyo ya waamini wako, uwashe ndani yao moto wa mapendo yako.",
+      "lines": [
+        { "role": "leader", "text": "Uipeleke Roho yako, nao wataumbwa." },
+        { "role": "response", "text": "Nawe utaufanya upya uso wa dunia." },
+        { "role": "rubric", "text": "Tuombe." },
+        { "role": "leader", "text": "Ee Mungu, uliyefundisha mioyo ya waamini wako kwa mwanga wa Roho Mtakatifu, utujalie kwa Roho huyo huyo tupende yaliyo ya haki na tufurahi daima kwa faraja yake. Kwa njia ya Kristo Bwana wetu." },
+        { "role": "response", "text": "Amina." }
+      ],
+      "verification": "placeholder",
+      "note": "Our translation of 'Veni Sancte Spiritus' (short form) from the Latin."
+    },
+    {
+      "id": "kumbuka-ee-bikira-maria",
+      "category": "marian",
+      "title": "Kumbuka, ee Bikira Maria (Memorare)",
+      "body": "Kumbuka, ee Bikira Maria mwenye huruma, kwamba haijasikika kamwe kuwa mtu aliyekimbilia ulinzi wako, aliyeomba msaada wako na kutafuta maombezi yako, ameachwa bila msaada. Kwa matumaini hayo ninakukimbilia, ee Bikira wa mabikira, Mama yangu; ninakuja kwako, ninasimama mbele yako mimi mkosefu, nikiugua. Ee Mama wa Neno aliyejifanya mtu, usidharau maombi yangu, bali uyasikilize kwa wema na kuyakubali. Amina.",
+      "verification": "placeholder",
+      "note": "Our translation from the Latin."
+    },
+    {
+      "id": "sala-kwa-mt-mikaeli",
+      "category": "other",
+      "title": "Sala kwa Mt. Mikaeli Malaika Mkuu",
+      "body": "Mtakatifu Mikaeli Malaika Mkuu, utulinde vitani; uwe kinga yetu dhidi ya uovu na mitego ya shetani. Mungu amkemee, tunaomba kwa unyenyekevu; nawe, ee Mkuu wa jeshi la mbinguni, kwa nguvu ya Mungu umtupe kuzimu shetani na pepo wabaya wote wanaozunguka duniani wakitafuta kuangamiza roho za watu. Amina.",
+      "verification": "placeholder",
+      "note": "Our translation from the Latin (Leo XIII)."
+    },
+    {
+      "id": "sala-ya-usiku",
+      "category": "daily",
+      "title": "Sala ya Kulala",
+      "body": "Ee Bwana, ninakushukuru kwa siku hii na kwa mema yote uliyonijalia. Usiku huu ninajikabidhi mikononi mwako. Unilinde mimi, familia yangu na wote ninaowapenda. Uwape wagonjwa nafuu, wenye huzuni faraja, na marehemu pumziko la milele. Amina.",
+      "verification": "placeholder"
+    },
+    {
+      "id": "kuchunguza-dhamiri",
+      "category": "daily",
+      "title": "Kuchunguza Dhamiri",
+      "lines": [
+        { "role": "rubric", "text": "Kaa kimya kwa muda mfupi. Mshukuru Mungu kwa mema ya leo." },
+        { "role": "rubric", "text": "Jiulize: Nimempenda Mungu na jirani yangu leo? Nimekosea wapi kwa mawazo, maneno, matendo au kwa kutotimiza wajibu wangu?" },
+        { "role": "rubric", "text": "Omba msamaha, kisha sali Sala ya Kutubu." }
+      ],
+      "verification": "placeholder"
+    },
+    {
+      "id": "malaika-wa-bwana",
+      "category": "angelus",
+      "title": "Malaika wa Bwana",
+      "subtitle": "Husaliwa asubuhi, adhuhuri na jioni (nje ya kipindi cha Pasaka)",
+      "lines": [
+        { "role": "leader", "text": "Malaika wa Bwana alimpashia Maria habari." },
+        { "role": "response", "text": "Naye akapata mimba kwa uwezo wa Roho Mtakatifu." },
+        { "role": "all", "text": "Salamu Maria…", "prayerRef": "salamu-maria" },
+        { "role": "leader", "text": "Ndimi mtumishi wa Bwana." },
+        { "role": "response", "text": "Nitendewe ulivyonena." },
+        { "role": "all", "text": "Salamu Maria…", "prayerRef": "salamu-maria" },
+        { "role": "leader", "text": "Neno akafanyika mwili." },
+        { "role": "response", "text": "Akakaa kwetu." },
+        { "role": "all", "text": "Salamu Maria…", "prayerRef": "salamu-maria" },
+        { "role": "leader", "text": "Utuombee, Mzazi Mtakatifu wa Mungu." },
+        { "role": "response", "text": "Tujaliwe ahadi za Kristo." },
+        { "role": "rubric", "text": "Tuombe." },
+        { "role": "leader", "text": "Ee Bwana, tunakuomba utie neema yako mioyoni mwetu, ili sisi tuliojua kwa habari ya Malaika kwamba Kristo Mwanao amejifanya mtu, kwa mateso yake na msalaba wake tufikishwe kwenye utukufu wa ufufuko wake. Kwa njia ya Kristo Bwana wetu." },
+        { "role": "response", "text": "Amina." },
+        { "role": "all", "text": "Atukuzwe Baba… (mara tatu)", "prayerRef": "atukuzwe-baba" }
+      ],
+      "schedule": {
+        "defaultTimes": ["06:00", "12:00", "18:00"],
+        "replacedBy": "malkia-wa-mbingu",
+        "replacedIn": ["easter"],
+        "note": "Traditional times are 6:00, 12:00 and 18:00. Sky mentioned 13:00; local practice must be confirmed. Users can change the times in Settings."
+      },
+      "verification": "traditional_verify"
+    },
+    {
+      "id": "malkia-wa-mbingu",
+      "category": "angelus",
+      "title": "Malkia wa Mbingu (Regina Caeli)",
+      "subtitle": "Husaliwa badala ya Malaika wa Bwana kipindi cha Pasaka",
+      "lines": [
+        { "role": "leader", "text": "Malkia wa mbingu, furahi, aleluya." },
+        { "role": "response", "text": "Kwa kuwa yule uliyestahili kumzaa, aleluya," },
+        { "role": "leader", "text": "Amefufuka kama alivyosema, aleluya." },
+        { "role": "response", "text": "Utuombee kwa Mungu, aleluya." },
+        { "role": "leader", "text": "Furahi na kushangilia, ee Bikira Maria, aleluya." },
+        { "role": "response", "text": "Kwa kuwa Bwana amefufuka kweli, aleluya." },
+        { "role": "rubric", "text": "Tuombe." },
+        { "role": "leader", "text": "Ee Mungu, uliyependa kuufurahisha ulimwengu kwa ufufuko wa Mwanao, Bwana wetu Yesu Kristo, utujalie, tunakuomba, kwa maombezi ya Bikira Maria Mama yake, tufikie furaha ya uzima wa milele. Kwa njia ya Kristo Bwana wetu." },
+        { "role": "response", "text": "Amina." }
+      ],
+      "seasons": ["easter"],
+      "verification": "placeholder",
+      "note": "Our translation from the Latin. Replace with TEC text."
+    },
+    {
+      "id": "sala-ya-mwisho-wa-rozari",
+      "category": "rosary_part",
+      "title": "Sala ya Mwisho wa Rozari",
+      "lines": [
+        { "role": "rubric", "text": "Tuombe." },
+        { "role": "leader", "text": "Ee Mungu, ambaye Mwanao wa pekee, kwa maisha yake, kifo na ufufuko wake, ametupatia tuzo la uzima wa milele; utujalie, tunakuomba, sisi tunaotafakari mafumbo haya katika Rozari Takatifu ya Bikira Maria, tuige yaliyomo na tupate yaliyoahidiwa. Kwa njia ya Kristo Bwana wetu." },
+        { "role": "response", "text": "Amina." }
+      ],
+      "verification": "placeholder",
+      "note": "Our translation of the Latin collect 'Deus, cuius Unigenitus'."
+    }
+  ]
+}

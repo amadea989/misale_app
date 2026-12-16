@@ -1,0 +1,1354 @@
+{
+ "lang": "sw",
+ "about": "Litanies approved for public use. All three are our own Swahili translations from the Latin, marked placeholder: replace with the TEC texts. Each invocation is a leader line followed by the people's response.",
+ "prayers": [
+  {
+   "id": "litania-ya-bikira-maria",
+   "category": "litany",
+   "title": "Litania ya Bikira Maria (Loreto)",
+   "lines": [
+    {
+     "role": "leader",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utusikie."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utusikie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utusikilize."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utusikilize."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Baba wa mbinguni"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Mwana, Mkombozi wa dunia"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Roho Mtakatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Utatu Mtakatifu, Mungu mmoja"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Maria Mtakatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mzazi Mtakatifu wa Mungu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Bikira Mtakatifu wa mabikira"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa Kristo"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa Kanisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa huruma"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa neema ya Mungu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa matumaini"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama safi kabisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama mwenye moyo safi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama usiye na doa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama usiye na kosa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa kupendeza"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa ajabu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa shauri jema"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa Muumba"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mama wa Mkombozi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Bikira mwenye busara"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Bikira mwenye heshima"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Bikira mwenye sifa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Bikira mwenye uwezo"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Bikira mwenye huruma"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Bikira mwaminifu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Kioo cha haki"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Kiti cha hekima"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Sababu ya furaha yetu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Chombo cha kiroho"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Chombo cha heshima"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Chombo bora cha ibada"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Waridi la fumbo"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mnara wa Daudi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mnara wa pembe ya ndovu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Nyumba ya dhahabu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Sanduku la agano"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mlango wa mbingu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Nyota ya asubuhi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Afya ya wagonjwa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Kimbilio la wakosefu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Faraja ya wahamiaji"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mfariji wa wenye huzuni"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Msaada wa Wakristo"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Malaika"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Mababu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Manabii"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Mitume"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Mashahidi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Waungama"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Mabikira"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Watakatifu wote"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia uliyekingiwa dhambi ya asili"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia uliyepalizwa mbinguni"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa Rozari Takatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa familia"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Malkia wa amani"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utusamehe, ee Bwana."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utusikilize, ee Bwana."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Utuombee, Mzazi Mtakatifu wa Mungu."
+    },
+    {
+     "role": "response",
+     "text": "Tujaliwe ahadi za Kristo."
+    },
+    {
+     "role": "rubric",
+     "text": "Tuombe."
+    },
+    {
+     "role": "leader",
+     "text": "Ee Bwana Mungu, tunakuomba utujalie sisi watumishi wako afya ya roho na mwili daima; na kwa maombezi matukufu ya Bikira Maria daima, tuokolewe na huzuni ya sasa na tufurahie furaha ya milele. Kwa njia ya Kristo Bwana wetu."
+    },
+    {
+     "role": "response",
+     "text": "Amina."
+    }
+   ],
+   "verification": "placeholder",
+   "source": "Our translation from the approved Latin text (public domain).",
+   "note": "Includes the 2020 additions: Mama wa huruma, Mama wa matumaini, Faraja ya wahamiaji.",
+   "months": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "litania-ya-mt-yosefu",
+   "category": "litany",
+   "title": "Litania ya Mtakatifu Yosefu",
+   "lines": [
+    {
+     "role": "leader",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utusikie."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utusikie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utusikilize."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utusikilize."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Baba wa mbinguni"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Mwana, Mkombozi wa dunia"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Roho Mtakatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Utatu Mtakatifu, Mungu mmoja"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Maria Mtakatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mtakatifu Yosefu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mzao bora wa Daudi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanga wa Mababu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mume wa Mzazi wa Mungu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mlinzi wa Mkombozi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mlinzi safi wa Bikira"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mlezi wa Mwana wa Mungu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mtetezi mwangalifu wa Kristo"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mtumishi wa Kristo"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mhudumu wa wokovu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Kiongozi wa Familia Takatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Yosefu mwenye haki kabisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Yosefu msafi kabisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Yosefu mwenye busara kabisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Yosefu hodari kabisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Yosefu mtiifu kabisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Yosefu mwaminifu kabisa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Kioo cha uvumilivu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mpenda umaskini"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Kielelezo cha wafanyakazi"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Fahari ya maisha ya nyumbani"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mlinzi wa mabikira"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Tegemeo la familia"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Msaada katika shida"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Faraja ya wenye taabu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Tumaini la wagonjwa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Msimamizi wa walio uhamishoni"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Msimamizi wa wanaoteseka"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Msimamizi wa maskini"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Msimamizi wa wanaokufa"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Kitisho cha mashetani"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mlinzi wa Kanisa Takatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuombee."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utusamehe, ee Bwana."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utusikilize, ee Bwana."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Alimweka kuwa bwana wa nyumba yake."
+    },
+    {
+     "role": "response",
+     "text": "Na mkuu wa mali yake yote."
+    },
+    {
+     "role": "rubric",
+     "text": "Tuombe."
+    },
+    {
+     "role": "leader",
+     "text": "Ee Mungu, kwa maongozi yako yasiyoelezeka ulimchagua Mtakatifu Yosefu awe mume wa Mama yako mtakatifu kabisa; utujalie, tunakuomba, sisi tunaomheshimu duniani kama mlinzi wetu, tustahili kuwa naye mbinguni kama mwombezi wetu. Unayeishi na kutawala milele na milele."
+    },
+    {
+     "role": "response",
+     "text": "Amina."
+    }
+   ],
+   "verification": "placeholder",
+   "source": "Our translation from the approved Latin text (public domain).",
+   "note": "Includes the 2021 additions (Mlinzi wa Mkombozi, Mtumishi wa Kristo, Mhudumu wa wokovu, Msaada katika shida, Msimamizi wa walio uhamishoni, wa wanaoteseka, wa maskini).",
+   "months": [
+    3
+   ]
+  },
+  {
+   "id": "litania-ya-moyo-mtakatifu",
+   "category": "litany",
+   "title": "Litania ya Moyo Mtakatifu wa Yesu",
+   "lines": [
+    {
+     "role": "leader",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "response",
+     "text": "Bwana, utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utusikie."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utusikie."
+    },
+    {
+     "role": "leader",
+     "text": "Kristo, utusikilize."
+    },
+    {
+     "role": "response",
+     "text": "Kristo, utusikilize."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Baba wa mbinguni"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Mwana, Mkombozi wa dunia"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Mungu Roho Mtakatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Utatu Mtakatifu, Mungu mmoja"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, Mwana wa Baba wa milele"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uliyeumbwa na Roho Mtakatifu tumboni mwa Bikira Mama"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uliyeungana kabisa na Neno wa Mungu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, wenye utukufu usio na mipaka"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, hekalu takatifu la Mungu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, hema la Aliye juu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, nyumba ya Mungu na mlango wa mbingu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, tanuru liwakalo la mapendo"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, chemchemi ya haki na mapendo"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uliyejaa wema na upendo"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, kilindi cha fadhila zote"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, unaostahili sifa zote"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, mfalme na kitovu cha mioyo yote"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, ndani yako mna hazina zote za hekima na elimu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, ndani yako unakaa utimilifu wote wa Umungu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, ambaye Baba amependezwa nawe"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, ambaye kwa utimilifu wako sisi sote tumepokea"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, tamaa ya milima ya milele"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, mvumilivu na mwingi wa huruma"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, mkarimu kwa wote wakuombao"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, chemchemi ya uzima na utakatifu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, kipatanisho cha dhambi zetu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uliyeshibishwa matukano"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uliyepondwa kwa ajili ya maovu yetu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uliyetii hata kufa"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uliyetobolewa kwa mkuki"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, chemchemi ya faraja yote"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, uzima wetu na ufufuko wetu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, amani yetu na upatanisho wetu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, sadaka ya wakosefu"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, wokovu wa wakutumainio"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, tumaini la wafao ndani yako"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Moyo wa Yesu, furaha ya watakatifu wote"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utusamehe, ee Bwana."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utusikilize, ee Bwana."
+    },
+    {
+     "role": "leader",
+     "text": "Mwanakondoo wa Mungu, uondoaye dhambi za dunia,"
+    },
+    {
+     "role": "response",
+     "text": "utuhurumie."
+    },
+    {
+     "role": "leader",
+     "text": "Yesu, mpole na mnyenyekevu wa moyo."
+    },
+    {
+     "role": "response",
+     "text": "Ufanye mioyo yetu ifanane na Moyo wako."
+    },
+    {
+     "role": "rubric",
+     "text": "Tuombe."
+    },
+    {
+     "role": "leader",
+     "text": "Ee Mungu mwenyezi wa milele, uutazame Moyo wa Mwanao mpendwa, na sifa na malipizi anayokutolea kwa niaba ya wakosefu; nawe kwa wema wako uwasamehe wanaoomba huruma yako, kwa jina la Mwanao huyo Yesu Kristo, anayeishi na kutawala pamoja nawe milele na milele."
+    },
+    {
+     "role": "response",
+     "text": "Amina."
+    }
+   ],
+   "verification": "placeholder",
+   "source": "Our translation from the approved Latin text (public domain).",
+   "note": "33 invocations as approved by Leo XIII (1899).",
+   "months": [
+    6
+   ]
+  }
+ ]
+}

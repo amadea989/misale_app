@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<title>Misale: simu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+body{margin:0}
+a{color:#5B2A86}a:hover{color:#3E1C5C}
+button:focus-visible{outline:2px solid #1F1D1A;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 430px; height: 930px; box-sizing: border-box; background: #ECEAE4; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px 20px; font-family: Inter, system-ui, sans-serif; color: #1F1D1A">
+<div style="width: 390px; display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<span style="font-size: 12px; font-weight: 600; color: #4A463F; line-height: 1.2">Onyesho la rangi<br><span style="font-weight: 500; color: #5F5B53">(kwa majaribio tu)</span></span>
+<div style="display: flex; gap: 8px">
+<sc-for list="{{swatches}}" as="s" hint-placeholder-count="7">
+<button aria-label="{{s.name}}" title="{{s.name}}" onClick="{{s.pick}}" style="width: 28px; height: 28px; border-radius: 50%; border: 1px solid #A9A396; background: {{s.swatch}}; box-shadow: {{s.ring}}; cursor: pointer; padding: 0"></button>
+</sc-for>
+</div>
+</div>
+<div style="width: 390px; height: 844px; border-radius: 36px; overflow: hidden; background: #FAFAF7; box-shadow: 0 10px 30px rgba(0,0,0,0.18); border: 1px solid #D6D2C8; display: flex; flex-direction: column">
+<div style="flex: 1; overflow-y: auto; min-height: 0">
+
+<sc-if value="{{isLeo}}" hint-placeholder-val="{{true}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 34px 20px 22px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px">
+<span>{{day.date}}</span>
+<button onClick="{{goSet}}" style="font: inherit; font-size: 12px; font-weight: 600; color: {{t.headInk}}; background: {{t.pill}}; border: none; border-radius: 999px; padding: 6px 10px; cursor: pointer">{{jimbo.short}}</button>
+</div>
+<h1 style="font-family: Literata, Georgia, serif; font-size: 26px; line-height: 1.2; margin: 12px 0 6px; font-weight: 600">{{day.title}}</h1>
+<div style="font-size: 13px">{{day.season}} · {{day.rank}}</div>
+<div style="margin-top: 12px; display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: {{t.pill}}">
+<span style="width: 12px; height: 12px; border-radius: 50%; background: {{t.swatch}}; border: 1px solid {{t.headInk}}"></span>Rangi ya liturujia: {{t.name}}</div>
+<sc-if value="{{isSample}}" hint-placeholder-val="{{false}}">
+<div style="margin-top: 10px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em">MFANO · SIKU YA KUONYESHA RANGI HII</div>
+</sc-if>
+</div>
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 16px">Masomo ya Leo</h2>
+<span style="font-size: 12px; color: #5F5B53">Mwaka B · I</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px; font-size: 14px">
+<div style="display: flex; justify-content: space-between; gap: 8px"><span style="color: #5F5B53">Somo la Kwanza</span><span style="font-weight: 600">Isa 45:6b-8, 18, 21b-25</span></div>
+<div style="display: flex; justify-content: space-between; gap: 8px"><span style="color: #5F5B53">Zaburi</span><span style="font-weight: 600">Zab 85:9-14</span></div>
+<div style="display: flex; justify-content: space-between; gap: 8px"><span style="color: #5F5B53">Injili</span><span style="font-weight: 600">Lk 7:18b-23</span></div>
+</div>
+<button onClick="{{goMasomo}}" style="margin-top: 14px; width: 100%; height: 44px; border-radius: 12px; border: none; background: {{t.accent}}; color: #FFFFFF; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Soma masomo</button>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 8px 16px">
+<h2 style="margin: 8px 0 4px; font-size: 16px">Nyakati za Sala</h2>
+<button onClick="{{openAsubuhi}}" style="width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: space-between; background: transparent; border: none; border-bottom: 1px solid #EFECE5; font: inherit; font-size: 14px; color: #1F1D1A; cursor: pointer; padding: 0"><span>Sala ya Asubuhi</span><span style="color: #5F5B53">06:00 · Imesaliwa</span></button>
+<button onClick="{{openMalaika}}" style="width: calc(100% + 16px); margin: 0 -8px; min-height: 56px; display: flex; align-items: center; justify-content: space-between; background: {{t.soft}}; border: none; border-radius: 10px; font: inherit; font-size: 14px; color: #1F1D1A; cursor: pointer; padding: 0 8px; text-align: left"><span><b>Malaika wa Bwana</b><br><span style="font-size: 12px; color: #5F5B53">Inayofuata</span></span><span style="font-weight: 700; color: {{t.accent}}">{{angelusTime}}</span></button>
+<button onClick="{{openJioni}}" style="width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: space-between; background: transparent; border: none; font: inherit; font-size: 14px; color: #1F1D1A; cursor: pointer; padding: 0"><span>Sala ya Jioni</span><span style="color: #5F5B53">18:00</span></button>
+</section>
+<button onClick="{{goSaint}}" style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 16px; display: flex; gap: 14px; align-items: center; text-align: left; font: inherit; color: #1F1D1A; cursor: pointer">
+<span style="width: 52px; height: 52px; flex: none; border-radius: 50%; background: {{t.soft}}; color: {{t.accent}}; display: flex; align-items: center; justify-content: center; font-family: Literata, Georgia, serif; font-size: 22px; font-weight: 600">A</span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; color: #5F5B53; font-weight: 600">MTAKATIFU WA SIKU</span><span style="font-size: 16px; font-weight: 700">Mt. Adelaida, Malkia</span><span style="font-size: 13px; color: #5F5B53">Historia na sala yake</span></span>
+</button>
+<button onClick="{{openNovena}}" style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 16px; text-align: left; font: inherit; color: #1F1D1A; cursor: pointer">
+<span style="display: flex; justify-content: space-between"><b style="font-size: 15px">Novena ya Noeli</b><span style="font-size: 13px; color: #5F5B53">Siku 1 kati ya 9</span></span>
+<span style="display: block; height: 8px; border-radius: 4px; background: #EFECE5; margin-top: 10px"><span style="display: block; width: 11%; height: 8px; border-radius: 4px; background: {{t.accent}}"></span></span>
+</button>
+<button onClick="{{goRozari}}" style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 16px; display: flex; justify-content: space-between; align-items: center; text-align: left; font: inherit; color: #1F1D1A; cursor: pointer">
+<span><span style="display: block; font-size: 12px; color: #5F5B53; font-weight: 600">ROZARI YA LEO</span><b style="font-size: 15px">Matendo ya Utukufu</b></span>
+<span style="font-size: 14px; font-weight: 700; color: {{t.accent}}">Anza ›</span>
+</button>
+</div>
+</sc-if>
+
+<sc-if value="{{isMasomo}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 30px 12px 14px; display: flex; align-items: center; gap: 6px">
+<button aria-label="Rudi" onClick="{{goLeo}}" style="width: 44px; height: 44px; border: none; background: transparent; color: {{t.headInk}}; cursor: pointer; padding: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div><h1 style="margin: 0; font-size: 19px">Masomo ya Leo</h1><div style="font-size: 12px">{{day.title}}</div></div>
+</div>
+<div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 18px; font-family: Literata, Georgia, serif; font-size: {{readSize}}; line-height: 1.6">
+<div><div style="font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; color: {{t.accent}}; letter-spacing: 0.05em">SOMO LA KWANZA · ISA 45:6b-8, 18, 21b-25</div>
+<p style="margin: 6px 0 0; border: 1px dashed #B9B3A6; border-radius: 10px; padding: 12px; background: #F6F4EE; color: #4A463F">[PLACEHOLDER] Maandishi ya somo yataingizwa kutoka Lekshenari rasmi ya Kiswahili (TEC).</p></div>
+<div><div style="font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; color: {{t.accent}}; letter-spacing: 0.05em">ZABURI YA KUITIKIZANA · ZAB 85</div>
+<p style="margin: 6px 0 0"><b>K.</b> [MFANO wa kiitikio — kitathibitishwa]</p>
+<p style="margin: 6px 0 0; border: 1px dashed #B9B3A6; border-radius: 10px; padding: 12px; background: #F6F4EE; color: #4A463F">[PLACEHOLDER] Beti za zaburi.</p></div>
+<div><div style="font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; color: {{t.accent}}; letter-spacing: 0.05em">INJILI · LK 7:18b-23</div>
+<p style="margin: 6px 0 0; border: 1px dashed #B9B3A6; border-radius: 10px; padding: 12px; background: #F6F4EE; color: #4A463F">[PLACEHOLDER] Maandishi ya Injili.</p></div>
+</div>
+</sc-if>
+
+<sc-if value="{{isSala}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 34px 20px 18px"><h1 style="margin: 0; font-family: Literata, Georgia, serif; font-size: 26px">Sala</h1><div style="font-size: 13px; margin-top: 4px">Sala, rozari, litania na novena</div></div>
+<div style="padding: 12px 16px 20px; display: flex; flex-direction: column; gap: 16px">
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="5">
+<section>
+<h2 style="margin: 0 0 6px 4px; font-size: 12px; letter-spacing: 0.06em; color: #5F5B53; text-transform: uppercase">{{g.title}}</h2>
+<div style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 14px; overflow: hidden">
+<sc-for list="{{g.items}}" as="it" hint-placeholder-count="4">
+<button onClick="{{it.open}}" style="width: 100%; min-height: 50px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 14px; background: #FFFFFF; border: none; border-bottom: 1px solid #F0EDE6; font: inherit; font-size: 15px; color: #1F1D1A; text-align: left; cursor: pointer"><span>{{it.name}}</span><span style="font-size: 12px; color: #5F5B53; text-align: right">{{it.meta}}</span></button>
+</sc-for>
+</div>
+</section>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{isSalaDetail}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 30px 12px 14px; display: flex; align-items: center; gap: 6px">
+<button aria-label="Rudi" onClick="{{goSala}}" style="width: 44px; height: 44px; border: none; background: transparent; color: {{t.headInk}}; cursor: pointer; padding: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div><h1 style="margin: 0; font-size: 19px">{{prayer.name}}</h1><div style="font-size: 12px">{{prayer.meta}}</div></div>
+</div>
+<p style="margin: 0; padding: 20px; font-family: Literata, Georgia, serif; font-size: {{readSize}}; line-height: 1.65; white-space: pre-line">{{prayer.body}}</p>
+</sc-if>
+
+<sc-if value="{{isRozari}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 30px 12px 14px; display: flex; align-items: center; gap: 6px">
+<button aria-label="Rudi" onClick="{{goSala}}" style="width: 44px; height: 44px; border: none; background: transparent; color: {{t.headInk}}; cursor: pointer; padding: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div><h1 style="margin: 0; font-size: 19px">Rozari Takatifu</h1><div style="font-size: 12px">{{R.name}}</div></div>
+</div>
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 6px; flex-wrap: wrap">
+<sc-for list="{{rosaryChips}}" as="c" hint-placeholder-count="4">
+<button onClick="{{c.pick}}" style="height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid {{c.border}}; background: {{c.bg}}; color: {{c.ink}}; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 18px; text-align: center">
+<div style="font-size: 12px; font-weight: 700; color: {{t.accent}}; letter-spacing: 0.06em">FUMBO LA {{dec1}} KATI YA 5</div>
+<div style="font-family: Literata, Georgia, serif; font-size: 22px; font-weight: 600; margin: 8px 0 16px; line-height: 1.3">{{curMystery}}</div>
+<div style="display: flex; justify-content: center; gap: 8px">
+<sc-for list="{{beads}}" as="b" hint-placeholder-count="10">
+<span style="width: 18px; height: 18px; border-radius: 50%; border: 2px solid {{b.border}}; background: {{b.fill}}; box-sizing: border-box"></span>
+</sc-for>
+</div>
+<div style="font-size: 13px; color: #5F5B53; margin-top: 10px">Salamu Maria {{bead}} / 10</div>
+<div style="display: flex; gap: 10px; margin-top: 16px">
+<button onClick="{{prevBead}}" style="flex: 1; height: 48px; border-radius: 12px; border: 1px solid #CFCAC0; background: #FFFFFF; font: inherit; font-size: 15px; font-weight: 600; color: #2B2924; cursor: pointer">‹ Nyuma</button>
+<button onClick="{{nextBead}}" style="flex: 2; height: 48px; border-radius: 12px; border: none; background: {{t.accent}}; font: inherit; font-size: 15px; font-weight: 600; color: #FFFFFF; cursor: pointer">Endelea ›</button>
+</div>
+<sc-if value="{{rosaryDone}}" hint-placeholder-val="{{false}}"><div style="margin-top: 12px; font-size: 14px; font-weight: 600; color: {{t.accent}}">Rozari imekamilika. Salamu Malkia...</div></sc-if>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 6px">
+<sc-for list="{{mysteries}}" as="m" hint-placeholder-count="5">
+<button onClick="{{m.pick}}" style="width: 100%; min-height: 44px; display: flex; gap: 10px; align-items: center; padding: 6px 10px; border: none; border-radius: 10px; background: {{m.bg}}; font: inherit; font-size: 14px; font-weight: {{m.weight}}; color: {{m.ink}}; text-align: left; cursor: pointer"><span style="width: 20px; color: #5F5B53">{{m.n}}</span>{{m.text}}</button>
+</sc-for>
+</section>
+<div style="font-size: 12px; color: #5F5B53">[MFANO] Maneno ya matendo yatathibitishwa na maandishi rasmi.</div>
+</div>
+</sc-if>
+
+<sc-if value="{{isKalenda}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 34px 20px 16px">
+<h1 style="margin: 0; font-family: Literata, Georgia, serif; font-size: 26px">Kalenda</h1>
+<div style="display: flex; gap: 8px; margin-top: 12px">
+<sc-for list="{{jimboOpts}}" as="j" hint-placeholder-count="2">
+<button onClick="{{j.pick}}" aria-pressed="{{j.pressed}}" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid {{t.headInk}}; background: {{t.pill}}; color: {{t.headInk}}; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">{{j.label}} <span style="font-weight: 400">{{j.mark}}</span></button>
+</sc-for>
+</div>
+</div>
+<div style="padding: 14px 12px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 0 4px">
+<button aria-label="Mwezi uliopita" style="width: 44px; height: 44px; border: none; background: transparent; font-size: 20px; color: #5F5B53">‹</button>
+<b style="font-size: 16px">Desemba 2026</b>
+<button aria-label="Mwezi ujao" style="width: 44px; height: 44px; border: none; background: transparent; font-size: 20px; color: #5F5B53">›</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; text-align: center; font-size: 11px; color: #5F5B53; font-weight: 600">
+<span>Jpl</span><span>Jtt</span><span>Jnn</span><span>Jtn</span><span>Alh</span><span>Ijm</span><span>Jms</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px">
+<sc-for list="{{calDays}}" as="d" hint-placeholder-count="33">
+<sc-if value="{{d.isDay}}" hint-placeholder-val="{{true}}">
+<button onClick="{{d.pick}}" aria-label="{{d.aria}}" style="height: 48px; border-radius: 10px; border: 1.5px solid {{d.border}}; background: {{d.bg}}; font: inherit; font-size: 14px; font-weight: {{d.weight}}; color: #1F1D1A; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 0">{{d.n}}<span style="display: flex; gap: 3px"><span style="width: 8px; height: 8px; border-radius: 50%; background: {{d.dot}}; border: 1px solid {{d.dotBorder}}; box-sizing: border-box"></span><sc-if value="{{d.hasEvt}}" hint-placeholder-val="{{false}}"><span style="width: 8px; height: 8px; border-radius: 2px; background: {{d.evtColor}}"></span></sc-if></span></button>
+</sc-if>
+<sc-if value="{{d.isBlank}}" hint-placeholder-val="{{false}}"><span></span></sc-if>
+</sc-for>
+</div>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 14px 16px">
+<div style="font-size: 12px; color: #5F5B53; font-weight: 600">{{selDay.date}}</div>
+<div style="font-family: Literata, Georgia, serif; font-size: 18px; font-weight: 600; margin: 4px 0">{{selDay.name}}</div>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #4A463F"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{selDay.swatch}}; border: 1px solid {{selDay.swBorder}}"></span>{{selDay.colorName}} · {{selDay.rank}}</div>
+<sc-for list="{{selDay.events}}" as="e" hint-placeholder-count="0"><div style="margin-top: 10px; padding: 8px 10px; border-radius: 10px; background: {{t.soft}}; font-size: 13px"><b>Jimbo:</b> {{e.title}}</div></sc-for>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 12px 16px">
+<h2 style="margin: 0 0 6px; font-size: 14px">Matukio ya {{jimbo.name}}</h2>
+<sc-for list="{{jimboEvents}}" as="e" hint-placeholder-count="2">
+<button onClick="{{e.pick}}" style="width: 100%; min-height: 44px; display: flex; gap: 12px; align-items: center; background: transparent; border: none; font: inherit; font-size: 13px; color: #1F1D1A; text-align: left; cursor: pointer; padding: 0"><b style="width: 48px; color: {{t.accent}}">{{e.when}}</b>{{e.title}}</button>
+</sc-for>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{isSaint}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 30px 12px 24px">
+<button aria-label="Rudi" onClick="{{goLeo}}" style="width: 44px; height: 44px; border: none; background: transparent; color: {{t.headInk}}; cursor: pointer; padding: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div style="padding: 0 8px; display: flex; gap: 14px; align-items: center">
+<div data-picture-slot style="width: 72px; height: 72px; flex: none; border-radius: 50%; background: {{t.pill}}; display: flex; align-items: center; justify-content: center; font-size: 11px; text-align: center">Picha</div>
+<div><div style="font-size: 12px; font-weight: 600">16 DESEMBA · MTAKATIFU WA SIKU</div><h1 style="margin: 4px 0; font-family: Literata, Georgia, serif; font-size: 24px">Mt. Adelaida, Malkia</h1><div style="font-size: 13px">c. 931–999</div></div>
+</div>
+</div>
+<div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 16px; font-size: {{readSize}}; line-height: 1.6">
+<section><h2 style="margin: 0 0 6px; font-size: 16px">Historia</h2>
+<p style="margin: 0; font-family: Literata, Georgia, serif">Malkia wa Italia, baadaye Mfalme-mke wa Dola Takatifu ya Kirumi. Alikumbukwa kwa huruma kwa maskini na kwa kujenga monasteri.</p>
+<p style="margin: 8px 0 0; border: 1px dashed #B9B3A6; border-radius: 10px; padding: 12px; background: #F6F4EE; color: #4A463F; font-size: 14px">[PLACEHOLDER] Historia kamili, iliyoidhinishwa, itaongezwa.</p></section>
+<section><h2 style="margin: 0 0 6px; font-size: 16px">Sala</h2>
+<p style="margin: 0; border: 1px dashed #B9B3A6; border-radius: 10px; padding: 12px; background: #F6F4EE; color: #4A463F; font-size: 14px">[PLACEHOLDER] Sala kwa Mt. Adelaida.</p>
+<button onClick="{{openSaintPrayer}}" style="margin-top: 10px; width: 100%; height: 44px; border-radius: 12px; border: none; background: {{t.accent}}; color: #FFFFFF; font: inherit; font-weight: 600; cursor: pointer">Fungua sala</button></section>
+</div>
+</sc-if>
+
+<sc-if value="{{isBiblia}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 34px 20px 16px"><h1 style="margin: 0; font-family: Literata, Georgia, serif; font-size: 26px">Biblia Takatifu</h1>
+<label for="ph-search" style="display: block; font-size: 12px; margin-top: 10px">Tafuta katika Biblia</label>
+<input id="ph-search" placeholder="mf. Yohane 3:16" style="margin-top: 4px; width: 100%; box-sizing: border-box; height: 42px; border-radius: 10px; border: none; padding: 0 12px; font: inherit; font-size: 14px">
+</div>
+<div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="padding: 10px 12px; border-radius: 10px; border: 1px dashed #B9B3A6; background: #F6F4EE; font-size: 12px; color: #4A463F">[PLACEHOLDER] Maandishi ya Biblia yanasubiri faili na leseni kutoka TEC.</div>
+<div style="display: flex; gap: 8px">
+<sc-for list="{{tesTabs}}" as="x" hint-placeholder-count="2">
+<button onClick="{{x.pick}}" style="flex: 1; height: 40px; border-radius: 999px; border: 1px solid {{x.border}}; background: {{x.bg}}; color: {{x.ink}}; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">{{x.label}}</button>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{books}}" as="b" hint-placeholder-count="12">
+<button onClick="{{b.pick}}" style="min-height: 44px; border-radius: 10px; border: 1px solid #E7E4DC; background: {{b.bg}}; color: {{b.ink}}; font: inherit; font-size: 12px; font-weight: {{b.weight}}; cursor: pointer; padding: 4px">{{b.name}}</button>
+</sc-for>
+</div>
+<div style="font-size: 12px; color: #5F5B53">{{moreBooks}}</div>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 14px 16px">
+<h2 style="margin: 0 0 10px; font-family: Literata, Georgia, serif; font-size: 18px">{{bookName}} 1</h2>
+<sc-for list="{{verses}}" as="v" hint-placeholder-count="8">
+<div style="display: flex; gap: 8px; margin-bottom: 8px"><sup style="font-size: 11px; color: {{t.accent}}; font-weight: 700; width: 14px">{{v.n}}</sup><span style="flex: 1; display: flex; flex-direction: column; gap: 5px"><span style="height: 8px; border-radius: 4px; background: #E3DFD6; width: {{v.w1}}"></span><span style="height: 8px; border-radius: 4px; background: #E3DFD6; width: {{v.w2}}"></span></span></div>
+</sc-for>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{isSet}}" hint-placeholder-val="{{false}}">
+<div style="background: {{t.head}}; color: {{t.headInk}}; padding: 34px 20px 18px"><h1 style="margin: 0; font-family: Literata, Georgia, serif; font-size: 26px">Mipangilio</h1></div>
+<div style="padding: 14px 16px 24px; display: flex; flex-direction: column; gap: 14px">
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 14px 16px">
+<h2 style="margin: 0 0 8px; font-size: 14px">Jimbo lako</h2>
+<sc-for list="{{jimboOpts}}" as="j" hint-placeholder-count="2">
+<button onClick="{{j.pick}}" aria-pressed="{{j.pressed}}" style="width: 100%; min-height: 44px; margin-bottom: 6px; border-radius: 10px; border: 1px solid {{j.border}}; background: {{j.bg}}; color: {{j.ink}}; font: inherit; font-size: 14px; font-weight: 600; text-align: left; padding: 0 12px; cursor: pointer">{{j.full}}</button>
+</sc-for>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 14px 16px">
+<h2 style="margin: 0 0 4px; font-size: 14px">Muda wa Malaika wa Bwana</h2>
+<div style="font-size: 12px; color: #5F5B53; margin-bottom: 8px">Kwa desturi: 06:00, 12:00 na 18:00. Chagua desturi ya parokia yako.</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap">
+<sc-for list="{{angOpts}}" as="o" hint-placeholder-count="3">
+<button onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="height: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.ink}}; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">{{o.label}}</button>
+</sc-for>
+</div>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 6px 16px">
+<h2 style="margin: 8px 0 2px; font-size: 14px">Vikumbusho</h2>
+<sc-for list="{{notifs}}" as="n" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 48px; border-bottom: 1px solid #F0EDE6; font-size: 14px"><span>{{n.label}} <span style="color: #5F5B53; font-size: 12px">· {{n.meta}}</span></span>
+<button aria-label="{{n.label}}" aria-pressed="{{n.pressed}}" onClick="{{n.toggle}}" style="position: relative; width: 46px; height: 26px; border-radius: 13px; border: none; background: {{n.track}}; cursor: pointer; padding: 0"><span style="position: absolute; top: 2px; left: {{n.knob}}; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF"></span></button></div>
+</sc-for>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 14px 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><h2 style="margin: 0; font-size: 14px">Rangi kufuata kalenda</h2>
+<button aria-label="Rangi kufuata kalenda" aria-pressed="{{autoPressed}}" onClick="{{toggleAuto}}" style="position: relative; width: 46px; height: 26px; flex: none; border-radius: 13px; border: none; background: {{autoTrack}}; cursor: pointer; padding: 0"><span style="position: absolute; top: 2px; left: {{autoKnob}}; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF"></span></button></div>
+<div style="font-size: 12px; color: #5F5B53; margin-top: 6px">{{autoNote}}</div>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #E7E4DC; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between"><h2 style="margin: 0; font-size: 14px">Ukubwa wa maandishi</h2>
+<div style="display: flex; gap: 6px"><sc-for list="{{fsOpts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="width: 44px; height: 38px; border-radius: 10px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.ink}}; font: inherit; font-weight: 700; cursor: pointer">{{o.label}}</button></sc-for></div></div>
+<div style="display: flex; align-items: center; justify-content: space-between; font-size: 14px"><h2 style="margin: 0; font-size: 14px">Lugha</h2><span>Kiswahili <span style="color: #5F5B53; font-size: 12px">(English baadaye)</span></span></div>
+</section>
+</div>
+</sc-if>
+
+</div>
+<nav style="height: 70px; flex: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid #E7E4DC; background: #FFFFFF; padding-bottom: 6px">
+<button onClick="{{goLeo}}" style="border: none; background: transparent; color: {{cLeo}}; font: inherit; font-size: 11px; font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg>Leo</button>
+<button onClick="{{goSala}}" style="border: none; background: transparent; color: {{cSala}}; font: inherit; font-size: 11px; font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"></path></svg>Sala</button>
+<button onClick="{{goKalenda}}" style="border: none; background: transparent; color: {{cKalenda}}; font: inherit; font-size: 11px; font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Kalenda</button>
+<button onClick="{{goBiblia}}" style="border: none; background: transparent; color: {{cBiblia}}; font: inherit; font-size: 11px; font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4a2 2 0 0 1 2-2h12v18H7a2 2 0 0 0-2 2z"></path><path d="M12 6v8M9 9h6"></path></svg>Biblia</button>
+<button onClick="{{goSet}}" style="border: none; background: transparent; color: {{cSet}}; font: inherit; font-size: 11px; font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"></path><circle cx="16" cy="6" r="2"></circle><circle cx="10" cy="12" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg>Zaidi</button>
+</nav>
+</div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"liturgicalColor":{"editor":"enum","options":["nyeupe","nyekundu","kijani","zambarau","waridi","nyeusi","dhahabu"],"default":"zambarau"},"$preview":{"width":430,"height":930}}'>
+const THEMES = {
+  nyeupe:   { name: 'Nyeupe',   swatch: '#FFFDF5', head: '#F4EFE2', headInk: '#2E2512', accent: '#8A6500', soft: '#FFFBEF', pill: 'rgba(0,0,0,0.07)' },
+  nyekundu: { name: 'Nyekundu', swatch: '#B71C1C', head: '#B71C1C', headInk: '#FFFFFF', accent: '#B71C1C', soft: '#FBEDED', pill: 'rgba(255,255,255,0.18)' },
+  kijani:   { name: 'Kijani',   swatch: '#2E7D32', head: '#2E7D32', headInk: '#FFFFFF', accent: '#2E7D32', soft: '#EEF6EE', pill: 'rgba(255,255,255,0.18)' },
+  zambarau: { name: 'Zambarau', swatch: '#5B2C83', head: '#5B2C83', headInk: '#FFFFFF', accent: '#5B2C83', soft: '#F4EEF9', pill: 'rgba(255,255,255,0.18)' },
+  waridi:   { name: 'Waridi',   swatch: '#E8A0B8', head: '#AD3F66', headInk: '#FFFFFF', accent: '#AD3F66', soft: '#FBF0F4', pill: 'rgba(255,255,255,0.18)' },
+  nyeusi:   { name: 'Nyeusi',   swatch: '#1A1A1A', head: '#262626', headInk: '#FFFFFF', accent: '#262626', soft: '#F2F2F2', pill: 'rgba(255,255,255,0.16)' },
+  dhahabu:  { name: 'Dhahabu',  swatch: '#C9A227', head: '#7A5A00', headInk: '#FFFFFF', accent: '#7A5A00', soft: '#FBF6E6', pill: 'rgba(255,255,255,0.18)' }
+};
+const ORDER = ['nyeupe', 'nyekundu', 'kijani', 'zambarau', 'waridi', 'nyeusi', 'dhahabu'];
+const SAMPLE = {
+  zambarau: { date: 'Jumatano, 16 Desemba 2026', title: 'Jumatano, Juma la 3 la Majilio', season: 'Majilio', rank: 'Siku ya juma', sample: false },
+  waridi:   { date: 'Jumapili, 13 Desemba 2026', title: 'Dominika ya 3 ya Majilio (Gaudete)', season: 'Majilio', rank: 'Dominika', sample: true },
+  nyeupe:   { date: 'Ijumaa, 25 Desemba 2026', title: 'Kuzaliwa kwa Bwana (Noeli)', season: 'Kipindi cha Noeli', rank: 'Sherehe', sample: true },
+  nyekundu: { date: 'Jumamosi, 26 Desemba 2026', title: 'Mt. Stefano, Shahidi wa Kwanza', season: 'Kipindi cha Noeli', rank: 'Sikukuu', sample: true },
+  kijani:   { date: 'Jumapili, 17 Januari 2027', title: 'Dominika ya 2 ya Mwaka', season: 'Kipindi cha Kawaida', rank: 'Dominika', sample: true },
+  nyeusi:   { date: 'Jumanne, 2 Novemba 2027', title: 'Kumbukumbu ya Marehemu Waamini Wote', season: 'Kipindi cha Kawaida', rank: 'Kumbukumbu (nyeusi ni hiari)', sample: true },
+  dhahabu:  { date: 'Jumapili, 28 Machi 2027', title: 'Dominika ya Pasaka', season: 'Kipindi cha Pasaka', rank: 'Sherehe (dhahabu badala ya nyeupe)', sample: true }
+};
+const WD = ['Jumapili', 'Jumatatu', 'Jumanne', 'Jumatano', 'Alhamisi', 'Ijumaa', 'Jumamosi'];
+const DEC = {"1": ["Jumanne, Juma la 1 la Majilio", "Siku ya juma", "zambarau"], "2": ["Jumatano, Juma la 1 la Majilio", "Siku ya juma", "zambarau"], "3": ["Mt. Fransisko Ksaveri, Padre", "Kumbukumbu", "nyeupe"], "4": ["Ijumaa, Juma la 1 la Majilio", "Siku ya juma", "zambarau"], "5": ["Jumamosi, Juma la 1 la Majilio", "Siku ya juma", "zambarau"], "6": ["Dominika ya 2 ya Majilio", "Dominika", "zambarau"], "7": ["Mt. Ambrosi, Askofu na Mwalimu wa Kanisa", "Kumbukumbu", "nyeupe"], "8": ["Bikira Maria Mkingiwa Dhambi ya Asili", "Sherehe", "nyeupe"], "9": ["Jumatano, Juma la 2 la Majilio", "Siku ya juma", "zambarau"], "10": ["Alhamisi, Juma la 2 la Majilio", "Siku ya juma", "zambarau"], "11": ["Ijumaa, Juma la 2 la Majilio", "Siku ya juma", "zambarau"], "12": ["Jumamosi, Juma la 2 la Majilio", "Siku ya juma", "zambarau"], "13": ["Dominika ya 3 ya Majilio", "Dominika", "waridi"], "14": ["Mt. Yohane wa Msalaba, Padre na Mwalimu wa Kanisa", "Kumbukumbu", "nyeupe"], "15": ["Jumanne, Juma la 3 la Majilio", "Siku ya juma", "zambarau"], "16": ["Jumatano, Juma la 3 la Majilio", "Siku ya juma", "zambarau"], "17": ["Alhamisi, 17 Desemba (Majilio)", "Siku ya juma", "zambarau"], "18": ["Ijumaa, 18 Desemba (Majilio)", "Siku ya juma", "zambarau"], "19": ["Jumamosi, 19 Desemba (Majilio)", "Siku ya juma", "zambarau"], "20": ["Dominika ya 4 ya Majilio", "Dominika", "zambarau"], "21": ["Jumatatu, 21 Desemba (Majilio)", "Siku ya juma", "zambarau"], "22": ["Jumanne, 22 Desemba (Majilio)", "Siku ya juma", "zambarau"], "23": ["Jumatano, 23 Desemba (Majilio)", "Siku ya juma", "zambarau"], "24": ["Alhamisi, 24 Desemba (Majilio)", "Siku ya juma", "zambarau"], "25": ["Kuzaliwa kwa Bwana (Noeli)", "Sherehe", "nyeupe"], "26": ["Mt. Stefano, Shahidi wa Kwanza", "Sikukuu", "nyekundu"], "27": ["Familia Takatifu ya Yesu, Maria na Yosefu", "Sikukuu", "nyeupe"], "28": ["Watoto Watakatifu Wasio na Hatia, Mashahidi", "Sikukuu", "nyekundu"], "29": ["Siku ya 5 ya Oktava ya Noeli", "Siku ya juma", "nyeupe"], "30": ["Siku ya 6 ya Oktava ya Noeli", "Siku ya juma", "nyeupe"], "31": ["Siku ya 7 ya Oktava ya Noeli", "Siku ya juma", "nyeupe"]};
+function dayInfo(n) { const d = DEC[n]; return { name: d[0], rank: d[1], color: d[2] }; }
+const JIMBO = {
+  dsm: { name: 'Jimbo Kuu la Dar es Salaam', short: 'Dar es Salaam', events: [
+    { day: 18, title: '[MFANO] Kumbukumbu ya kuwekwa wakfu Kanisa Kuu' },
+    { day: 29, title: '[MFANO] Misa ya shukrani ya Jimbo' } ] },
+  bagamoyo: { name: 'Jimbo Katoliki la Bagamoyo', short: 'Bagamoyo', events: [
+    { day: 11, title: '[MFANO] Sikukuu ya msimamizi wa Jimbo' },
+    { day: 22, title: '[MFANO] Hija ya Jimbo' } ] }
+};
+const PH = '[PLACEHOLDER] Maandishi rasmi ya sala hii yataingizwa kutoka vitabu vilivyoidhinishwa na TEC.';
+const ANGELUS = 'K. Malaika wa Bwana alimpashia Maria habari,\nW. Naye akapata mimba kwa Roho Mtakatifu.\nSalamu Maria...\n\nK. Ndimi mtumishi wa Bwana,\nW. Nitendewe ulivyosema.\nSalamu Maria...\n\nK. Neno akatwaa mwili,\nW. Akakaa kwetu.\nSalamu Maria...\n\n[MFANO: thibitisha na maandishi rasmi]';
+const LITANY = 'Bwana utuhurumie. W. Bwana utuhurumie.\nKristo utuhurumie. W. Kristo utuhurumie.\nBwana utuhurumie. W. Bwana utuhurumie.\n...\n\n[MFANO: maandishi kamili yataingizwa]';
+const GROUPS = [
+  { title: 'Sala za kila siku', items: [
+    { id: 'asubuhi', name: 'Sala ya Asubuhi', meta: '06:00', body: PH },
+    { id: 'malaika', name: 'Malaika wa Bwana', meta: 'ANGELUS', body: ANGELUS },
+    { id: 'jioni', name: 'Sala ya Jioni', meta: '18:00', body: PH },
+    { id: 'kula', name: 'Sala kabla ya kula', meta: '', body: PH },
+    { id: 'usiku', name: 'Sala ya Usiku', meta: '21:00', body: PH } ] },
+  { title: 'Rozari Takatifu', items: [
+    { id: 'furaha', rozari: true, name: 'Matendo ya Furaha', meta: 'Jumatatu, Jumamosi' },
+    { id: 'mwanga', rozari: true, name: 'Matendo ya Mwanga', meta: 'Alhamisi' },
+    { id: 'uchungu', rozari: true, name: 'Matendo ya Uchungu', meta: 'Jumanne, Ijumaa' },
+    { id: 'utukufu', rozari: true, name: 'Matendo ya Utukufu', meta: 'Leo · Jumatano, Jumapili' } ] },
+  { title: 'Litania', items: [
+    { id: 'l-maria', name: 'Litania ya Bikira Maria', meta: '', body: LITANY },
+    { id: 'l-moyo', name: 'Litania ya Moyo Mtakatifu wa Yesu', meta: '', body: LITANY },
+    { id: 'l-yosefu', name: 'Litania ya Mt. Yosefu', meta: '', body: LITANY },
+    { id: 'l-damu', name: 'Litania ya Damu Azizi ya Yesu', meta: '', body: LITANY },
+    { id: 'l-wote', name: 'Litania ya Watakatifu Wote', meta: '', body: LITANY } ] },
+  { title: 'Novena za kipindi hiki', items: [
+    { id: 'n-noeli', name: 'Novena ya Noeli', meta: '16–24 Des · Siku 1/9', body: PH },
+    { id: 'n-mkingiwa', name: 'Novena ya Bikira Maria Mkingiwa Dhambi', meta: '29 Nov–7 Des · Imekwisha', body: PH },
+    { id: 'n-huruma', name: 'Novena ya Huruma ya Mungu', meta: 'Huanza Ijumaa Kuu', body: PH } ] },
+  { title: 'Sala za watakatifu', items: [
+    { id: 's-adelaida', name: 'Sala kwa Mt. Adelaida', meta: 'Mtakatifu wa leo', body: PH },
+    { id: 's-yosefu', name: 'Sala kwa Mt. Yosefu', meta: '', body: PH },
+    { id: 's-malaika', name: 'Sala kwa Malaika Mlinzi', meta: '', body: PH } ] }
+];
+const ROSARY = {
+  furaha: { name: 'Matendo ya Furaha', m: ['Malaika anampashia Maria habari', 'Maria anamtembelea Elizabeti', 'Yesu anazaliwa Bethlehemu', 'Yesu anatolewa Hekaluni', 'Yesu anaonekana Hekaluni'] },
+  mwanga: { name: 'Matendo ya Mwanga', m: ['Yesu anabatizwa mtoni Yordani', 'Yesu anajifunua katika arusi ya Kana', 'Yesu anatangaza Ufalme wa Mungu', 'Yesu anageuka sura', 'Yesu anaweka Ekaristi Takatifu'] },
+  uchungu: { name: 'Matendo ya Uchungu', m: ['Yesu anatoka jasho la damu', 'Yesu anapigwa mijeledi', 'Yesu anatiwa taji la miiba', 'Yesu anachukua msalaba', 'Yesu anakufa msalabani'] },
+  utukufu: { name: 'Matendo ya Utukufu', m: ['Yesu anafufuka', 'Yesu anapaa mbinguni', 'Roho Mtakatifu anawashukia Mitume', 'Bikira Maria anapalizwa mbinguni', 'Bikira Maria anavikwa taji mbinguni'] }
+};
+const BOOKS = {
+  ak: ['Mwanzo', 'Kutoka', 'Walawi', 'Hesabu', 'Kumbukumbu la Torati', 'Yoshua', 'Waamuzi', 'Ruthu', 'Tobiti', 'Yudithi', 'Zaburi', 'Isaya'],
+  aj: ['Mathayo', 'Marko', 'Luka', 'Yohane', 'Matendo ya Mitume', 'Warumi', '1 Wakorintho', '2 Wakorintho', 'Wagalatia', 'Waefeso', 'Wafilipi', 'Ufunuo']
+};
+
+class Component extends DCLogic {
+  renderVals() {
+    const s = this.state || {};
+    const set = (o) => this.setState(o);
+    const colorKey = s.color || this.props.liturgicalColor || 'zambarau';
+    const t = THEMES[colorKey] || THEMES.zambarau;
+    const day = SAMPLE[colorKey];
+    const screen = s.screen || 'leo';
+    const nav = (k) => () => set({ screen: k });
+    const muted = '#5F5B53';
+    const tb = (keys) => (keys.indexOf(screen) >= 0 ? t.soft : 'transparent');
+    const tc = (keys) => (keys.indexOf(screen) >= 0 ? t.accent : muted);
+    const fs = s.fs == null ? 1 : s.fs;
+    const readSize = [15, 17, 20][fs] + 'px';
+    const jimboKey = s.jimbo || 'dsm';
+    const jimbo = JIMBO[jimboKey];
+    const ang = s.ang || '12';
+    const angelusTime = ang === 'tatu' ? '06:00 · 12:00 · 18:00' : ang + ':00';
+
+    const swatches = ORDER.map((k) => ({
+      key: k, name: THEMES[k].name, swatch: THEMES[k].swatch,
+      ring: k === colorKey ? '0 0 0 2px #FFFFFF, 0 0 0 4px ' + THEMES[k].head : 'none',
+      label: k === colorKey ? THEMES[k].name : '',
+      pick: () => set({ color: k })
+    }));
+
+    const sel = s.sel || 16;
+    const calDays = [];
+    for (let i = 0; i < 2; i++) calDays.push({ isDay: false, isBlank: true, n: '' });
+    for (let n = 1; n <= 31; n++) {
+      const info = dayInfo(n);
+      const evt = jimbo.events.some((e) => e.day === n);
+      calDays.push({
+        isDay: true, isBlank: false, n: n, name: info.name, short: info.name.length > 26 ? info.name.slice(0, 24) + '…' : info.name,
+        dot: THEMES[info.color].swatch, dotBorder: info.color === 'nyeupe' ? '#8A8478' : THEMES[info.color].swatch,
+        bg: n === sel ? t.soft : '#FFFFFF', border: n === sel ? t.accent : (n === 16 ? '#9A958A' : '#ECE9E2'),
+        weight: n === 16 ? '700' : '500', hasEvt: evt, evtColor: t.accent,
+        aria: n + ' Desemba: ' + info.name, pick: () => set({ sel: n })
+      });
+    }
+    const si = dayInfo(sel);
+    const selDay = {
+      date: WD[(sel + 1) % 7] + ', ' + sel + ' Desemba 2026', name: si.name, rank: si.rank,
+      colorName: THEMES[si.color].name, swatch: THEMES[si.color].swatch,
+      swBorder: si.color === 'nyeupe' ? '#8A8478' : THEMES[si.color].swatch,
+      events: jimbo.events.filter((e) => e.day === sel)
+    };
+    const hasSelEvents = selDay.events.length > 0;
+    const jimboEvents = jimbo.events.map((e) => ({ when: e.day + ' Des', title: e.title, pick: () => set({ sel: e.day }) }));
+    const jimboOpts = Object.keys(JIMBO).map((k) => ({
+      label: JIMBO[k].short, full: JIMBO[k].name, pick: () => set({ jimbo: k, sel: 16 }),
+      bg: k === jimboKey ? t.accent : '#FFFFFF', ink: k === jimboKey ? '#FFFFFF' : '#2B2924',
+      border: k === jimboKey ? t.accent : '#CFCAC0', pressed: k === jimboKey ? 'true' : 'false',
+      mark: k === jimboKey ? 'Imechaguliwa' : ''
+    }));
+
+    const pid = s.pid || 'malaika';
+    let prayer = null;
+    const groups = GROUPS.map((g) => ({
+      title: g.title,
+      items: g.items.map((it) => {
+        const meta = it.meta === 'ANGELUS' ? angelusTime : it.meta;
+        const active = (it.rozari && screen === 'rozari' && (s.rset || 'utukufu') === it.id) || (!it.rozari && screen === 'salaDetail' && pid === it.id);
+        if (!it.rozari && it.id === pid) prayer = { name: it.name, meta: meta, body: it.body };
+        return {
+          name: it.name, meta: meta, bg: active ? t.soft : '#FFFFFF', bar: active ? t.accent : 'transparent',
+          open: it.rozari ? () => set({ screen: 'rozari', rset: it.id, dec: 0, bead: 0 }) : () => set({ screen: 'salaDetail', pid: it.id })
+        };
+      })
+    }));
+    const openPrayer = (id) => () => set({ screen: 'salaDetail', pid: id });
+
+    const rset = s.rset || 'utukufu';
+    const R = ROSARY[rset];
+    const dec = s.dec || 0;
+    const bead = s.bead || 0;
+    const beads = [];
+    for (let i = 0; i < 10; i++) beads.push({ fill: i < bead ? t.accent : '#FFFFFF', border: t.accent });
+    const mysteries = R.m.map((m, i) => ({
+      n: i + 1, text: m, bg: i === dec ? t.soft : 'transparent', weight: i === dec ? '700' : '400',
+      ink: i < dec ? '#8A857A' : '#1F1D1A', pick: () => set({ dec: i, bead: 0 })
+    }));
+    const rosaryChips = Object.keys(ROSARY).map((k) => ({
+      label: ROSARY[k].name.replace('Matendo ya ', ''), pick: () => set({ rset: k, dec: 0, bead: 0 }),
+      bg: k === rset ? t.accent : '#FFFFFF', ink: k === rset ? '#FFFFFF' : '#2B2924', border: k === rset ? t.accent : '#CFCAC0'
+    }));
+    const rosaryDone = dec === 4 && bead === 10;
+    const nextBead = () => {
+      if (bead < 10) set({ bead: bead + 1 });
+      else if (dec < 4) set({ dec: dec + 1, bead: 0 });
+    };
+    const prevBead = () => {
+      if (bead > 0) set({ bead: bead - 1 });
+      else if (dec > 0) set({ dec: dec - 1, bead: 10 });
+    };
+
+    const testament = s.tes || 'aj';
+    const bookIdx = s.book == null ? 2 : s.book;
+    const books = BOOKS[testament].map((b, i) => ({
+      name: b, pick: () => set({ book: i }),
+      bg: i === bookIdx ? t.soft : '#FFFFFF', ink: i === bookIdx ? t.accent : '#2B2924', weight: i === bookIdx ? '700' : '500'
+    }));
+    const bookName = BOOKS[testament][bookIdx] || BOOKS[testament][0];
+    const tesTabs = [
+      { label: 'Agano la Kale', more: '+ vitabu 34 zaidi', key: 'ak' },
+      { label: 'Agano Jipya', more: '+ vitabu 15 zaidi', key: 'aj' }
+    ].map((x) => ({
+      label: x.label, pick: () => set({ tes: x.key, book: 0 }),
+      bg: x.key === testament ? t.accent : '#FFFFFF', ink: x.key === testament ? '#FFFFFF' : '#2B2924', border: x.key === testament ? t.accent : '#CFCAC0'
+    }));
+    const moreBooks = testament === 'ak' ? '+ vitabu 34 zaidi vya Agano la Kale' : '+ vitabu 15 zaidi vya Agano Jipya';
+    const verses = [92, 78, 96, 64, 88, 70, 94, 58].map((w, i) => ({ n: i + 1, w1: w + '%', w2: (w - 30) + '%' }));
+
+    const nt = s.notif || { asubuhi: true, malaika: true, jioni: true, mtakatifu: false, jimbo: true };
+    const notifs = [
+      ['asubuhi', 'Sala ya Asubuhi', '06:00'], ['malaika', 'Malaika wa Bwana', angelusTime],
+      ['jioni', 'Sala ya Jioni', '18:00'], ['mtakatifu', 'Mtakatifu wa siku', '07:00'], ['jimbo', 'Matangazo ya Jimbo', 'Ujumbe']
+    ].map((r) => ({
+      label: r[1], meta: r[2], pressed: nt[r[0]] ? 'true' : 'false',
+      track: nt[r[0]] ? t.accent : '#C9C4B9', knob: nt[r[0]] ? '22px' : '2px',
+      toggle: () => { const c = Object.assign({}, nt); c[r[0]] = !c[r[0]]; set({ notif: c }); }
+    }));
+    const angOpts = [['tatu', '06:00 · 12:00 · 18:00'], ['12', '12:00'], ['13', '13:00']].map((o) => ({
+      label: o[1], pick: () => set({ ang: o[0] }), pressed: o[0] === ang ? 'true' : 'false',
+      bg: o[0] === ang ? t.accent : '#FFFFFF', ink: o[0] === ang ? '#FFFFFF' : '#2B2924', border: o[0] === ang ? t.accent : '#CFCAC0'
+    }));
+    const fsOpts = [['A−', 0], ['A', 1], ['A+', 2]].map((o) => ({
+      label: o[0], pick: () => set({ fs: o[1] }), pressed: o[1] === fs ? 'true' : 'false',
+      bg: o[1] === fs ? t.accent : '#FFFFFF', ink: o[1] === fs ? '#FFFFFF' : '#2B2924', border: o[1] === fs ? t.accent : '#CFCAC0'
+    }));
+    const auto = s.auto == null ? true : s.auto;
+
+    return {
+      t, day, isSample: day.sample, jimbo, jimboOpts, angelusTime, readSize,
+      isLeo: screen === 'leo', isMasomo: screen === 'masomo', isSala: screen === 'sala',
+      isSalaDetail: screen === 'salaDetail', isRozari: screen === 'rozari', isKalenda: screen === 'kalenda',
+      isSaint: screen === 'mtakatifu', isBiblia: screen === 'biblia', isSet: screen === 'mipangilio',
+      isSalaArea: ['sala', 'salaDetail', 'rozari'].indexOf(screen) >= 0,
+      isSalaPlain: screen === 'sala',
+      goLeo: nav('leo'), goMasomo: nav('masomo'), goSala: nav('sala'), goKalenda: nav('kalenda'),
+      goSaint: nav('mtakatifu'), goBiblia: nav('biblia'), goSet: nav('mipangilio'),
+      goRozari: () => set({ screen: 'rozari', rset: 'utukufu', dec: 0, bead: 0 }),
+      openAsubuhi: openPrayer('asubuhi'), openMalaika: openPrayer('malaika'), openJioni: openPrayer('jioni'),
+      openNovena: openPrayer('n-noeli'), openSaintPrayer: openPrayer('s-adelaida'),
+      cLeo: tc(['leo', 'masomo', 'mtakatifu']), cSala: tc(['sala', 'salaDetail', 'rozari']),
+      bLeo: tb(['leo', 'masomo', 'mtakatifu']), bSala: tb(['sala', 'salaDetail', 'rozari']), bKalenda: tb(['kalenda']), bBiblia: tb(['biblia']), bSet: tb(['mipangilio']),
+      cKalenda: tc(['kalenda']), cBiblia: tc(['biblia']), cSet: tc(['mipangilio']),
+      swatches, calDays, selDay, hasSelEvents, jimboEvents,
+      groups, prayer: prayer || { name: '', meta: '', body: '' },
+      R, dec1: dec + 1, bead, beads, mysteries, rosaryChips, rosaryDone, notDone: !rosaryDone,
+      curMystery: R.m[dec], nextBead, prevBead,
+      books, bookName, tesTabs, moreBooks, verses,
+      notifs, angOpts, fsOpts, autoPressed: auto ? 'true' : 'false', autoTrack: auto ? t.accent : '#C9C4B9', autoKnob: auto ? '22px' : '2px',
+      toggleAuto: () => set({ auto: !auto }),
+      autoNote: auto ? 'Rangi ya programu inabadilika kufuatana na kalenda ya liturujia.' : 'Imezimwa: programu itatumia rangi ya kawaida.'
+    };
+  }
+}
+
+</script>
+</body>
+</html>

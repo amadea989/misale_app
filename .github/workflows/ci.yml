@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  calendar-and-content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Generated JSON matches the generator tables
+        run: |
+          W=$(mktemp -d)
+          python3 -I tools/content/build_grc.py "$W/grc.json"
+          python3 -I tools/content/build_litanies.py "$W/litanies.json"
+          python3 -I tools/content/build_saints.py packages/liturgical-calendar/data/general-roman.json "$W/saints.json"
+          cmp "$W/grc.json" packages/liturgical-calendar/data/general-roman.json
+          cmp "$W/litanies.json" content/sw/litanies.json
+          cmp "$W/saints.json" content/sw/saints.json
+
+  database:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ["5499:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: 5499
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash db/tests/run_tests.sh

@@ -1,0 +1,35 @@
+{
+  "scope": "bagamoyo",
+  "name": { "sw": "Jimbo Katoliki la Bagamoyo", "en": "Diocese of Bagamoyo" },
+  "source": "Erected 7 March 2025 from parts of Dar es Salaam and Morogoro; suffragan of Dar es Salaam; first bishop Stephano Lameck Musomba, OSA (gcatholic.org). Liturgical entries NOT YET VERIFIED.",
+  "cathedral": { "name": { "sw": "Kanisa Kuu la Moyo Safi wa Maria, Bagamoyo", "en": "Cathedral of the Immaculate Heart of Mary, Bagamoyo" }, "title": "immaculate-heart-of-mary", "confirmed": true },
+  "entries": [
+    {
+      "id": "bagamoyo-cathedral-title",
+      "date": "pentecost+20",
+      "rank": "solemnity",
+      "color": "white",
+      "name": { "sw": "Moyo Safi wa Bikira Maria, Msimamizi wa Kanisa Kuu", "en": "Immaculate Heart of Mary, Title of the Cathedral" },
+      "onlyIn": "cathedral",
+      "confirmed": false,
+      "note": "The title of a cathedral is a solemnity in the cathedral church only."
+    },
+    {
+      "id": "dedication-of-bagamoyo-cathedral",
+      "date": null,
+      "rank": "feast",
+      "color": "white",
+      "name": { "sw": "Kumbukumbu ya Kutabarukiwa kwa Kanisa Kuu la Bagamoyo", "en": "Anniversary of the Dedication of Bagamoyo Cathedral" },
+      "confirmed": false,
+      "note": "Date unknown: ask the diocese."
+    }
+  ],
+  "overrides": [
+    {
+      "id": "immaculate-heart-of-mary",
+      "rank": "feast",
+      "confirmed": false,
+      "note": "Guess: if the diocese takes the cathedral's title as its principal patron, this memorial becomes a feast diocese-wide. Ask the diocese."
+    }
+  ]
+}

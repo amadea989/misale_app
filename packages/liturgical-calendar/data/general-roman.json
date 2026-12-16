@@ -1,0 +1,2208 @@
+{
+ "scope": "universal",
+ "name": {
+  "sw": "Kalenda ya Jumla ya Kanisa la Roma",
+  "en": "General Roman Calendar"
+ },
+ "source": "Roman Missal, 3rd typical edition (2008), with later additions by the Dicastery for Divine Worship up to 2021. Saint names in Swahili are our working spellings: check against the TEC Missal (Misale ya Altare).",
+ "entries": [
+  {
+   "id": "st-basil-gregory",
+   "date": "01-02",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Basili Mkuu na Mt. Gregori wa Nazianzi, Maaskofu na Walimu wa Kanisa",
+    "en": "Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors"
+   }
+  },
+  {
+   "id": "holy-name-of-jesus",
+   "date": "01-03",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Jina Takatifu la Yesu",
+    "en": "The Most Holy Name of Jesus"
+   }
+  },
+  {
+   "id": "st-raymond-of-penyafort",
+   "date": "01-07",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Raimundo wa Penyafort, Padre",
+    "en": "Saint Raymond of Penyafort, Priest"
+   }
+  },
+  {
+   "id": "st-hilary",
+   "date": "01-13",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Hilari, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Hilary, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-anthony-abbot",
+   "date": "01-17",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Antoni, Abate",
+    "en": "Saint Anthony, Abbot"
+   }
+  },
+  {
+   "id": "st-fabian",
+   "date": "01-20",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Fabiano, Papa na Shahidi",
+    "en": "Saint Fabian, Pope and Martyr"
+   }
+  },
+  {
+   "id": "st-sebastian",
+   "date": "01-20",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Sebastiani, Shahidi",
+    "en": "Saint Sebastian, Martyr"
+   }
+  },
+  {
+   "id": "st-agnes",
+   "date": "01-21",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Agnes, Bikira na Shahidi",
+    "en": "Saint Agnes, Virgin and Martyr"
+   }
+  },
+  {
+   "id": "st-vincent-deacon",
+   "date": "01-22",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Vinsenti, Shemasi na Shahidi",
+    "en": "Saint Vincent, Deacon and Martyr"
+   }
+  },
+  {
+   "id": "st-francis-de-sales",
+   "date": "01-24",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Fransisko wa Sales, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Francis de Sales, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "conversion-of-st-paul",
+   "date": "01-25",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Kuongoka kwa Mt. Paulo, Mtume",
+    "en": "The Conversion of Saint Paul the Apostle"
+   }
+  },
+  {
+   "id": "st-timothy-titus",
+   "date": "01-26",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Timotheo na Mt. Tito, Maaskofu",
+    "en": "Saints Timothy and Titus, Bishops"
+   }
+  },
+  {
+   "id": "st-angela-merici",
+   "date": "01-27",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Angela Merici, Bikira",
+    "en": "Saint Angela Merici, Virgin"
+   }
+  },
+  {
+   "id": "st-thomas-aquinas",
+   "date": "01-28",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Thoma wa Akwino, Padre na Mwalimu wa Kanisa",
+    "en": "Saint Thomas Aquinas, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-john-bosco",
+   "date": "01-31",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Bosko, Padre",
+    "en": "Saint John Bosco, Priest"
+   }
+  },
+  {
+   "id": "presentation-of-the-lord",
+   "date": "02-02",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Kutolewa kwa Bwana Hekaluni",
+    "en": "The Presentation of the Lord"
+   },
+   "lord": true
+  },
+  {
+   "id": "st-blaise",
+   "date": "02-03",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Blasio, Askofu na Shahidi",
+    "en": "Saint Blaise, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-ansgar",
+   "date": "02-03",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Ansgari, Askofu",
+    "en": "Saint Ansgar, Bishop"
+   }
+  },
+  {
+   "id": "st-agatha",
+   "date": "02-05",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Agatha, Bikira na Shahidi",
+    "en": "Saint Agatha, Virgin and Martyr"
+   }
+  },
+  {
+   "id": "st-paul-miki",
+   "date": "02-06",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Paulo Miki na wenzake, Mashahidi",
+    "en": "Saint Paul Miki and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-jerome-emiliani",
+   "date": "02-08",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Jeromu Emiliani",
+    "en": "Saint Jerome Emiliani"
+   }
+  },
+  {
+   "id": "st-josephine-bakhita",
+   "date": "02-08",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Josefina Bakhita, Bikira",
+    "en": "Saint Josephine Bakhita, Virgin"
+   }
+  },
+  {
+   "id": "st-scholastica",
+   "date": "02-10",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Skolastika, Bikira",
+    "en": "Saint Scholastica, Virgin"
+   }
+  },
+  {
+   "id": "our-lady-of-lourdes",
+   "date": "02-11",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria wa Lurdi",
+    "en": "Our Lady of Lourdes"
+   }
+  },
+  {
+   "id": "st-cyril-methodius",
+   "date": "02-14",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Sirili, Mtawa, na Mt. Methodio, Askofu",
+    "en": "Saints Cyril, Monk, and Methodius, Bishop"
+   }
+  },
+  {
+   "id": "seven-holy-founders",
+   "date": "02-17",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Waanzilishi Saba Watakatifu wa Shirika la Watumishi wa Maria",
+    "en": "The Seven Holy Founders of the Servite Order"
+   }
+  },
+  {
+   "id": "st-peter-damian",
+   "date": "02-21",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Petro Damiani, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Peter Damian, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "chair-of-st-peter",
+   "date": "02-22",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Ukulu wa Mt. Petro, Mtume",
+    "en": "The Chair of Saint Peter the Apostle"
+   }
+  },
+  {
+   "id": "st-polycarp",
+   "date": "02-23",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Polikarpo, Askofu na Shahidi",
+    "en": "Saint Polycarp, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-gregory-of-narek",
+   "date": "02-27",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Gregori wa Narek, Abate na Mwalimu wa Kanisa",
+    "en": "Saint Gregory of Narek, Abbot and Doctor"
+   }
+  },
+  {
+   "id": "st-casimir",
+   "date": "03-04",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Kasimiri",
+    "en": "Saint Casimir"
+   }
+  },
+  {
+   "id": "st-perpetua-felicity",
+   "date": "03-07",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Perpetua na Mt. Felista, Mashahidi",
+    "en": "Saints Perpetua and Felicity, Martyrs"
+   }
+  },
+  {
+   "id": "st-john-of-god",
+   "date": "03-08",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane wa Mungu, Mtawa",
+    "en": "Saint John of God, Religious"
+   }
+  },
+  {
+   "id": "st-frances-of-rome",
+   "date": "03-09",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Fransiska wa Roma, Mtawa",
+    "en": "Saint Frances of Rome, Religious"
+   }
+  },
+  {
+   "id": "st-patrick",
+   "date": "03-17",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Patrick, Askofu",
+    "en": "Saint Patrick, Bishop"
+   }
+  },
+  {
+   "id": "st-cyril-of-jerusalem",
+   "date": "03-18",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Sirili wa Yerusalemu, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Cyril of Jerusalem, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-joseph",
+   "date": "03-19",
+   "rank": "solemnity",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yosefu, Mume wa Bikira Maria",
+    "en": "Saint Joseph, Spouse of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "st-turibius",
+   "date": "03-23",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Turibio wa Mogrovejo, Askofu",
+    "en": "Saint Turibius of Mogrovejo, Bishop"
+   }
+  },
+  {
+   "id": "annunciation",
+   "date": "03-25",
+   "rank": "solemnity",
+   "color": "white",
+   "name": {
+    "sw": "Kupashwa Habari kwa Bwana",
+    "en": "The Annunciation of the Lord"
+   },
+   "lord": true
+  },
+  {
+   "id": "st-francis-of-paola",
+   "date": "04-02",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Fransisko wa Paola, Mkaapweke",
+    "en": "Saint Francis of Paola, Hermit"
+   }
+  },
+  {
+   "id": "st-isidore",
+   "date": "04-04",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Isidori, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Isidore, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-vincent-ferrer",
+   "date": "04-05",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Vinsenti Ferreri, Padre",
+    "en": "Saint Vincent Ferrer, Priest"
+   }
+  },
+  {
+   "id": "st-john-baptist-de-la-salle",
+   "date": "04-07",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Mbatizaji wa La Salle, Padre",
+    "en": "Saint John Baptist de la Salle, Priest"
+   }
+  },
+  {
+   "id": "st-stanislaus",
+   "date": "04-11",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Stanislaus, Askofu na Shahidi",
+    "en": "Saint Stanislaus, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-martin-i",
+   "date": "04-13",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Martino I, Papa na Shahidi",
+    "en": "Saint Martin I, Pope and Martyr"
+   }
+  },
+  {
+   "id": "st-anselm",
+   "date": "04-21",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Anselmi, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Anselm, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-george",
+   "date": "04-23",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Georgi, Shahidi",
+    "en": "Saint George, Martyr"
+   }
+  },
+  {
+   "id": "st-adalbert",
+   "date": "04-23",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Adalberti, Askofu na Shahidi",
+    "en": "Saint Adalbert, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-fidelis",
+   "date": "04-24",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Fidelis wa Sigmaringen, Padre na Shahidi",
+    "en": "Saint Fidelis of Sigmaringen, Priest and Martyr"
+   }
+  },
+  {
+   "id": "st-mark",
+   "date": "04-25",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Marko, Mwinjili",
+    "en": "Saint Mark, Evangelist"
+   }
+  },
+  {
+   "id": "st-peter-chanel",
+   "date": "04-28",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Petro Chanel, Padre na Shahidi",
+    "en": "Saint Peter Chanel, Priest and Martyr"
+   }
+  },
+  {
+   "id": "st-louis-de-montfort",
+   "date": "04-28",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Ludoviko Maria Grignion wa Montfort, Padre",
+    "en": "Saint Louis Grignion de Montfort, Priest"
+   }
+  },
+  {
+   "id": "st-catherine-of-siena",
+   "date": "04-29",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Katarina wa Siena, Bikira na Mwalimu wa Kanisa",
+    "en": "Saint Catherine of Siena, Virgin and Doctor"
+   }
+  },
+  {
+   "id": "st-pius-v",
+   "date": "04-30",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Pius V, Papa",
+    "en": "Saint Pius V, Pope"
+   }
+  },
+  {
+   "id": "st-joseph-the-worker",
+   "date": "05-01",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yosefu Mfanyakazi",
+    "en": "Saint Joseph the Worker"
+   }
+  },
+  {
+   "id": "st-athanasius",
+   "date": "05-02",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Athanasi, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Athanasius, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-philip-james",
+   "date": "05-03",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Filipo na Mt. Yakobo, Mitume",
+    "en": "Saints Philip and James, Apostles"
+   }
+  },
+  {
+   "id": "st-john-of-avila",
+   "date": "05-10",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane wa Avila, Padre na Mwalimu wa Kanisa",
+    "en": "Saint John of Avila, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-nereus-achilleus",
+   "date": "05-12",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Nereo na Mt. Akile, Mashahidi",
+    "en": "Saints Nereus and Achilleus, Martyrs"
+   }
+  },
+  {
+   "id": "st-pancras",
+   "date": "05-12",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Pankrasi, Shahidi",
+    "en": "Saint Pancras, Martyr"
+   }
+  },
+  {
+   "id": "our-lady-of-fatima",
+   "date": "05-13",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria wa Fatima",
+    "en": "Our Lady of Fatima"
+   }
+  },
+  {
+   "id": "st-matthias",
+   "date": "05-14",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Mathia, Mtume",
+    "en": "Saint Matthias, Apostle"
+   }
+  },
+  {
+   "id": "st-john-i",
+   "date": "05-18",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Yohane I, Papa na Shahidi",
+    "en": "Saint John I, Pope and Martyr"
+   }
+  },
+  {
+   "id": "st-bernardine-of-siena",
+   "date": "05-20",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Bernardino wa Siena, Padre",
+    "en": "Saint Bernardine of Siena, Priest"
+   }
+  },
+  {
+   "id": "st-christopher-magallanes",
+   "date": "05-21",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Kristofa Magallanes na wenzake, Mashahidi",
+    "en": "Saint Christopher Magallanes and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-rita",
+   "date": "05-22",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Rita wa Kashia, Mtawa",
+    "en": "Saint Rita of Cascia, Religious"
+   }
+  },
+  {
+   "id": "st-bede",
+   "date": "05-25",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Beda Mheshimiwa, Padre na Mwalimu wa Kanisa",
+    "en": "Saint Bede the Venerable, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-gregory-vii",
+   "date": "05-25",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Gregori VII, Papa",
+    "en": "Saint Gregory VII, Pope"
+   }
+  },
+  {
+   "id": "st-mary-magdalene-de-pazzi",
+   "date": "05-25",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Maria Magdalena wa Pazzi, Bikira",
+    "en": "Saint Mary Magdalene de' Pazzi, Virgin"
+   }
+  },
+  {
+   "id": "st-philip-neri",
+   "date": "05-26",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Filipo Neri, Padre",
+    "en": "Saint Philip Neri, Priest"
+   }
+  },
+  {
+   "id": "st-augustine-of-canterbury",
+   "date": "05-27",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Agostino wa Canterbury, Askofu",
+    "en": "Saint Augustine of Canterbury, Bishop"
+   }
+  },
+  {
+   "id": "st-paul-vi",
+   "date": "05-29",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Paulo VI, Papa",
+    "en": "Saint Paul VI, Pope"
+   }
+  },
+  {
+   "id": "visitation",
+   "date": "05-31",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria Kumtembelea Elizabeti",
+    "en": "The Visitation of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "st-justin",
+   "date": "06-01",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Justino, Shahidi",
+    "en": "Saint Justin, Martyr"
+   }
+  },
+  {
+   "id": "st-marcellinus-peter",
+   "date": "06-02",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Marselino na Mt. Petro, Mashahidi",
+    "en": "Saints Marcellinus and Peter, Martyrs"
+   }
+  },
+  {
+   "id": "st-charles-lwanga",
+   "date": "06-03",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Karoli Lwanga na wenzake, Mashahidi wa Uganda",
+    "en": "Saint Charles Lwanga and Companions, Martyrs of Uganda"
+   }
+  },
+  {
+   "id": "st-boniface",
+   "date": "06-05",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Bonifasi, Askofu na Shahidi",
+    "en": "Saint Boniface, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-norbert",
+   "date": "06-06",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Norberti, Askofu",
+    "en": "Saint Norbert, Bishop"
+   }
+  },
+  {
+   "id": "st-ephrem",
+   "date": "06-09",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Efremu, Shemasi na Mwalimu wa Kanisa",
+    "en": "Saint Ephrem, Deacon and Doctor"
+   }
+  },
+  {
+   "id": "st-barnabas",
+   "date": "06-11",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Barnaba, Mtume",
+    "en": "Saint Barnabas, Apostle"
+   }
+  },
+  {
+   "id": "st-anthony-of-padua",
+   "date": "06-13",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Antoni wa Padua, Padre na Mwalimu wa Kanisa",
+    "en": "Saint Anthony of Padua, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-romuald",
+   "date": "06-19",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Romualdo, Abate",
+    "en": "Saint Romuald, Abbot"
+   }
+  },
+  {
+   "id": "st-aloysius-gonzaga",
+   "date": "06-21",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Aloisi Gonzaga, Mtawa",
+    "en": "Saint Aloysius Gonzaga, Religious"
+   }
+  },
+  {
+   "id": "st-paulinus-of-nola",
+   "date": "06-22",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Paulino wa Nola, Askofu",
+    "en": "Saint Paulinus of Nola, Bishop"
+   }
+  },
+  {
+   "id": "st-john-fisher-thomas-more",
+   "date": "06-22",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Yohane Fisher, Askofu, na Mt. Thomas More, Mashahidi",
+    "en": "Saints John Fisher, Bishop, and Thomas More, Martyrs"
+   }
+  },
+  {
+   "id": "nativity-of-john-the-baptist",
+   "date": "06-24",
+   "rank": "solemnity",
+   "color": "white",
+   "name": {
+    "sw": "Kuzaliwa kwa Mt. Yohane Mbatizaji",
+    "en": "The Nativity of Saint John the Baptist"
+   }
+  },
+  {
+   "id": "st-cyril-of-alexandria",
+   "date": "06-27",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Sirili wa Aleksandria, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Cyril of Alexandria, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-irenaeus",
+   "date": "06-28",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Irenei, Askofu, Shahidi na Mwalimu wa Kanisa",
+    "en": "Saint Irenaeus, Bishop, Martyr and Doctor"
+   }
+  },
+  {
+   "id": "sts-peter-and-paul",
+   "date": "06-29",
+   "rank": "solemnity",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Petro na Mt. Paulo, Mitume",
+    "en": "Saints Peter and Paul, Apostles"
+   }
+  },
+  {
+   "id": "first-martyrs-of-rome",
+   "date": "06-30",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mashahidi wa Kwanza wa Kanisa la Roma",
+    "en": "The First Martyrs of the Holy Roman Church"
+   }
+  },
+  {
+   "id": "st-thomas-apostle",
+   "date": "07-03",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Tomaso, Mtume",
+    "en": "Saint Thomas, Apostle"
+   }
+  },
+  {
+   "id": "st-elizabeth-of-portugal",
+   "date": "07-04",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Elizabeti wa Ureno",
+    "en": "Saint Elizabeth of Portugal"
+   }
+  },
+  {
+   "id": "st-anthony-zaccaria",
+   "date": "07-05",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Antoni Maria Zakaria, Padre",
+    "en": "Saint Anthony Zaccaria, Priest"
+   }
+  },
+  {
+   "id": "st-maria-goretti",
+   "date": "07-06",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Maria Goretti, Bikira na Shahidi",
+    "en": "Saint Maria Goretti, Virgin and Martyr"
+   }
+  },
+  {
+   "id": "st-augustine-zhao-rong",
+   "date": "07-09",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Agostino Zhao Rong na wenzake, Mashahidi",
+    "en": "Saint Augustine Zhao Rong and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-benedict",
+   "date": "07-11",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Benedikto, Abate",
+    "en": "Saint Benedict, Abbot"
+   }
+  },
+  {
+   "id": "st-henry",
+   "date": "07-13",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Henriko",
+    "en": "Saint Henry"
+   }
+  },
+  {
+   "id": "st-camillus",
+   "date": "07-14",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Kamili wa Lellis, Padre",
+    "en": "Saint Camillus de Lellis, Priest"
+   }
+  },
+  {
+   "id": "st-bonaventure",
+   "date": "07-15",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Bonaventura, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Bonaventure, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "our-lady-of-mount-carmel",
+   "date": "07-16",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria wa Mlima Karmeli",
+    "en": "Our Lady of Mount Carmel"
+   }
+  },
+  {
+   "id": "st-apollinaris",
+   "date": "07-20",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Apolinari, Askofu na Shahidi",
+    "en": "Saint Apollinaris, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-lawrence-of-brindisi",
+   "date": "07-21",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Laurenti wa Brindisi, Padre na Mwalimu wa Kanisa",
+    "en": "Saint Lawrence of Brindisi, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-mary-magdalene",
+   "date": "07-22",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Maria Magdalena",
+    "en": "Saint Mary Magdalene"
+   }
+  },
+  {
+   "id": "st-bridget",
+   "date": "07-23",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Brigita, Mtawa",
+    "en": "Saint Bridget, Religious"
+   }
+  },
+  {
+   "id": "st-sharbel",
+   "date": "07-24",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Sharbel Makhluf, Padre",
+    "en": "Saint Sharbel Makhluf, Priest"
+   }
+  },
+  {
+   "id": "st-james-apostle",
+   "date": "07-25",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Yakobo, Mtume",
+    "en": "Saint James, Apostle"
+   }
+  },
+  {
+   "id": "sts-joachim-and-anne",
+   "date": "07-26",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yoakimu na Mt. Anna, Wazazi wa Bikira Maria",
+    "en": "Saints Joachim and Anne, Parents of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "sts-martha-mary-lazarus",
+   "date": "07-29",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Marta, Maria na Lazaro",
+    "en": "Saints Martha, Mary and Lazarus"
+   }
+  },
+  {
+   "id": "st-peter-chrysologus",
+   "date": "07-30",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Petro Krisologo, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Peter Chrysologus, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-ignatius-of-loyola",
+   "date": "07-31",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Ignasi wa Loyola, Padre",
+    "en": "Saint Ignatius of Loyola, Priest"
+   }
+  },
+  {
+   "id": "st-alphonsus-liguori",
+   "date": "08-01",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Alfonsi Maria wa Liguori, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Alphonsus Liguori, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-eusebius",
+   "date": "08-02",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Eusebio wa Vercelli, Askofu",
+    "en": "Saint Eusebius of Vercelli, Bishop"
+   }
+  },
+  {
+   "id": "st-peter-julian-eymard",
+   "date": "08-02",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Petro Juliani Eymard, Padre",
+    "en": "Saint Peter Julian Eymard, Priest"
+   }
+  },
+  {
+   "id": "st-john-vianney",
+   "date": "08-04",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Maria Vianney, Padre",
+    "en": "Saint John Vianney, Priest"
+   }
+  },
+  {
+   "id": "dedication-of-st-mary-major",
+   "date": "08-05",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Kutabaruku Kanisa Kuu la Mt. Maria Mkuu",
+    "en": "The Dedication of the Basilica of Saint Mary Major"
+   }
+  },
+  {
+   "id": "transfiguration",
+   "date": "08-06",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Kugeuka Sura kwa Bwana",
+    "en": "The Transfiguration of the Lord"
+   },
+   "lord": true
+  },
+  {
+   "id": "st-sixtus-ii",
+   "date": "08-07",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Sisto II, Papa, na wenzake, Mashahidi",
+    "en": "Saint Sixtus II, Pope, and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-cajetan",
+   "date": "08-07",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Kayetano, Padre",
+    "en": "Saint Cajetan, Priest"
+   }
+  },
+  {
+   "id": "st-dominic",
+   "date": "08-08",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Dominiko, Padre",
+    "en": "Saint Dominic, Priest"
+   }
+  },
+  {
+   "id": "st-teresa-benedicta",
+   "date": "08-09",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Teresa Benedikta wa Msalaba, Bikira na Shahidi",
+    "en": "Saint Teresa Benedicta of the Cross, Virgin and Martyr"
+   }
+  },
+  {
+   "id": "st-lawrence",
+   "date": "08-10",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Laurenti, Shemasi na Shahidi",
+    "en": "Saint Lawrence, Deacon and Martyr"
+   }
+  },
+  {
+   "id": "st-clare",
+   "date": "08-11",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Klara, Bikira",
+    "en": "Saint Clare, Virgin"
+   }
+  },
+  {
+   "id": "st-jane-frances-de-chantal",
+   "date": "08-12",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohana Fransiska wa Chantal, Mtawa",
+    "en": "Saint Jane Frances de Chantal, Religious"
+   }
+  },
+  {
+   "id": "sts-pontian-hippolytus",
+   "date": "08-13",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Ponsiano, Papa, na Mt. Hipolito, Padre, Mashahidi",
+    "en": "Saints Pontian, Pope, and Hippolytus, Priest, Martyrs"
+   }
+  },
+  {
+   "id": "st-maximilian-kolbe",
+   "date": "08-14",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Maksimiliani Maria Kolbe, Padre na Shahidi",
+    "en": "Saint Maximilian Kolbe, Priest and Martyr"
+   }
+  },
+  {
+   "id": "assumption",
+   "date": "08-15",
+   "rank": "solemnity",
+   "color": "white",
+   "name": {
+    "sw": "Kupalizwa Mbinguni kwa Bikira Maria",
+    "en": "The Assumption of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "st-stephen-of-hungary",
+   "date": "08-16",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Stefano wa Hungaria",
+    "en": "Saint Stephen of Hungary"
+   }
+  },
+  {
+   "id": "st-john-eudes",
+   "date": "08-19",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Eudes, Padre",
+    "en": "Saint John Eudes, Priest"
+   }
+  },
+  {
+   "id": "st-bernard",
+   "date": "08-20",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Bernardo, Abate na Mwalimu wa Kanisa",
+    "en": "Saint Bernard, Abbot and Doctor"
+   }
+  },
+  {
+   "id": "st-pius-x",
+   "date": "08-21",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Pius X, Papa",
+    "en": "Saint Pius X, Pope"
+   }
+  },
+  {
+   "id": "queenship-of-mary",
+   "date": "08-22",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria Malkia",
+    "en": "The Queenship of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "st-rose-of-lima",
+   "date": "08-23",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Rosa wa Lima, Bikira",
+    "en": "Saint Rose of Lima, Virgin"
+   }
+  },
+  {
+   "id": "st-bartholomew",
+   "date": "08-24",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Bartolomayo, Mtume",
+    "en": "Saint Bartholomew, Apostle"
+   }
+  },
+  {
+   "id": "st-louis",
+   "date": "08-25",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Ludoviko",
+    "en": "Saint Louis"
+   }
+  },
+  {
+   "id": "st-joseph-calasanz",
+   "date": "08-25",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yosefu wa Kalasanzi, Padre",
+    "en": "Saint Joseph Calasanz, Priest"
+   }
+  },
+  {
+   "id": "st-monica",
+   "date": "08-27",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Monika",
+    "en": "Saint Monica"
+   }
+  },
+  {
+   "id": "st-augustine",
+   "date": "08-28",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Agostino, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Augustine, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "passion-of-john-the-baptist",
+   "date": "08-29",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mateso ya Mt. Yohane Mbatizaji",
+    "en": "The Passion of Saint John the Baptist"
+   }
+  },
+  {
+   "id": "st-gregory-the-great",
+   "date": "09-03",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Gregori Mkuu, Papa na Mwalimu wa Kanisa",
+    "en": "Saint Gregory the Great, Pope and Doctor"
+   }
+  },
+  {
+   "id": "nativity-of-mary",
+   "date": "09-08",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Kuzaliwa kwa Bikira Maria",
+    "en": "The Nativity of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "st-peter-claver",
+   "date": "09-09",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Petro Klaveri, Padre",
+    "en": "Saint Peter Claver, Priest"
+   }
+  },
+  {
+   "id": "holy-name-of-mary",
+   "date": "09-12",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Jina Takatifu la Maria",
+    "en": "The Most Holy Name of Mary"
+   }
+  },
+  {
+   "id": "st-john-chrysostom",
+   "date": "09-13",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Krisostomo, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint John Chrysostom, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "exaltation-of-the-cross",
+   "date": "09-14",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Kutukuka kwa Msalaba Mtakatifu",
+    "en": "The Exaltation of the Holy Cross"
+   },
+   "lord": true
+  },
+  {
+   "id": "our-lady-of-sorrows",
+   "date": "09-15",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria wa Mateso",
+    "en": "Our Lady of Sorrows"
+   }
+  },
+  {
+   "id": "sts-cornelius-cyprian",
+   "date": "09-16",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Kornelio, Papa, na Mt. Kipriani, Askofu, Mashahidi",
+    "en": "Saints Cornelius, Pope, and Cyprian, Bishop, Martyrs"
+   }
+  },
+  {
+   "id": "st-robert-bellarmine",
+   "date": "09-17",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Roberto Belarmino, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Robert Bellarmine, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-hildegard",
+   "date": "09-17",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Hildegardi wa Bingen, Bikira na Mwalimu wa Kanisa",
+    "en": "Saint Hildegard of Bingen, Virgin and Doctor"
+   }
+  },
+  {
+   "id": "st-januarius",
+   "date": "09-19",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Yanuario, Askofu na Shahidi",
+    "en": "Saint Januarius, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-andrew-kim",
+   "date": "09-20",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Andrea Kim Tae-gon, Mt. Paulo Chong Ha-sang na wenzao, Mashahidi",
+    "en": "Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-matthew",
+   "date": "09-21",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Mathayo, Mtume na Mwinjili",
+    "en": "Saint Matthew, Apostle and Evangelist"
+   }
+  },
+  {
+   "id": "st-pio",
+   "date": "09-23",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Pio wa Pietrelcina, Padre",
+    "en": "Saint Pius of Pietrelcina, Priest"
+   }
+  },
+  {
+   "id": "sts-cosmas-damian",
+   "date": "09-26",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Kosma na Mt. Damiano, Mashahidi",
+    "en": "Saints Cosmas and Damian, Martyrs"
+   }
+  },
+  {
+   "id": "st-vincent-de-paul",
+   "date": "09-27",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Vinsenti wa Paulo, Padre",
+    "en": "Saint Vincent de Paul, Priest"
+   }
+  },
+  {
+   "id": "st-wenceslaus",
+   "date": "09-28",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Wenseslao, Shahidi",
+    "en": "Saint Wenceslaus, Martyr"
+   }
+  },
+  {
+   "id": "st-lawrence-ruiz",
+   "date": "09-28",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Laurenti Ruiz na wenzake, Mashahidi",
+    "en": "Saint Lawrence Ruiz and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "archangels",
+   "date": "09-29",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Malaika Wakuu Mikaeli, Gabrieli na Rafaeli",
+    "en": "Saints Michael, Gabriel and Raphael, Archangels"
+   }
+  },
+  {
+   "id": "st-jerome",
+   "date": "09-30",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Jeromu, Padre na Mwalimu wa Kanisa",
+    "en": "Saint Jerome, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-therese-of-lisieux",
+   "date": "10-01",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Teresa wa Mtoto Yesu, Bikira na Mwalimu wa Kanisa",
+    "en": "Saint Thérèse of the Child Jesus, Virgin and Doctor"
+   }
+  },
+  {
+   "id": "guardian-angels",
+   "date": "10-02",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Malaika Walinzi Watakatifu",
+    "en": "The Holy Guardian Angels"
+   }
+  },
+  {
+   "id": "st-francis-of-assisi",
+   "date": "10-04",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Fransisko wa Asizi",
+    "en": "Saint Francis of Assisi"
+   }
+  },
+  {
+   "id": "st-faustina",
+   "date": "10-05",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Faustina Kowalska, Bikira",
+    "en": "Saint Faustina Kowalska, Virgin"
+   }
+  },
+  {
+   "id": "st-bruno",
+   "date": "10-06",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Bruno, Padre",
+    "en": "Saint Bruno, Priest"
+   }
+  },
+  {
+   "id": "our-lady-of-the-rosary",
+   "date": "10-07",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria wa Rozari",
+    "en": "Our Lady of the Rosary"
+   }
+  },
+  {
+   "id": "st-denis",
+   "date": "10-09",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Dionisi, Askofu, na wenzake, Mashahidi",
+    "en": "Saint Denis, Bishop, and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-john-leonardi",
+   "date": "10-09",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Leonardi, Padre",
+    "en": "Saint John Leonardi, Priest"
+   }
+  },
+  {
+   "id": "st-john-xxiii",
+   "date": "10-11",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane XXIII, Papa",
+    "en": "Saint John XXIII, Pope"
+   }
+  },
+  {
+   "id": "st-callistus",
+   "date": "10-14",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Kalisto I, Papa na Shahidi",
+    "en": "Saint Callistus I, Pope and Martyr"
+   }
+  },
+  {
+   "id": "st-teresa-of-avila",
+   "date": "10-15",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Teresa wa Yesu (wa Avila), Bikira na Mwalimu wa Kanisa",
+    "en": "Saint Teresa of Jesus, Virgin and Doctor"
+   }
+  },
+  {
+   "id": "st-hedwig",
+   "date": "10-16",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Hedwigi, Mtawa",
+    "en": "Saint Hedwig, Religious"
+   }
+  },
+  {
+   "id": "st-margaret-mary-alacoque",
+   "date": "10-16",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Margareta Maria Alakoki, Bikira",
+    "en": "Saint Margaret Mary Alacoque, Virgin"
+   }
+  },
+  {
+   "id": "st-ignatius-of-antioch",
+   "date": "10-17",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Ignasi wa Antiokia, Askofu na Shahidi",
+    "en": "Saint Ignatius of Antioch, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-luke",
+   "date": "10-18",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Luka, Mwinjili",
+    "en": "Saint Luke, Evangelist"
+   }
+  },
+  {
+   "id": "sts-john-de-brebeuf-isaac-jogues",
+   "date": "10-19",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Yohane wa Brebeuf, Mt. Isaka Jogues na wenzao, Mashahidi",
+    "en": "Saints John de Brébeuf, Isaac Jogues and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-paul-of-the-cross",
+   "date": "10-19",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Paulo wa Msalaba, Padre",
+    "en": "Saint Paul of the Cross, Priest"
+   }
+  },
+  {
+   "id": "st-john-paul-ii",
+   "date": "10-22",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Paulo II, Papa",
+    "en": "Saint John Paul II, Pope"
+   }
+  },
+  {
+   "id": "st-john-of-capistrano",
+   "date": "10-23",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane wa Kapistrano, Padre",
+    "en": "Saint John of Capistrano, Priest"
+   }
+  },
+  {
+   "id": "st-anthony-mary-claret",
+   "date": "10-24",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Antoni Maria Klareti, Askofu",
+    "en": "Saint Anthony Mary Claret, Bishop"
+   }
+  },
+  {
+   "id": "sts-simon-and-jude",
+   "date": "10-28",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Simoni na Mt. Yuda, Mitume",
+    "en": "Saints Simon and Jude, Apostles"
+   }
+  },
+  {
+   "id": "all-saints",
+   "date": "11-01",
+   "rank": "solemnity",
+   "color": "white",
+   "name": {
+    "sw": "Watakatifu Wote",
+    "en": "All Saints"
+   }
+  },
+  {
+   "id": "all-souls",
+   "date": "11-02",
+   "rank": "solemnity",
+   "color": "violet",
+   "name": {
+    "sw": "Kuwakumbuka Marehemu Wote Waamini",
+    "en": "The Commemoration of All the Faithful Departed"
+   },
+   "altColors": [
+    "black"
+   ]
+  },
+  {
+   "id": "st-martin-de-porres",
+   "date": "11-03",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Martino wa Porres, Mtawa",
+    "en": "Saint Martin de Porres, Religious"
+   }
+  },
+  {
+   "id": "st-charles-borromeo",
+   "date": "11-04",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Karoli Borromeo, Askofu",
+    "en": "Saint Charles Borromeo, Bishop"
+   }
+  },
+  {
+   "id": "dedication-of-the-lateran",
+   "date": "11-09",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Kutabaruku Kanisa Kuu la Laterani",
+    "en": "The Dedication of the Lateran Basilica"
+   },
+   "lord": true
+  },
+  {
+   "id": "st-leo-the-great",
+   "date": "11-10",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Leo Mkuu, Papa na Mwalimu wa Kanisa",
+    "en": "Saint Leo the Great, Pope and Doctor"
+   }
+  },
+  {
+   "id": "st-martin-of-tours",
+   "date": "11-11",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Martino wa Tours, Askofu",
+    "en": "Saint Martin of Tours, Bishop"
+   }
+  },
+  {
+   "id": "st-josaphat",
+   "date": "11-12",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Yosafati, Askofu na Shahidi",
+    "en": "Saint Josaphat, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-albert-the-great",
+   "date": "11-15",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Alberto Mkuu, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Albert the Great, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "st-margaret-of-scotland",
+   "date": "11-16",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Margareta wa Uskoti",
+    "en": "Saint Margaret of Scotland"
+   }
+  },
+  {
+   "id": "st-gertrude",
+   "date": "11-16",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Gertruda, Bikira",
+    "en": "Saint Gertrude, Virgin"
+   }
+  },
+  {
+   "id": "st-elizabeth-of-hungary",
+   "date": "11-17",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Elizabeti wa Hungaria, Mtawa",
+    "en": "Saint Elizabeth of Hungary, Religious"
+   }
+  },
+  {
+   "id": "dedication-of-sts-peter-paul-basilicas",
+   "date": "11-18",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Kutabaruku Makanisa Makuu ya Mt. Petro na Mt. Paulo",
+    "en": "The Dedication of the Basilicas of Saints Peter and Paul"
+   }
+  },
+  {
+   "id": "presentation-of-mary",
+   "date": "11-21",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Kutolewa kwa Bikira Maria Hekaluni",
+    "en": "The Presentation of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "st-cecilia",
+   "date": "11-22",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Sesilia, Bikira na Shahidi",
+    "en": "Saint Cecilia, Virgin and Martyr"
+   }
+  },
+  {
+   "id": "st-clement-i",
+   "date": "11-23",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Klementi I, Papa na Shahidi",
+    "en": "Saint Clement I, Pope and Martyr"
+   }
+  },
+  {
+   "id": "st-columban",
+   "date": "11-23",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Kolumbani, Abate",
+    "en": "Saint Columban, Abbot"
+   }
+  },
+  {
+   "id": "st-andrew-dung-lac",
+   "date": "11-24",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Andrea Dung-Lac na wenzake, Mashahidi",
+    "en": "Saint Andrew Dung-Lac and Companions, Martyrs"
+   }
+  },
+  {
+   "id": "st-catherine-of-alexandria",
+   "date": "11-25",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Katarina wa Aleksandria, Bikira na Shahidi",
+    "en": "Saint Catherine of Alexandria, Virgin and Martyr"
+   }
+  },
+  {
+   "id": "st-andrew",
+   "date": "11-30",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Andrea, Mtume",
+    "en": "Saint Andrew, Apostle"
+   }
+  },
+  {
+   "id": "st-francis-xavier",
+   "date": "12-03",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Fransisko Ksaveri, Padre",
+    "en": "Saint Francis Xavier, Priest"
+   }
+  },
+  {
+   "id": "st-john-damascene",
+   "date": "12-04",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane wa Damasko, Padre na Mwalimu wa Kanisa",
+    "en": "Saint John Damascene, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-nicholas",
+   "date": "12-06",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Nikolasi, Askofu",
+    "en": "Saint Nicholas, Bishop"
+   }
+  },
+  {
+   "id": "st-ambrose",
+   "date": "12-07",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Ambrosi, Askofu na Mwalimu wa Kanisa",
+    "en": "Saint Ambrose, Bishop and Doctor"
+   }
+  },
+  {
+   "id": "immaculate-conception",
+   "date": "12-08",
+   "rank": "solemnity",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria Mkingiwa Dhambi ya Asili",
+    "en": "The Immaculate Conception of the Blessed Virgin Mary"
+   }
+  },
+  {
+   "id": "st-juan-diego",
+   "date": "12-09",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane Diego Cuauhtlatoatzin",
+    "en": "Saint Juan Diego Cuauhtlatoatzin"
+   }
+  },
+  {
+   "id": "our-lady-of-loreto",
+   "date": "12-10",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria wa Loreto",
+    "en": "Our Lady of Loreto"
+   }
+  },
+  {
+   "id": "st-damasus",
+   "date": "12-11",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Damaso I, Papa",
+    "en": "Saint Damasus I, Pope"
+   }
+  },
+  {
+   "id": "our-lady-of-guadalupe",
+   "date": "12-12",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria wa Guadalupe",
+    "en": "Our Lady of Guadalupe"
+   }
+  },
+  {
+   "id": "st-lucy",
+   "date": "12-13",
+   "rank": "memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Lusia, Bikira na Shahidi",
+    "en": "Saint Lucy, Virgin and Martyr"
+   }
+  },
+  {
+   "id": "st-john-of-the-cross",
+   "date": "12-14",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane wa Msalaba, Padre na Mwalimu wa Kanisa",
+    "en": "Saint John of the Cross, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-peter-canisius",
+   "date": "12-21",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Petro Kanisi, Padre na Mwalimu wa Kanisa",
+    "en": "Saint Peter Canisius, Priest and Doctor"
+   }
+  },
+  {
+   "id": "st-john-of-kanty",
+   "date": "12-23",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane wa Kanty, Padre",
+    "en": "Saint John of Kanty, Priest"
+   }
+  },
+  {
+   "id": "st-stephen",
+   "date": "12-26",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Stefano, Shahidi wa Kwanza",
+    "en": "Saint Stephen, the First Martyr"
+   }
+  },
+  {
+   "id": "st-john-apostle",
+   "date": "12-27",
+   "rank": "feast",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Yohane, Mtume na Mwinjili",
+    "en": "Saint John, Apostle and Evangelist"
+   }
+  },
+  {
+   "id": "holy-innocents",
+   "date": "12-28",
+   "rank": "feast",
+   "color": "red",
+   "name": {
+    "sw": "Watoto Watakatifu Wasio na Hatia, Mashahidi",
+    "en": "The Holy Innocents, Martyrs"
+   }
+  },
+  {
+   "id": "st-thomas-becket",
+   "date": "12-29",
+   "rank": "optional_memorial",
+   "color": "red",
+   "name": {
+    "sw": "Mt. Thomas Becket, Askofu na Shahidi",
+    "en": "Saint Thomas Becket, Bishop and Martyr"
+   }
+  },
+  {
+   "id": "st-sylvester-i",
+   "date": "12-31",
+   "rank": "optional_memorial",
+   "color": "white",
+   "name": {
+    "sw": "Mt. Silvesta I, Papa",
+    "en": "Saint Sylvester I, Pope"
+   }
+  },
+  {
+   "id": "mary-mother-of-the-church",
+   "date": "pentecost+1",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Bikira Maria, Mama wa Kanisa",
+    "en": "The Blessed Virgin Mary, Mother of the Church"
+   }
+  },
+  {
+   "id": "immaculate-heart-of-mary",
+   "date": "pentecost+20",
+   "rank": "memorial",
+   "color": "white",
+   "name": {
+    "sw": "Moyo Safi wa Bikira Maria",
+    "en": "The Immaculate Heart of the Blessed Virgin Mary"
+   }
+  }
+ ]
+}

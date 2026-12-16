@@ -1,0 +1,604 @@
+[
+ {
+  "date": "2026-11-29",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Dominika ya 1 ya Majilio",
+  "rank": "sunday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-11-30",
+  "season": "advent",
+  "color": "red",
+  "alt": [],
+  "name": "Mt. Andrea, Mtume",
+  "rank": "feast",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-01",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumanne, Juma la 1 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-02",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumatano, Juma la 1 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-03",
+  "season": "advent",
+  "color": "white",
+  "alt": [],
+  "name": "Mt. Fransisko Ksaveri, Padre",
+  "rank": "memorial",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-04",
+  "season": "advent",
+  "color": "violet",
+  "alt": [
+   "white"
+  ],
+  "name": "Ijumaa, Juma la 1 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-05",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumamosi, Juma la 1 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-06",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Dominika ya 2 ya Majilio",
+  "rank": "sunday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-07",
+  "season": "advent",
+  "color": "white",
+  "alt": [],
+  "name": "Mt. Ambrosi, Askofu na Mwalimu wa Kanisa",
+  "rank": "memorial",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-08",
+  "season": "advent",
+  "color": "white",
+  "alt": [],
+  "name": "Bikira Maria Mkingiwa Dhambi ya Asili",
+  "rank": "solemnity",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-09",
+  "season": "advent",
+  "color": "violet",
+  "alt": [
+   "white"
+  ],
+  "name": "Jumatano, Juma la 2 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-10",
+  "season": "advent",
+  "color": "violet",
+  "alt": [
+   "white"
+  ],
+  "name": "Alhamisi, Juma la 2 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-11",
+  "season": "advent",
+  "color": "violet",
+  "alt": [
+   "white"
+  ],
+  "name": "Ijumaa, Juma la 2 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-12",
+  "season": "advent",
+  "color": "violet",
+  "alt": [
+   "white"
+  ],
+  "name": "Jumamosi, Juma la 2 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-13",
+  "season": "advent",
+  "color": "rose",
+  "alt": [
+   "violet"
+  ],
+  "name": "Dominika ya 3 ya Majilio",
+  "rank": "sunday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-14",
+  "season": "advent",
+  "color": "white",
+  "alt": [],
+  "name": "Mt. Yohane wa Msalaba, Padre na Mwalimu wa Kanisa",
+  "rank": "memorial",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-15",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumanne, Juma la 3 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-16",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumatano, Juma la 3 la Majilio",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-17",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Alhamisi, 17 Desemba (Majilio)",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-18",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Ijumaa, 18 Desemba (Majilio)",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-19",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumamosi, 19 Desemba (Majilio)",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-20",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Dominika ya 4 ya Majilio",
+  "rank": "sunday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-21",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumatatu, 21 Desemba (Majilio)",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-22",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumanne, 22 Desemba (Majilio)",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-23",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Jumatano, 23 Desemba (Majilio)",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-24",
+  "season": "advent",
+  "color": "violet",
+  "alt": [],
+  "name": "Alhamisi, 24 Desemba (Majilio)",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-25",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Kuzaliwa kwa Bwana (Noeli)",
+  "rank": "solemnity",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-26",
+  "season": "christmas",
+  "color": "red",
+  "alt": [],
+  "name": "Mt. Stefano, Shahidi wa Kwanza",
+  "rank": "feast",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-27",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Familia Takatifu ya Yesu, Maria na Yosefu",
+  "rank": "feast",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-28",
+  "season": "christmas",
+  "color": "red",
+  "alt": [],
+  "name": "Watoto Watakatifu Wasio na Hatia, Mashahidi",
+  "rank": "feast",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-29",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Siku ya 5 ya Oktava ya Noeli",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-30",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Siku ya 6 ya Oktava ya Noeli",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2026-12-31",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Siku ya 7 ya Oktava ya Noeli",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-01",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Maria Mtakatifu, Mama wa Mungu",
+  "rank": "solemnity",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-02",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Mt. Basili Mkuu na Mt. Gregori wa Nazianzi, Maaskofu na Walimu wa Kanisa",
+  "rank": "memorial",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-03",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Tokeo la Bwana",
+  "rank": "solemnity",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-04",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Jumatatu baada ya Tokeo la Bwana",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-05",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Jumanne baada ya Tokeo la Bwana",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-06",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Jumatano baada ya Tokeo la Bwana",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-07",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Alhamisi baada ya Tokeo la Bwana",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-08",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Ijumaa baada ya Tokeo la Bwana",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-09",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Jumamosi baada ya Tokeo la Bwana",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-10",
+  "season": "christmas",
+  "color": "white",
+  "alt": [],
+  "name": "Ubatizo wa Bwana",
+  "rank": "feast",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-11",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Jumatatu, Juma la 1 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-12",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Jumanne, Juma la 1 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-13",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [
+   "white"
+  ],
+  "name": "Jumatano, Juma la 1 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-14",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Alhamisi, Juma la 1 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-15",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Ijumaa, Juma la 1 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-16",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [
+   "white"
+  ],
+  "name": "Jumamosi, Juma la 1 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-17",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Dominika ya 2 ya Mwaka",
+  "rank": "sunday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-18",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Jumatatu, Juma la 2 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-19",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Jumanne, Juma la 2 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-20",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [
+   "red"
+  ],
+  "name": "Jumatano, Juma la 2 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-21",
+  "season": "ordinary",
+  "color": "red",
+  "alt": [],
+  "name": "Mt. Agnes, Bikira na Shahidi",
+  "rank": "memorial",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-22",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [
+   "red"
+  ],
+  "name": "Ijumaa, Juma la 2 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-23",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [
+   "white"
+  ],
+  "name": "Jumamosi, Juma la 2 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-24",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Dominika ya 3 ya Mwaka",
+  "rank": "sunday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-25",
+  "season": "ordinary",
+  "color": "white",
+  "alt": [],
+  "name": "Kuongoka kwa Mt. Paulo, Mtume",
+  "rank": "feast",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-26",
+  "season": "ordinary",
+  "color": "white",
+  "alt": [],
+  "name": "Mt. Timotheo na Mt. Tito, Maaskofu",
+  "rank": "memorial",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-27",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [
+   "white"
+  ],
+  "name": "Jumatano, Juma la 3 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-28",
+  "season": "ordinary",
+  "color": "white",
+  "alt": [],
+  "name": "Mt. Thoma wa Akwino, Padre na Mwalimu wa Kanisa",
+  "rank": "memorial",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-29",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Ijumaa, Juma la 3 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-30",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [
+   "white"
+  ],
+  "name": "Jumamosi, Juma la 3 la Mwaka",
+  "rank": "weekday",
+  "cycle": "B"
+ },
+ {
+  "date": "2027-01-31",
+  "season": "ordinary",
+  "color": "green",
+  "alt": [],
+  "name": "Dominika ya 4 ya Mwaka",
+  "rank": "sunday",
+  "cycle": "B"
+ }
+]

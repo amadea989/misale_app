@@ -1,0 +1,942 @@
+{
+ "lang": "sw",
+ "about": "Saint of the day: short history and a prayer. Biographies are our own Swahili text from well-known historical facts (no copied text). verification 'placeholder' = needs review by a priest/editor named by the Jimbo. Keyed by celebration id (same ids as liturgical-calendar/data/general-roman.json). Coverage: the most important saints of the year plus all of December and the Christmas octave; the other saints in the calendar still need profiles (see README).",
+ "saints": [
+  {
+   "id": "st-basil-gregory",
+   "celebrationId": "st-basil-gregory",
+   "name": "Mt. Basili Mkuu na Mt. Gregori wa Nazianzi, Maaskofu na Walimu wa Kanisa",
+   "nameEn": "Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors",
+   "date": "01-02",
+   "years": "Basili 329-379; Gregori 329-390",
+   "patronage": "Walimu wa imani",
+   "shortBio": "Marafiki wawili, maaskofu wa Kapadokia, walioitetea imani ya Utatu Mtakatifu.",
+   "biography": "Basili na Gregori walikuwa marafiki tangu masomoni Athene. Basili akawa Askofu wa Kaisaria; aliwajali maskini na wagonjwa na akaandika kanuni za maisha ya utawa ambazo bado zinatumika Mashariki. Gregori, Askofu wa Nazianzi na kwa muda wa Konstantinopoli, alijulikana kwa mahubiri yake mazuri juu ya Utatu Mtakatifu. Kwa pamoja walilinda imani kwamba Mwana na Roho Mtakatifu ni Mungu kweli, sawa na Baba.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyelipa Kanisa lako mfano na mafundisho ya Mt. Basili na Mt. Gregori, utujalie tuujue ukweli wako kwa unyenyekevu na tuuishi kwa upendo. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-anthony-abbot",
+   "celebrationId": "st-anthony-abbot",
+   "name": "Mt. Antoni, Abate",
+   "nameEn": "Saint Anthony, Abbot",
+   "date": "01-17",
+   "years": "251-356",
+   "patronage": "Watawa, wakulima, wanyama",
+   "shortBio": "Baba wa watawa, aliyeacha mali yote kumtafuta Mungu jangwani Misri.",
+   "biography": "Antoni alizaliwa Misri katika familia tajiri. Aliposikia Injili ikisema 'Nenda ukauze ulivyo navyo uwape maskini', alitii neno hilo kihalisi. Aliishi miaka mingi jangwani katika sala, kufunga na kupambana na vishawishi. Watu wengi walimfuata, naye akawa kiongozi wa kiroho wa watawa wa kwanza. Mt. Athanasi aliandika habari ya maisha yake.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemwita Mt. Antoni kukutumikia jangwani, utujalie kwa maombezi yake tujikane nafsi zetu na kukupenda Wewe kuliko vitu vyote. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-agnes",
+   "celebrationId": "st-agnes",
+   "name": "Mt. Agnes, Bikira na Shahidi",
+   "nameEn": "Saint Agnes, Virgin and Martyr",
+   "date": "01-21",
+   "years": "c. 291-304",
+   "patronage": "Wasichana, usafi wa moyo",
+   "shortBio": "Msichana shahidi wa Roma aliyechagua kumpenda Kristo kuliko maisha yake.",
+   "biography": "Agnes alikuwa msichana wa miaka kumi na mitatu hivi huko Roma. Alikataa kuolewa kwa sababu alikuwa amejitoa kwa Kristo, na hakukubali kutoa sadaka kwa miungu. Kwa hiyo aliuawa wakati wa dhuluma za Kaisari Diokletiani. Jina lake linatajwa katika Sala ya Ekaristi ya Kwanza (Kanuni ya Roma).",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu mwenyezi, unayewachagua walio dhaifu duniani kuwaaibisha wenye nguvu, utujalie sisi tunaoadhimisha Mt. Agnes tuige uthabiti wa imani yake. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "conversion-of-st-paul",
+   "celebrationId": "conversion-of-st-paul",
+   "name": "Kuongoka kwa Mt. Paulo, Mtume",
+   "nameEn": "The Conversion of Saint Paul the Apostle",
+   "date": "01-25",
+   "years": "c. 5-67",
+   "patronage": "Wamisionari, waandishi",
+   "shortBio": "Sauli, mtesaji wa Wakristo, anakutana na Kristo njiani kwenda Damasko.",
+   "biography": "Sauli wa Tarso alikuwa Myahudi mwenye bidii aliyewatesa wafuasi wa Yesu. Alipokuwa njiani kwenda Damasko, nuru kutoka mbinguni ilimzunguka akasikia sauti: 'Sauli, Sauli, mbona unaniudhi?' Alibatizwa, akawa Paulo, Mtume wa Mataifa. Alisafiri sehemu nyingi akihubiri Injili na kuandika barua zilizomo katika Agano Jipya (Mdo 9).",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyefundisha ulimwengu wote kwa mahubiri ya Mtume Paulo, utujalie sisi nasi tuongoke kila siku na tuwe mashahidi wa Injili. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-thomas-aquinas",
+   "celebrationId": "st-thomas-aquinas",
+   "name": "Mt. Thoma wa Akwino, Padre na Mwalimu wa Kanisa",
+   "nameEn": "Saint Thomas Aquinas, Priest and Doctor",
+   "date": "01-28",
+   "years": "1225-1274",
+   "patronage": "Wanafunzi, walimu, shule za Kikatoliki",
+   "shortBio": "Padre Mdominiko na mwalimu mkuu wa Kanisa aliyeunganisha imani na akili.",
+   "biography": "Thoma alizaliwa Italia. Familia yake ilijaribu kumzuia asiwe mtawa Mdominiko, lakini alidumu katika wito wake. Alifundisha Paris na Italia na kuandika 'Summa Theologiae', kitabu kikuu cha teolojia. Alitunga pia nyimbo za Ekaristi zinazoimbwa hadi leo, kama 'Tantum Ergo'. Ingawa alikuwa na elimu kubwa, alikuwa mnyenyekevu na mtu wa sala.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemjalia Mt. Thoma hekima na utakatifu, utujalie tuelewe anayoyafundisha na kuiga anayoyatenda. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-john-bosco",
+   "celebrationId": "st-john-bosco",
+   "name": "Mt. Yohane Bosko, Padre",
+   "nameEn": "Saint John Bosco, Priest",
+   "date": "01-31",
+   "years": "1815-1888",
+   "patronage": "Vijana, wanafunzi, mafundi",
+   "shortBio": "Padre na baba wa vijana, mwanzilishi wa Wasalesiani.",
+   "biography": "Yohane Bosko alikulia katika umaskini Italia. Akiwa padre Turino aliwakusanya vijana maskini wa mitaani, akawapa malazi, elimu, ufundi na malezi ya imani kwa upole na furaha. Alianzisha Shirika la Wasalesiani wa Don Bosko na, pamoja na Mt. Maria Mazzarello, Masista wa Maria Msaada wa Wakristo. Wasalesiani wanafanya kazi Tanzania pia.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemwinua Mt. Yohane Bosko kuwa baba na mwalimu wa vijana, utujalie moto ule ule wa upendo ili tuwaongoze vijana kwako. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-paul-miki",
+   "celebrationId": "st-paul-miki",
+   "name": "Mt. Paulo Miki na wenzake, Mashahidi",
+   "nameEn": "Saint Paul Miki and Companions, Martyrs",
+   "date": "02-06",
+   "years": "1564-1597",
+   "patronage": "Japani",
+   "shortBio": "Padre Mjesuiti wa Japani na wenzake 25 waliosulibiwa Nagasaki.",
+   "biography": "Paulo Miki alikuwa Mjapani, mhubiri hodari wa Shirika la Yesu. Mwaka 1597 yeye na Wakristo wengine 25, wakiwemo watoto, walikamatwa na kusulibiwa kwenye mlima karibu na Nagasaki. Akiwa msalabani aliwasamehe watesi wake na kuwahubiria waliokuwa wakitazama.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, nguvu ya watakatifu wote, uliyewaita Mt. Paulo na wenzake kwenye uzima kwa njia ya msalaba, utujalie tudumu katika imani hadi kifo. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-josephine-bakhita",
+   "celebrationId": "st-josephine-bakhita",
+   "name": "Mt. Josefina Bakhita, Bikira",
+   "nameEn": "Saint Josephine Bakhita, Virgin",
+   "date": "02-08",
+   "years": "c. 1869-1947",
+   "patronage": "Sudani, waathirika wa biashara ya binadamu",
+   "shortBio": "Mtakatifu wa Afrika aliyetoka utumwani hadi uhuru wa watoto wa Mungu.",
+   "biography": "Bakhita alizaliwa Darfur, Sudani. Akiwa mtoto alitekwa na kuuzwa utumwani mara kadhaa na kuteswa sana; jina 'Bakhita' (mwenye bahati) alipewa na watekaji wake. Baadaye alipelekwa Italia, akamjua Kristo, akabatizwa na kupata uhuru wake. Alijiunga na Masista Wakanossa, akaishi kwa unyenyekevu, upole na furaha. Kanisa linaadhimisha siku yake kama Siku ya Sala dhidi ya biashara ya binadamu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemtoa Mt. Josefina Bakhita katika utumwa hadi uhuru wa watoto wako, utujalie kwa maombezi yake tuwasaidie wote wanaoteseka na kuwafungua walio vifungoni. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-perpetua-felicity",
+   "celebrationId": "st-perpetua-felicity",
+   "name": "Mt. Perpetua na Mt. Felista, Mashahidi",
+   "nameEn": "Saints Perpetua and Felicity, Martyrs",
+   "date": "03-07",
+   "years": "+203",
+   "patronage": "Akina mama, Afrika Kaskazini",
+   "shortBio": "Mama kijana na mjakazi wake, mashahidi wa Kartago (Afrika Kaskazini).",
+   "biography": "Perpetua alikuwa mama kijana wa familia yenye heshima, na Felista alikuwa mjakazi aliyekuwa mja mzito. Walikamatwa Kartago walipokuwa wakijifunza imani. Ingawa baba yake Perpetua alimsihi akane imani, alidumu. Felista alijifungua mtoto gerezani siku chache kabla ya kuuawa. Walikufa pamoja uwanjani, wakipeana busu la amani. Shajara ya Perpetua ni mojawapo ya maandishi ya zamani zaidi ya mwanamke Mkristo.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, ambaye kwa upendo wako Mt. Perpetua na Mt. Felista walishinda mateso, utujalie kwa maombezi yao tukue katika upendo wako. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-patrick",
+   "celebrationId": "st-patrick",
+   "name": "Mt. Patrick, Askofu",
+   "nameEn": "Saint Patrick, Bishop",
+   "date": "03-17",
+   "years": "c. 385-461",
+   "patronage": "Ireland, wamisionari",
+   "shortBio": "Mtumwa aliyekuwa mtume wa Ireland.",
+   "biography": "Patrick alizaliwa Britania. Akiwa kijana alitekwa na kupelekwa Ireland kama mtumwa, akachunga mifugo na kujifunza kusali. Alitoroka, akawa padre na askofu, kisha akarudi Ireland kuhubiri Injili kwa watu waliomtesa. Inasemekana alitumia jani la majani matatu kufundisha juu ya Utatu Mtakatifu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemchagua Mt. Patrick kuhubiri utukufu wako, utujalie sisi tulioitwa Wakristo tutangaze kila siku maajabu yako. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-joseph",
+   "celebrationId": "st-joseph",
+   "name": "Mt. Yosefu, Mume wa Bikira Maria",
+   "nameEn": "Saint Joseph, Spouse of the Blessed Virgin Mary",
+   "date": "03-19",
+   "years": "Karne ya 1",
+   "patronage": "Kanisa zima, familia, wafanyakazi, wanaokufa; Kanisa Kuu la Dar es Salaam",
+   "shortBio": "Mume wa Bikira Maria na mlinzi wa Yesu; msimamizi wa Kanisa zima.",
+   "biography": "Yosefu, wa ukoo wa Daudi, alikuwa seremala wa Nazareti. Aliposikia kwa ndoto kwamba mtoto wa Maria ni wa Roho Mtakatifu, alimchukua Maria nyumbani kwake na kumlinda Yesu. Alikimbia nao Misri ili kumwokoa mtoto, kisha akaishi Nazareti akifanya kazi kwa mikono yake. Injili inamwita 'mtu wa haki'. Hakuna neno lake lililoandikwa, lakini matendo yake yanaonyesha imani na utii. Papa Pius IX alimtangaza Msimamizi wa Kanisa Katoliki.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemkabidhi Mt. Yosefu mwanzo wa mafumbo ya wokovu wetu, utujalie kwa maombezi yake Kanisa lako lidumu kuyalinda na kuyatimiza. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-mark",
+   "celebrationId": "st-mark",
+   "name": "Mt. Marko, Mwinjili",
+   "nameEn": "Saint Mark, Evangelist",
+   "date": "04-25",
+   "years": "Karne ya 1",
+   "patronage": "Waandishi, Misri",
+   "shortBio": "Mwinjili, mwandishi wa Injili ya kwanza kuandikwa.",
+   "biography": "Marko, anayeitwa pia Yohane Marko, alifuatana na Paulo na Barnaba katika safari ya kwanza ya kimisionari, kisha akawa msaidizi wa Mt. Petro huko Roma. Injili yake ni fupi na ya haraka, na inaonyesha Yesu kama Mwana wa Mungu anayeteseka. Mapokeo yanasema alianzisha Kanisa la Aleksandria, Misri. Alama yake ni simba.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemtukuza Mt. Marko kwa neema ya kuhubiri Injili, utujalie tujifunze kwa mafundisho yake kumfuata Kristo kwa uaminifu. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-catherine-of-siena",
+   "celebrationId": "st-catherine-of-siena",
+   "name": "Mt. Katarina wa Siena, Bikira na Mwalimu wa Kanisa",
+   "nameEn": "Saint Catherine of Siena, Virgin and Doctor",
+   "date": "04-29",
+   "years": "1347-1380",
+   "patronage": "Italia, Ulaya, wauguzi",
+   "shortBio": "Mwanamke mlei wa Dominiko, mshauri wa mapapa na Mwalimu wa Kanisa.",
+   "biography": "Katarina alikuwa mtoto wa 23 wa familia ya mpaka rangi huko Siena. Alijiunga na utawa wa tatu wa Dominiko akiishi nyumbani kwa sala na kuwahudumia wagonjwa. Ingawa hakusoma shule, aliandika barua na kitabu 'Dialogo' kuhusu upendo wa Mungu. Alimshawishi Papa Gregori XI kurudi Roma kutoka Avignon. Alikufa akiwa na miaka 33 tu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemwasha Mt. Katarina moto wa upendo, utujalie kwa maombezi yake tuishiriki mateso ya Kristo na kufurahi utukufu wake. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-athanasius",
+   "celebrationId": "st-athanasius",
+   "name": "Mt. Athanasi, Askofu na Mwalimu wa Kanisa",
+   "nameEn": "Saint Athanasius, Bishop and Doctor",
+   "date": "05-02",
+   "years": "c. 296-373",
+   "patronage": "Walimu wa imani",
+   "shortBio": "Askofu wa Aleksandria aliyesimama imara kutetea Umungu wa Kristo.",
+   "biography": "Athanasi, Mwafrika wa Misri, alikuwa shemasi katika Mtaguso wa Nikea (325) uliotangaza kwamba Mwana ni Mungu kweli. Akiwa Askofu wa Aleksandria alipinga uzushi wa Ario kwa nguvu zote, hata akafukuzwa jimboni mara tano. Aliandika habari ya maisha ya Mt. Antoni na vitabu vingi juu ya Kristo.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu mwenyezi, uliyemwinua Mt. Athanasi kutetea Umungu wa Mwanao, utujalie tuifurahie imani hiyo na tukue katika kukujua Wewe. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-charles-lwanga",
+   "celebrationId": "st-charles-lwanga",
+   "name": "Mt. Karoli Lwanga na wenzake, Mashahidi wa Uganda",
+   "nameEn": "Saint Charles Lwanga and Companions, Martyrs of Uganda",
+   "date": "06-03",
+   "years": "+1886",
+   "patronage": "Vijana wa Afrika, Uganda, Afrika Mashariki",
+   "shortBio": "Mashahidi 22 wa Kikatoliki wa Uganda waliouawa kwa ajili ya imani na usafi.",
+   "biography": "Karoli Lwanga alikuwa mkuu wa vijana wa ikulu ya Kabaka Mwanga wa Buganda. Mfalme alipotaka kuwalazimisha vijana kutenda mambo machafu na kuacha imani, Karoli aliwalinda na kuwabatiza wakatekumeni usiku. Tarehe 3 Juni 1886 huko Namugongo, yeye na wenzake wengi walichomwa moto wakisali. Pamoja nao walikufa pia Wakristo wa Kianglikana. Papa Paulo VI aliwatangaza watakatifu mwaka 1964. Kila mwaka mahujaji wengi kutoka Tanzania husafiri hadi Namugongo.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyefanya damu ya mashahidi iwe mbegu ya Wakristo, utujalie kwa maombezi ya Mt. Karoli Lwanga na wenzake, Kanisa la Afrika lizae matunda mengi ya imani na utakatifu. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-anthony-of-padua",
+   "celebrationId": "st-anthony-of-padua",
+   "name": "Mt. Antoni wa Padua, Padre na Mwalimu wa Kanisa",
+   "nameEn": "Saint Anthony of Padua, Priest and Doctor",
+   "date": "06-13",
+   "years": "1195-1231",
+   "patronage": "Vitu vilivyopotea, maskini, wasafiri",
+   "shortBio": "Mfransisko, mhubiri hodari na Mwalimu wa Kanisa.",
+   "biography": "Antoni alizaliwa Lisboa, Ureno. Alikuwa padre wa Agostino, kisha akajiunga na Wafransisko aliposikia habari za mashahidi Wafransisko wa Moroko. Alipata nafasi ya kuhubiri bila kutarajia, na watu wote wakashangaa ujuzi wake wa Maandiko. Alihubiri Italia na Ufaransa, akiwaongoa wengi. Watu wengi humwomba msaada wanapopoteza vitu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu mwenyezi, uliyempa Mt. Antoni kuwa mhubiri hodari na mwombezi wa wahitaji, utujalie kwa msaada wake tufuate mafundisho ya maisha ya Kikristo. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "nativity-of-john-the-baptist",
+   "celebrationId": "nativity-of-john-the-baptist",
+   "name": "Kuzaliwa kwa Mt. Yohane Mbatizaji",
+   "nameEn": "The Nativity of Saint John the Baptist",
+   "date": "06-24",
+   "years": "Karne ya 1",
+   "patronage": "Watangazaji wa Injili",
+   "shortBio": "Kuzaliwa kwa mtangulizi wa Bwana, mwana wa Zakaria na Elizabeti.",
+   "biography": "Yohane alizaliwa na wazazi wazee, Zakaria na Elizabeti, kwa ahadi ya Mungu. Kanisa huadhimisha kuzaliwa kwake, jambo ambalo hufanyika kwa Yesu na Maria peke yao mbali na Yohane, kwa sababu alitakaswa tangu tumboni mwa mama yake. Alihubiri toba jangwani, akawabatiza watu mtoni Yordani, akamwonyesha Yesu akisema 'Tazama, Mwanakondoo wa Mungu'.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemwinua Mt. Yohane Mbatizaji kuandaa njia ya Kristo, utujalie furaha ya roho na uongoze mioyo ya waamini wako katika njia ya wokovu na amani. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "sts-peter-and-paul",
+   "celebrationId": "sts-peter-and-paul",
+   "name": "Mt. Petro na Mt. Paulo, Mitume",
+   "nameEn": "Saints Peter and Paul, Apostles",
+   "date": "06-29",
+   "years": "+c. 64-67",
+   "patronage": "Kanisa la Roma, Baba Mtakatifu",
+   "shortBio": "Nguzo mbili za Kanisa: Petro, mwamba; Paulo, Mtume wa Mataifa.",
+   "biography": "Petro, mvuvi wa Galilaya, aliitwa na Yesu kuwa mwamba ambao juu yake angejenga Kanisa lake. Ingawa alimkana Yesu mara tatu, alitubu, akaliongoza Kanisa la kwanza. Paulo, aliyekuwa mtesi wa Wakristo, aliongoka na kuwa mhubiri mkuu kwa Mataifa. Wote wawili waliuawa Roma kwa ajili ya Kristo wakati wa Nero: Petro alisulibiwa, Paulo alikatwa kichwa.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyetujalia furaha ya sherehe ya Mitume Petro na Paulo, utujalie Kanisa lako lifuate daima mafundisho ya wale waliolianzisha katika imani. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-thomas-apostle",
+   "celebrationId": "st-thomas-apostle",
+   "name": "Mt. Tomaso, Mtume",
+   "nameEn": "Saint Thomas, Apostle",
+   "date": "07-03",
+   "years": "Karne ya 1",
+   "patronage": "India, wenye mashaka katika imani",
+   "shortBio": "Mtume aliyesema 'Bwana wangu na Mungu wangu'.",
+   "biography": "Tomaso, aitwaye Didimo (Pacha), hakuwepo Yesu alipowatokea Mitume baada ya ufufuko, akasema hataamini mpaka aone madonda yake. Siku nane baadaye Yesu alimtokea, na Tomaso akaungama: 'Bwana wangu na Mungu wangu!' (Yn 20). Mapokeo yanasema alihubiri Injili hadi India, ambako aliuawa.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu mwenyezi, utujalie kushangilia sikukuu ya Mt. Tomaso Mtume, ili kwa maombezi yake tuamini na kuwa na uzima kwa jina la Yesu tuliyemkiri kuwa Bwana. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-benedict",
+   "celebrationId": "st-benedict",
+   "name": "Mt. Benedikto, Abate",
+   "nameEn": "Saint Benedict, Abbot",
+   "date": "07-11",
+   "years": "c. 480-547",
+   "patronage": "Ulaya, watawa, wanafunzi",
+   "shortBio": "Baba wa watawa wa Magharibi: 'Sali na ufanye kazi'.",
+   "biography": "Benedikto alizaliwa Nursia, Italia. Aliacha masomo Roma ili kuishi peke yake katika pango huko Subiaco. Wengi walimfuata, naye akaanzisha monasteri ya Monte Cassino. Kanuni yake, yenye kiasi na hekima, inaongoza maisha ya watawa wengi hadi leo. Wabenediktini wa Mtakatifu Otilia wako Tanzania, Peramiho na Ndanda.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemfanya Mt. Benedikto Abate kuwa mwalimu wa kutafuta utumishi wako, utujalie tusitangulize kitu chochote mbele ya upendo wa Kristo. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-mary-magdalene",
+   "celebrationId": "st-mary-magdalene",
+   "name": "Mt. Maria Magdalena",
+   "nameEn": "Saint Mary Magdalene",
+   "date": "07-22",
+   "years": "Karne ya 1",
+   "patronage": "Wanaotubu, wanawake",
+   "shortBio": "Mtume kwa Mitume: wa kwanza kumwona Bwana aliyefufuka.",
+   "biography": "Maria wa Magdala alifunguliwa na Yesu kutoka pepo saba, akawa mfuasi wake mwaminifu. Alisimama chini ya msalaba pamoja na Maria Mama wa Yesu. Asubuhi ya Pasaka alikuja kaburini, Yesu akamtokea na kumtuma kuwatangazia Mitume habari ya ufufuko. Papa Fransisko aliiinua kumbukumbu yake kuwa sikukuu mwaka 2016.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, ambaye Mwanao alimkabidhi Maria Magdalena habari ya kwanza ya furaha ya Pasaka, utujalie kwa maombezi yake tumtangaze Kristo aliye hai. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "sts-joachim-and-anne",
+   "celebrationId": "sts-joachim-and-anne",
+   "name": "Mt. Yoakimu na Mt. Anna, Wazazi wa Bikira Maria",
+   "nameEn": "Saints Joachim and Anne, Parents of the Blessed Virgin Mary",
+   "date": "07-26",
+   "years": "Karne ya 1 KK",
+   "patronage": "Babu na bibi, wazazi",
+   "shortBio": "Wazazi wa Bikira Maria na babu na bibi wa Yesu.",
+   "biography": "Majina ya Yoakimu na Anna hayamo katika Biblia; yanatoka katika mapokeo ya zamani ya Kanisa. Waliheshimiwa kwa kumlea Maria katika imani na uchaji wa Mungu. Papa Fransisko alianzisha Siku ya Dunia ya Babu, Bibi na Wazee karibu na siku yao.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Bwana, Mungu wa mababu zetu, uliyewapa Mt. Yoakimu na Mt. Anna neema ya kumzaa Mama wa Mwanao, utujalie kwa maombezi yao tupate wokovu ulioahidiwa kwa watu wako. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-ignatius-of-loyola",
+   "celebrationId": "st-ignatius-of-loyola",
+   "name": "Mt. Ignasi wa Loyola, Padre",
+   "nameEn": "Saint Ignatius of Loyola, Priest",
+   "date": "07-31",
+   "years": "1491-1556",
+   "patronage": "Mafungo ya kiroho, Wajesuiti",
+   "shortBio": "Askari aliyeongoka na kuanzisha Shirika la Yesu (Wajesuiti).",
+   "biography": "Ignasi alikuwa askari Mhispania. Alipojeruhiwa vitani alisoma habari za maisha ya Yesu na watakatifu akiwa kitandani, na moyo wake ukabadilika. Aliandika 'Mazoezi ya Kiroho' na kuanzisha Shirika la Yesu, lililoeneza elimu na misioni duniani kote. Kauli yake: 'Kwa utukufu mkuu wa Mungu'.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemwinua Mt. Ignasi katika Kanisa lako ili kueneza utukufu wa jina lako, utujalie kwa msaada wake tupigane vita vizuri duniani na kuvikwa taji pamoja naye mbinguni. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-john-vianney",
+   "celebrationId": "st-john-vianney",
+   "name": "Mt. Yohane Maria Vianney, Padre",
+   "nameEn": "Saint John Vianney, Priest",
+   "date": "08-04",
+   "years": "1786-1859",
+   "patronage": "Mapadre wa parokia",
+   "shortBio": "Paroko wa Ars, msimamizi wa mapadre wote wa parokia.",
+   "biography": "Yohane Maria Vianney alipata shida sana masomoni hadi akakaribia kukataliwa upadre. Alipelekwa kijiji kidogo cha Ars, Ufaransa, ambako alisali, kufunga na kuhubiri kwa upendo. Watu kutoka sehemu nyingi walikuja kuungama kwake, mara nyingine akikaa kitubioni saa 16 kwa siku. Ni msimamizi wa mapadre wa parokia.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu mwenyezi na mwenye huruma, uliyemfanya Mt. Yohane Maria Vianney kuwa ajabu kwa bidii yake ya kichungaji, utujalie kwa maombezi yake tuwapate ndugu kwa Kristo kwa upendo. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-lawrence",
+   "celebrationId": "st-lawrence",
+   "name": "Mt. Laurenti, Shemasi na Shahidi",
+   "nameEn": "Saint Lawrence, Deacon and Martyr",
+   "date": "08-10",
+   "years": "+258",
+   "patronage": "Mashemasi, maskini, wapishi",
+   "shortBio": "Shemasi wa Roma aliyewaonyesha maskini kama 'hazina ya Kanisa'.",
+   "biography": "Laurenti alikuwa mmoja wa mashemasi saba wa Roma, aliyetunza mali ya Kanisa na kuwahudumia maskini. Wakati wa dhuluma za Kaisari Valeriani, aliamriwa alete hazina za Kanisa; akaja na maskini na wagonjwa akisema, 'Hawa ndio hazina ya Kanisa.' Aliuawa siku chache baada ya Papa Sisto II.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, ambaye kwa upendo wako Mt. Laurenti alikuwa mwaminifu katika huduma na hodari katika mateso, utujalie tupende anachokipenda na tutende anachofundisha. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-clare",
+   "celebrationId": "st-clare",
+   "name": "Mt. Klara, Bikira",
+   "nameEn": "Saint Clare, Virgin",
+   "date": "08-11",
+   "years": "1194-1253",
+   "patronage": "Televisheni, wenye matatizo ya macho",
+   "shortBio": "Mfuasi wa Mt. Fransisko na mwanzilishi wa Wakarisi Maskini.",
+   "biography": "Klara alikuwa binti wa familia tajiri ya Asizi. Akiwa na miaka 18 aliacha yote kumfuata Kristo maskini kama Mt. Fransisko. Alianzisha shirika la watawa wa ndani, Wakarisi Maskini, wanaoishi kwa sala na umaskini. Inasemekana aliuokoa mji kutoka kwa askari kwa kuinua Sakramenti Takatifu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemjalia Mt. Klara upendo wa umaskini, utujalie kwa maombezi yake tumfuate Kristo maskini na tukuone katika ufalme wa mbinguni. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-maximilian-kolbe",
+   "celebrationId": "st-maximilian-kolbe",
+   "name": "Mt. Maksimiliani Maria Kolbe, Padre na Shahidi",
+   "nameEn": "Saint Maximilian Kolbe, Priest and Martyr",
+   "date": "08-14",
+   "years": "1894-1941",
+   "patronage": "Wafungwa, waandishi wa habari, familia",
+   "shortBio": "Padre Mfransisko aliyetoa maisha yake badala ya baba wa familia Auschwitz.",
+   "biography": "Maksimiliani alikuwa padre Mfransisko wa Polandi, mwenye upendo mkuu kwa Bikira Maria Mkingiwa. Alitumia magazeti na redio kueneza Injili. Wakati wa vita alifungwa katika kambi ya Auschwitz. Mfungwa mmoja alipohukumiwa kufa kwa njaa, Maksimiliani alijitolea kufa badala yake kwa sababu yule alikuwa na mke na watoto.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemjaza Mt. Maksimiliani upendo kwa Bikira Maria na kwa jirani, utujalie kwa maombezi yake tujitoe kwa ajili ya wengine kwa utukufu wako. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-monica",
+   "celebrationId": "st-monica",
+   "name": "Mt. Monika",
+   "nameEn": "Saint Monica",
+   "date": "08-27",
+   "years": "331-387",
+   "patronage": "Akina mama, wake, waliofiwa",
+   "shortBio": "Mama wa Mt. Agostino aliyemwombea mwanawe kwa machozi miaka mingi.",
+   "biography": "Monika alizaliwa Tagaste, Afrika Kaskazini (Algeria ya leo). Aliolewa na mume mwenye hasira asiyeamini, ambaye mwishowe aliongoka kwa uvumilivu wake. Mwanawe Agostino aliishi maisha ya dhambi na kufuata mafundisho potofu, lakini Monika hakuacha kumwombea kwa machozi. Askofu mmoja alimwambia: 'Mtoto wa machozi mengi hivyo hawezi kupotea.' Aliona Agostino akibatizwa kabla hajafa.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, mfariji wa wanaolia, uliyepokea machozi ya Mt. Monika kwa ajili ya kuongoka kwa mwanawe Agostino, utujalie tuwaombee wapendwa wetu kwa imani isiyochoka. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-augustine",
+   "celebrationId": "st-augustine",
+   "name": "Mt. Agostino, Askofu na Mwalimu wa Kanisa",
+   "nameEn": "Saint Augustine, Bishop and Doctor",
+   "date": "08-28",
+   "years": "354-430",
+   "patronage": "Wanatheolojia, wanaotafuta ukweli",
+   "shortBio": "Mwafrika, Askofu wa Hippo, aliyeongoka na kuwa mmoja wa Walimu wakuu wa Kanisa.",
+   "biography": "Agostino alizaliwa Tagaste, Afrika Kaskazini, mwana wa Mt. Monika. Ujanani aliishi maisha ya anasa na kufuata mafundisho mbalimbali. Huko Milano alisikia mahubiri ya Mt. Ambrosi, akaongoka na kubatizwa mwaka 387. Akawa Askofu wa Hippo na kuandika vitabu vingi, kama 'Maungamo' na 'Mji wa Mungu'. Maneno yake maarufu: 'Umetuumba kwa ajili yako, na moyo wetu hautulii mpaka upumzike ndani yako.'",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Bwana, uifanye upya katika Kanisa lako roho uliyomjalia Askofu Mt. Agostino, ili nasi tukuone Wewe peke yako kuwa chemchemi ya hekima na tukutafute Wewe chanzo cha upendo. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-pio",
+   "celebrationId": "st-pio",
+   "name": "Mt. Pio wa Pietrelcina, Padre",
+   "nameEn": "Saint Pius of Pietrelcina, Priest",
+   "date": "09-23",
+   "years": "1887-1968",
+   "patronage": "Wanaoungama, wagonjwa",
+   "shortBio": "Padre Mkapuchini aliyebeba madonda ya Kristo na kuungamisha maelfu.",
+   "biography": "Fransisko Forgione, aliyejulikana kama Padre Pio, alikuwa Mkapuchini wa Italia. Kwa miaka hamsini alibeba madonda ya Kristo mikononi, miguuni na ubavuni. Alitumia saa nyingi kitubioni na kuadhimisha Misa kwa ibada kubwa. Alianzisha hospitali kubwa ya 'Nyumba ya Kupunguza Mateso'. Alisema: 'Sali, tumaini, na usiwe na wasiwasi.'",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemjalia Mt. Pio neema ya kushiriki msalaba wa Mwanao, utujalie kwa maombezi yake tuungane na mateso ya Kristo na kufikia furaha ya ufufuko. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-vincent-de-paul",
+   "celebrationId": "st-vincent-de-paul",
+   "name": "Mt. Vinsenti wa Paulo, Padre",
+   "nameEn": "Saint Vincent de Paul, Priest",
+   "date": "09-27",
+   "years": "1581-1660",
+   "patronage": "Kazi za huruma, Vikundi vya Mt. Vinsenti",
+   "shortBio": "Padre wa maskini, mwanzilishi wa Mabinti wa Upendo.",
+   "biography": "Vinsenti alikuwa padre wa Ufaransa aliyeanza kwa kutafuta maisha mazuri, lakini Mungu akabadilisha moyo wake kwa maskini. Alianzisha Shirika la Misioni (Walazaristi) na, pamoja na Mt. Luisa wa Marillac, Mabinti wa Upendo, kuwahudumia wagonjwa, yatima na wafungwa. Vikundi vya Mt. Vinsenti wa Paulo vinafanya kazi katika parokia nyingi Tanzania.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemjalia Mt. Vinsenti wa Paulo moyo wa mtume kwa ajili ya maskini, utujalie tuwapende unaowapenda na tuwatumikie wahitaji kwa furaha. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-jerome",
+   "celebrationId": "st-jerome",
+   "name": "Mt. Jeromu, Padre na Mwalimu wa Kanisa",
+   "nameEn": "Saint Jerome, Priest and Doctor",
+   "date": "09-30",
+   "years": "c. 347-420",
+   "patronage": "Wataalamu wa Biblia, watafsiri",
+   "shortBio": "Mtafsiri wa Biblia kwa Kilatini (Vulgata): 'Kutojua Maandiko ni kutomjua Kristo.'",
+   "biography": "Jeromu alizaliwa Dalmatia na kusoma Roma. Alijifunza Kiebrania na Kigiriki na kuishi miaka mingi Bethlehemu katika sala na kujifunza Maandiko. Kwa ombi la Papa Damaso alitafsiri Biblia kwa Kilatini; tafsiri hiyo ilitumika katika Kanisa kwa karne nyingi. Ni msimamizi wa wote wanaotafsiri na kufundisha Neno la Mungu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemjalia Mt. Jeromu upendo mkuu kwa Maandiko Matakatifu, utujalie watu wako walishwe zaidi na Neno lako na wapate humo chemchemi ya uzima. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-therese-of-lisieux",
+   "celebrationId": "st-therese-of-lisieux",
+   "name": "Mt. Teresa wa Mtoto Yesu, Bikira na Mwalimu wa Kanisa",
+   "nameEn": "Saint Thérèse of the Child Jesus, Virgin and Doctor",
+   "date": "10-01",
+   "years": "1873-1897",
+   "patronage": "Misioni, wamisionari",
+   "shortBio": "'Ua dogo' la Karmeli, mwalimu wa 'njia ndogo' ya upendo.",
+   "biography": "Teresa Martin aliingia Karmeli ya Lisieux, Ufaransa, akiwa na miaka 15 na kufa kwa kifua kikuu akiwa na miaka 24. Hakuwahi kutoka monasterini, lakini aliwaombea wamisionari kwa moyo wote; kwa hiyo ni msimamizi wa misioni pamoja na Mt. Fransisko Ksaveri. Katika kitabu 'Historia ya Roho' alifundisha 'njia ndogo': kufanya mambo madogo kwa upendo mkubwa na kumtumainia Mungu kama mtoto.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, unayefungua ufalme wako kwa wanyenyekevu na wadogo, utujalie tufuate kwa matumaini njia ya Mt. Teresa wa Mtoto Yesu. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-francis-of-assisi",
+   "celebrationId": "st-francis-of-assisi",
+   "name": "Mt. Fransisko wa Asizi",
+   "nameEn": "Saint Francis of Assisi",
+   "date": "10-04",
+   "years": "1181/2-1226",
+   "patronage": "Mazingira, wanyama, amani",
+   "shortBio": "'Maskini wa Asizi' aliyeishi Injili kwa furaha na umaskini.",
+   "biography": "Fransisko, mwana wa mfanyabiashara tajiri wa Asizi, alitaka kuwa askari maarufu. Lakini Kristo alimwita kupitia msalaba wa San Damiano: 'Fransisko, nenda ukarabati nyumba yangu.' Aliacha mali yote, akaishi kwa umaskini, akihubiri amani na toba. Alianzisha Wafransisko na, pamoja na Mt. Klara, Wakarisi. Alitunga 'Wimbo wa Viumbe' akimsifu Mungu kwa jua, maji na dunia. Miaka miwili kabla ya kufa alipokea madonda ya Kristo.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemfanya Mt. Fransisko afanane na Kristo kwa umaskini na unyenyekevu, utujalie tumfuate Mwanao kwa furaha na tuishi kwa upendo nawe. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-faustina",
+   "celebrationId": "st-faustina",
+   "name": "Mt. Faustina Kowalska, Bikira",
+   "nameEn": "Saint Faustina Kowalska, Virgin",
+   "date": "10-05",
+   "years": "1905-1938",
+   "patronage": "Ibada ya Huruma ya Mungu",
+   "shortBio": "Mtawa wa Polandi, mtume wa Huruma ya Mungu.",
+   "biography": "Helena Kowalska alizaliwa familia maskini ya Polandi na kuingia Shirika la Masista wa Mama wa Huruma kwa jina Maria Faustina. Alifanya kazi za kawaida kama mpishi na mtunza bustani, lakini aliishi maisha ya ndani ya sala. Aliandika katika shajara yake ujumbe juu ya huruma ya Mungu na picha ya 'Yesu, nakutumainia'. Papa Yohane Paulo II alimtangaza mtakatifu mwaka 2000 na kuanzisha Dominika ya Huruma ya Mungu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemchagua Mt. Faustina kutangaza utajiri wa huruma yako, utujalie kwa maombezi yake tukutumainie daima na kuwa na huruma kwa wengine. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-teresa-of-avila",
+   "celebrationId": "st-teresa-of-avila",
+   "name": "Mt. Teresa wa Yesu (wa Avila), Bikira na Mwalimu wa Kanisa",
+   "nameEn": "Saint Teresa of Jesus, Virgin and Doctor",
+   "date": "10-15",
+   "years": "1515-1582",
+   "patronage": "Watu wa sala, wagonjwa",
+   "shortBio": "Mkarmeli mrekebishaji na Mwalimu wa sala.",
+   "biography": "Teresa alizaliwa Avila, Hispania. Aliingia Karmeli akiwa kijana, lakini kwa miaka mingi sala yake ilikuwa vuguvugu. Baadaye aliongoka zaidi, akarekebisha shirika la Wakarmeli pamoja na Mt. Yohane wa Msalaba, akianzisha monasteri nyingi. Aliandika vitabu kama 'Ngome ya Ndani' kuhusu sala. Alisema: 'Usiruhusu kitu kikusumbue... Mungu peke yake atosha.' Alikuwa mwanamke wa kwanza kutangazwa Mwalimu wa Kanisa.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemwinua Mt. Teresa wa Yesu kwa Roho wako kuonyesha Kanisa njia ya ukamilifu, utujalie tulishwe kwa mafundisho yake na kuwashwa kwa hamu ya utakatifu. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-luke",
+   "celebrationId": "st-luke",
+   "name": "Mt. Luka, Mwinjili",
+   "nameEn": "Saint Luke, Evangelist",
+   "date": "10-18",
+   "years": "Karne ya 1",
+   "patronage": "Madaktari, wasanii",
+   "shortBio": "Mwinjili na tabibu, mwandishi wa Injili ya huruma na Matendo ya Mitume.",
+   "biography": "Luka alikuwa tabibu na mwenzi wa Mt. Paulo katika safari zake. Aliandika Injili na Matendo ya Mitume. Injili yake ndiyo inayosimulia zaidi habari za kuzaliwa kwa Yesu, mifano ya Msamaria mwema na mwana mpotevu, na huruma ya Mungu kwa maskini na wakosefu. Alama yake ni ng'ombe dume.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Bwana Mungu, uliyemchagua Mt. Luka kufunua kwa maneno na maandishi upendo wako kwa maskini, utujalie wanaojivunia jina lako wawe na moyo mmoja na roho moja. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-john-paul-ii",
+   "celebrationId": "st-john-paul-ii",
+   "name": "Mt. Yohane Paulo II, Papa",
+   "nameEn": "Saint John Paul II, Pope",
+   "date": "10-22",
+   "years": "1920-2005",
+   "patronage": "Vijana, familia, Siku ya Vijana Duniani",
+   "shortBio": "Papa kutoka Polandi aliyetembelea Tanzania mwaka 1990.",
+   "biography": "Karol Wojtyla alizaliwa Wadowice, Polandi. Akiwa kijana alifanya kazi kiwandani wakati wa vita na kusoma kwa siri kuwa padre. Alichaguliwa Papa mwaka 1978, akaongoza Kanisa kwa miaka 26. Alisafiri nchi nyingi kuliko papa yeyote; alitembelea Tanzania mwaka 1990. Alianzisha Siku ya Vijana Duniani na kuandika mengi juu ya hadhi ya mtu na familia. Alitangazwa mtakatifu mwaka 2014.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, tajiri wa huruma, uliyemweka Mt. Yohane Paulo II kuliongoza Kanisa lako zima, utujalie tufungue mioyo yetu kwa Kristo, Mkombozi pekee wa mwanadamu. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "all-saints",
+   "celebrationId": "all-saints",
+   "name": "Watakatifu Wote",
+   "nameEn": "All Saints",
+   "date": "11-01",
+   "years": null,
+   "patronage": "Watakatifu wote",
+   "shortBio": "Sherehe ya watakatifu wote, wanaojulikana na wasiojulikana.",
+   "biography": "Leo Kanisa linawaheshimu watakatifu wote walioko mbinguni: si wale tu waliotangazwa rasmi, bali pia wazazi, babu na bibi, makatekista na waamini wengi walioishi Injili kwa uaminifu bila kujulikana. Wanatuombea na kutuonyesha kwamba utakatifu ni wito wa kila mbatizwa.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu mwenyezi wa milele, uliyetujalia kuadhimisha kwa sherehe moja mastahili ya watakatifu wako wote, utujalie kwa maombezi yao mengi utumiminie wingi wa huruma yako. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-martin-de-porres",
+   "celebrationId": "st-martin-de-porres",
+   "name": "Mt. Martino wa Porres, Mtawa",
+   "nameEn": "Saint Martin de Porres, Religious",
+   "date": "11-03",
+   "years": "1579-1639",
+   "patronage": "Haki ya kijamii, watu wa rangi mchanganyiko",
+   "shortBio": "Bradha Mdominiko wa Peru, mtumishi wa wagonjwa na maskini.",
+   "biography": "Martino alizaliwa Lima, Peru, mtoto wa mtu mashuhuri Mhispania na mama mweusi aliyekuwa mtumwa huru. Kwa sababu ya rangi yake alidharauliwa, lakini aliingia kwa Wadominiko kama bradha. Aliwahudumia wagonjwa, maskini na watumwa kwa upendo mkubwa, na hata wanyama. Ni mfano wa unyenyekevu na upendo usio na ubaguzi.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemwongoza Mt. Martino wa Porres kwenye utukufu wa mbinguni kwa njia ya unyenyekevu, utujalie tumfuate mfano wake duniani ili tuinuliwe pamoja naye mbinguni. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-cecilia",
+   "celebrationId": "st-cecilia",
+   "name": "Mt. Sesilia, Bikira na Shahidi",
+   "nameEn": "Saint Cecilia, Virgin and Martyr",
+   "date": "11-22",
+   "years": "Karne ya 3",
+   "patronage": "Wanamuziki, kwaya",
+   "shortBio": "Bikira shahidi wa Roma, msimamizi wa wanamuziki na kwaya.",
+   "biography": "Habari za Sesilia zinatoka katika mapokeo ya zamani. Alikuwa msichana Mkristo wa Roma aliyejiweka wakfu kwa Mungu na kumwongoa mume wake Valeriano. Aliuawa kwa ajili ya imani. Mapokeo yanasema aliimba moyoni mwake kwa Mungu, kwa hiyo ni msimamizi wa wanamuziki. Kwaya nyingi za parokia Tanzania hufanya sikukuu siku yake.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, utusikilize kwa huruma tunapoadhimisha Mt. Sesilia, utujalie kwa maombezi yake tuimbe sifa zako kwa sauti na kwa maisha yetu. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-andrew",
+   "celebrationId": "st-andrew",
+   "name": "Mt. Andrea, Mtume",
+   "nameEn": "Saint Andrew, Apostle",
+   "date": "11-30",
+   "years": "Karne ya 1",
+   "patronage": "Wavuvi, Skotland, Urusi",
+   "shortBio": "Mtume wa kwanza kuitwa, aliyemleta ndugu yake Petro kwa Yesu.",
+   "biography": "Andrea, mvuvi wa Bethsaida, alikuwa mwanafunzi wa Yohane Mbatizaji. Yohane alipomwonyesha Yesu, Andrea alimfuata, kisha akamwambia ndugu yake Simoni Petro: 'Tumemwona Masiha.' Mapokeo yanasema alihubiri Ugiriki na kusulibiwa kwenye msalaba wenye umbo la X.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Bwana, tunakuomba kwa unyenyekevu: kama Mt. Andrea Mtume alivyokuwa mhubiri na mchungaji wa Kanisa lako, awe pia mwombezi wetu daima mbele yako. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-francis-xavier",
+   "celebrationId": "st-francis-xavier",
+   "name": "Mt. Fransisko Ksaveri, Padre",
+   "nameEn": "Saint Francis Xavier, Priest",
+   "date": "12-03",
+   "years": "1506-1552",
+   "patronage": "Misioni, wamisionari",
+   "shortBio": "Mmisionari Mjesuiti aliyehubiri India na Japani, msimamizi wa misioni.",
+   "biography": "Fransisko Ksaveri, Mhispania, alikuwa mmoja wa wenzi wa kwanza wa Mt. Ignasi wa Loyola. Alitumwa Asia, akahubiri India, Malaka na Japani, akibatiza maelfu ya watu. Alipita pia Msumbiji na Malindi (Kenya) akiwa safarini. Alikufa kisiwani karibu na China akisubiri kuingia nchi hiyo. Ni msimamizi wa misioni pamoja na Mt. Teresa wa Mtoto Yesu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyewapata watu wengi wa Mashariki kwa mahubiri ya Mt. Fransisko Ksaveri, utujalie waamini wako wawe na moto ule ule wa kutangaza Injili. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-nicholas",
+   "celebrationId": "st-nicholas",
+   "name": "Mt. Nikolasi, Askofu",
+   "nameEn": "Saint Nicholas, Bishop",
+   "date": "12-06",
+   "years": "Karne ya 4",
+   "patronage": "Watoto, mabaharia, maskini",
+   "shortBio": "Askofu wa Myra mkarimu, aliyesaidia maskini kwa siri.",
+   "biography": "Nikolasi alikuwa Askofu wa Myra (Uturuki ya leo). Mapokeo yanasema alitoa mali yake kwa siri kuwasaidia maskini, hasa wasichana watatu ambao baba yao hakuwa na mahari. Kutokana na habari hizo zilitokea desturi za zawadi kwa watoto wakati wa Noeli katika nchi nyingi.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, tunakuomba huruma yako kwa maombezi ya Askofu Mt. Nikolasi; utulinde katika hatari zote ili tufuate njia ya wokovu bila kizuizi. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-ambrose",
+   "celebrationId": "st-ambrose",
+   "name": "Mt. Ambrosi, Askofu na Mwalimu wa Kanisa",
+   "nameEn": "Saint Ambrose, Bishop and Doctor",
+   "date": "12-07",
+   "years": "c. 340-397",
+   "patronage": "Wafugaji nyuki, Milano",
+   "shortBio": "Askofu wa Milano aliyembatiza Mt. Agostino.",
+   "biography": "Ambrosi alikuwa gavana wa Milano. Askofu alipokufa, watu walibishana juu ya askofu mpya, na Ambrosi alipoingia kuwatuliza, mtoto mmoja alipaza sauti: 'Ambrosi askofu!' Ingawa alikuwa bado katekumeni, alibatizwa na kuwekwa askofu ndani ya wiki moja. Alikuwa mhubiri hodari, mtunzi wa nyimbo, na alimbatiza Mt. Agostino.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemfanya Mt. Ambrosi kuwa mwalimu wa imani na mfano wa ujasiri wa kitume, uwainue katika Kanisa lako wachungaji wanaokupendeza. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "immaculate-conception",
+   "celebrationId": "immaculate-conception",
+   "name": "Bikira Maria Mkingiwa Dhambi ya Asili",
+   "nameEn": "The Immaculate Conception of the Blessed Virgin Mary",
+   "date": "12-08",
+   "years": null,
+   "patronage": null,
+   "shortBio": "Maria alikingiwa dhambi ya asili tangu mwanzo wa maisha yake.",
+   "biography": "Kanisa linaamini kwamba Bikira Maria, kwa neema ya pekee ya Mungu na kwa ajili ya mastahili ya Yesu Kristo, alikingiwa doa lolote la dhambi ya asili tangu alipotungwa mimba. Papa Pius IX alitangaza fundisho hili mwaka 1854. Miaka minne baadaye, Maria alijitambulisha kwa Bernadeta huko Lurdi: 'Mimi ni Mkingiwa Dhambi ya Asili.'",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyeandaa makao yanayomstahili Mwanao kwa kumkinga Bikira Maria na doa lote la dhambi, utujalie kwa maombezi yake nasi tufike kwako tukiwa safi. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-lucy",
+   "celebrationId": "st-lucy",
+   "name": "Mt. Lusia, Bikira na Shahidi",
+   "nameEn": "Saint Lucy, Virgin and Martyr",
+   "date": "12-13",
+   "years": "+304",
+   "patronage": "Wenye matatizo ya macho",
+   "shortBio": "Bikira shahidi wa Sirakusa; jina lake lina maana ya 'mwanga'.",
+   "biography": "Lusia alikuwa msichana Mkristo wa Sirakusa, Sisilia. Aliamua kujitoa kwa Mungu na kugawa mali yake kwa maskini. Aliyetaka kumwoa alimshtaki kuwa Mkristo, naye akauawa wakati wa dhuluma za Diokletiani. Sikukuu yake katika Majilio inatukumbusha Kristo, mwanga unaokuja gizani.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Bwana, maombezi ya Mt. Lusia, bikira na shahidi, yatutie nguvu, ili tunapoadhimisha kuzaliwa kwake mbinguni tuuone utukufu wako milele. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-john-of-the-cross",
+   "celebrationId": "st-john-of-the-cross",
+   "name": "Mt. Yohane wa Msalaba, Padre na Mwalimu wa Kanisa",
+   "nameEn": "Saint John of the Cross, Priest and Doctor",
+   "date": "12-14",
+   "years": "1542-1591",
+   "patronage": "Watu wa sala, washairi",
+   "shortBio": "Mkarmeli, mshairi na Mwalimu wa maisha ya kiroho.",
+   "biography": "Yohane wa Msalaba alizaliwa familia maskini ya Hispania. Alishirikiana na Mt. Teresa wa Avila kurekebisha Wakarmeli, na kwa sababu hiyo ndugu zake walimfunga gerezani miezi tisa. Gizani humo alitunga mashairi mazuri juu ya upendo wa Mungu. Vitabu vyake kama 'Usiku wa Giza wa Roho' vinafundisha jinsi roho inavyotakaswa ili kuungana na Mungu.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemjalia Mt. Yohane wa Msalaba upendo mkuu wa msalaba na kujikana nafsi, utujalie tumfuate daima ili tuone utukufu wako milele. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-peter-canisius",
+   "celebrationId": "st-peter-canisius",
+   "name": "Mt. Petro Kanisi, Padre na Mwalimu wa Kanisa",
+   "nameEn": "Saint Peter Canisius, Priest and Doctor",
+   "date": "12-21",
+   "years": "1521-1597",
+   "patronage": "Makatekista, vyombo vya habari vya Kikatoliki",
+   "shortBio": "Mjesuiti, mwalimu wa katekisimu na Mwalimu wa Kanisa.",
+   "biography": "Petro Kanisi alizaliwa Uholanzi na kujiunga na Wajesuiti. Wakati wa mafarakano ya Kiprotestanti alihubiri Ujerumani, Austria na Uswisi kwa upole, akaanzisha shule nyingi. Aliandika katekisimu fupi zilizotumika kwa karne nyingi kufundisha watoto na watu wazima. Ni mfano kwa makatekista wa leo.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyemtia nguvu Mt. Petro Kanisi kwa ujuzi na utakatifu kutetea imani Katoliki, utujalie kwa mafundisho yake wanaotafuta ukweli wakupate Wewe, na waamini wadumu katika kukiri imani. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-stephen",
+   "celebrationId": "st-stephen",
+   "name": "Mt. Stefano, Shahidi wa Kwanza",
+   "nameEn": "Saint Stephen, the First Martyr",
+   "date": "12-26",
+   "years": "+c. 34",
+   "patronage": "Mashemasi, mafundi mawe",
+   "shortBio": "Shemasi na shahidi wa kwanza wa Kanisa.",
+   "biography": "Stefano alikuwa mmoja wa mashemasi saba waliochaguliwa na Mitume kuwahudumia maskini (Mdo 6). Alijaa neema na nguvu, akihubiri kwa hekima. Alishtakiwa mbele ya Baraza, akapigwa mawe hadi kufa nje ya Yerusalemu. Kama Yesu, alikufa akiwaombea wauaji wake: 'Bwana, usiwahesabie dhambi hii.' Sauli, baadaye Paulo, alikuwepo.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Bwana, utujalie kuiga tunayoyaadhimisha, ili tujifunze kuwapenda hata adui zetu, kama Mt. Stefano aliyewaombea watesi wake. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "st-john-apostle",
+   "celebrationId": "st-john-apostle",
+   "name": "Mt. Yohane, Mtume na Mwinjili",
+   "nameEn": "Saint John, Apostle and Evangelist",
+   "date": "12-27",
+   "years": "Karne ya 1",
+   "patronage": "Marafiki, waandishi",
+   "shortBio": "Mtume na Mwinjili, 'mwanafunzi ambaye Yesu alimpenda'.",
+   "biography": "Yohane, mwana wa Zebedayo na ndugu wa Yakobo, alikuwa mvuvi wa Galilaya. Alikuwa karibu na Yesu katika matukio makuu na alisimama chini ya msalaba, ambapo Yesu alimkabidhi Mama yake. Aliandika Injili ya nne, barua tatu na, kwa mapokeo, kitabu cha Ufunuo. Ujumbe wake mkuu: 'Mungu ni upendo.'",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, uliyetufunulia kwa Mtume Yohane siri za Neno wako, utujalie tuelewe kwa akili inayostahili yale aliyotuhubiria kwa ajabu. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  },
+  {
+   "id": "holy-innocents",
+   "celebrationId": "holy-innocents",
+   "name": "Watoto Watakatifu Wasio na Hatia, Mashahidi",
+   "nameEn": "The Holy Innocents, Martyrs",
+   "date": "12-28",
+   "years": "+Karne ya 1",
+   "patronage": "Watoto, watoto ambao hawajazaliwa",
+   "shortBio": "Watoto wa Bethlehemu waliouawa na Herode kwa ajili ya Kristo.",
+   "biography": "Mfalme Herode, aliposikia kutoka kwa Mamajusi kuhusu kuzaliwa kwa Mfalme wa Wayahudi, aliamuru watoto wote wa kiume wa Bethlehemu wenye umri wa miaka miwili na chini yake wauawe (Mt 2). Kanisa linawaheshimu kama mashahidi waliomshuhudia Kristo si kwa maneno bali kwa kifo chao. Siku hii tunawaombea watoto wote wanaoteseka leo.",
+   "prayer": {
+    "title": "Sala",
+    "body": "Ee Mungu, ambaye leo Watoto Watakatifu walikushuhudia si kwa maneno bali kwa kifo chao, utujalie tushuhudie kwa maisha yetu imani tunayoikiri kwa midomo. Kwa njia ya Kristo Bwana wetu. Amina.",
+    "verification": "placeholder",
+    "note": "Our own prayer, modelled on the Missal collect. Replace with the TEC Missal collect (Sala ya Mwanzo) for this day."
+   },
+   "verification": "placeholder"
+  }
+ ]
+}
