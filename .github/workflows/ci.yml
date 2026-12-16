@@ -17,6 +17,13 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
+      - name: App builds for the web and bundles for Android
+        env:
+          CI: 1
+        run: |
+          cd apps/mobile
+          npx expo export --platform web
+          npx expo export --platform android --output-dir /tmp/android-bundle
       - name: Generated JSON matches the generator tables
         run: |
           W=$(mktemp -d)

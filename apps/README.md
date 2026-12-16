@@ -1,9 +1,8 @@
-# Apps (not started yet)
+# Apps
 
-Planned, per [docs/technical-plan.md](../docs/technical-plan.md):
+| Folder | What it is | Status |
+|---|---|---|
+| [`mobile/`](mobile/) | The Misale app for Android, iPhone **and the web**, built with Expo (React Native, TypeScript). One codebase: the web version is the same screens running in a browser. | First version |
+| `admin/` | Directus on top of the Supabase Postgres schema in `db/postgres/`, for diocesan editors. | Not started |
 
-- `apps/mobile`: React Native + Expo (TypeScript), Android first, then iPhone. Offline-first: reads SQLite content packs (`db/sqlite/content.sql`), uses `@misale/liturgical-calendar` for the day, colour and saint.
-- `apps/web`: the same screens for desktop and mobile browsers, using the same packs via SQLite WASM.
-- `apps/admin`: Directus on top of the Supabase Postgres schema in `db/postgres/`, for diocesan editors.
-
-Each app will be an npm workspace, like `packages/liturgical-calendar`.
+The separate `apps/web` from the technical plan is not needed: Expo's web support builds the website from `apps/mobile`.

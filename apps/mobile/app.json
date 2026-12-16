@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Misale",
+    "slug": "misale",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "misale",
+    "userInterfaceStyle": "automatic",
+    "description": "Misale: masomo ya kila siku, sala, Rozari, kalenda ya liturujia na watakatifu.",
+    "ios": {
+      "bundleIdentifier": "tz.misale.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "tz.misale.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#5B2C83",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Misale",
+      "shortName": "Misale",
+      "lang": "sw",
+      "themeColor": "#5B2C83"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#5B2C83",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 120
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#5B2C83"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "reactCompiler": true
+    }
+  }
+}

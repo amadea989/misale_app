@@ -3,12 +3,15 @@
   "private": true,
   "description": "Misale: Catholic daily readings, prayers, liturgical calendar and Bible app (Swahili), for Tanzania",
   "workspaces": [
-    "packages/*"
+    "packages/*",
+    "apps/*"
   ],
   "scripts": {
     "test": "npm test --workspaces --if-present",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "test:db:sqlite": "bash db/tests/run_sqlite.sh"
+    "test:db:sqlite": "bash db/tests/run_sqlite.sh",
+    "web": "npm run web --workspace @misale/mobile",
+    "start": "npm start --workspace @misale/mobile"
   },
   "engines": {
     "node": ">=20"
